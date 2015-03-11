@@ -18,9 +18,7 @@ which is a lax, permissive non-copyleft free software license. Now, Nana is tryi
 build an active developer community to give help in using this library.
 
 ## [Installation](https://github.com/qPCR4vir/nana-docs/wiki/Installation) 
-## Introduction     
-
-[(Original site)](https://sourceforge.net/p/nanapro/blog/2012/11/preliminary-study-of-nana-c-library/)
+## Introduction   [(Original site)](https://sourceforge.net/p/nanapro/blog/2012/11/preliminary-study-of-nana-c-library/)
 
 Nana is a C++ framework with provides GUI, threads and file system API. 
 It provides many basic classes and functions for cross-platform programming.
