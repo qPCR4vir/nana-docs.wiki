@@ -21,14 +21,7 @@ build an active developer community to give help in using this library.
 ## [Introduction](https://github.com/qPCR4vir/nana-docs/wiki/Introduction)    
 ####   [Threading] (https://github.com/qPCR4vir/nana-docs/wiki/Threading)
 ####   [RAII](https://github.com/qPCR4vir/nana-docs/wiki/RAII)
-### Cross-Platform Programming 
-Nana C++ Library is designed to be used for cross-platform programming. 
-Its first release was under Windows. Now, the library is ported to Linux(X11).
-
-The Most Important Feature: Free
-
-Nana C++ Library is an open-source; it's free for both commercial and non-commercial use.
-
+####  [Cross-Platform Programming] (https://github.com/qPCR4vir/nana-docs/wiki/Cross-Platform-Programming)
 
 ## Hello World  
 
