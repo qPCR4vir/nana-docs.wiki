@@ -18,8 +18,8 @@ which is a lax, permissive non-copyleft free software license. Now, Nana is tryi
 build an active developer community to give help in using this library.
 
 ## [Installation](https://github.com/qPCR4vir/nana-docs/wiki/Installation) 
-## [Introduction]()    
-\subsection Threading Threading 
+## [Introduction](https://github.com/qPCR4vir/nana-docs/wiki/Introduction)    
+### Threading 
 Nana is a thread-safe library and accessing a widget between threads is normalized. 
 This is a great feature that makes programmer deliver the event answer to other thread easier.
 
@@ -43,7 +43,7 @@ This is a great feature that makes programmer deliver the event answer to other 
  		exec();
 	}
 
-## RAII  
+### RAII  
 This is an important feature. As shown in the above examples, as soon as a `form` object is created, 
 its corresponding window is created, but the window is invisible till the `show()` is called 
 for the `form` object. As soon as the `form` object is destructed, its corresponding window is 
