@@ -19,29 +19,7 @@ build an active developer community to give help in using this library.
 
 ## [Installation](https://github.com/qPCR4vir/nana-docs/wiki/Installation) 
 ## [Introduction](https://github.com/qPCR4vir/nana-docs/wiki/Introduction)    
-### Threading 
-Nana is a thread-safe library and accessing a widget between threads is normalized. 
-This is a great feature that makes programmer deliver the event answer to other thread easier.
-
-	#include <nana/gui/wvl.hpp>
-	#include <nana/threads/pool.hpp>
-	void foo()
-	{
-	  //This function will be "called" in other thread created by thread pool.
-	}
-	int main()
-	{
-	  using namespace nana;
-	  using namespace nana::threads;
- 		pool thrpool;
- 		form fm;
- 		fm.events().click(pool_push(thrpool, foo));
- 		fm.events().click(pool_push(thrpool, []{
- 												  //A lambda is also allowed.
- 										  }));
- 		fm.show();
- 		exec();
-	}
+### [Threading] (https://github.com/qPCR4vir/nana-docs/wiki/Threading)
 
 ### RAII  
 This is an important feature. As shown in the above examples, as soon as a `form` object is created, 
