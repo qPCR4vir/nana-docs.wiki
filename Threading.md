@@ -1,4 +1,3 @@
-### Threading 
 Nana is a thread-safe library and accessing a widget between threads is normalized. 
 This is a great feature that makes programmer deliver the event answer to other thread easier.
 
