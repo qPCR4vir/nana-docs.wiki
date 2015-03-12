@@ -1,4 +1,4 @@
-This lesson is indented to get you started programming with Nana.GUI. Let's read the simple HelloWorld code. 
+This lesson is indented to get you started programming with Nana.GUI. Let's read the simple [HelloWorld code](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/HelloWord-Quit.cpp). 
 
 	#include<nana/gui/wvl.hpp>
 	#include <nana/gui/widgets/button.hpp>
@@ -16,7 +16,7 @@ This lesson is indented to get you started programming with Nana.GUI. Let's read
 		 exec();
 	 }
 
-![Screenshot](Quit.jpg)
+![Screenshot](https://github.com/qPCR4vir/nana-docs/blob/master/source/Quit.jpg)
 
 Walkthrough Line-by-line
 
@@ -84,8 +84,8 @@ Further
 
 	STR("Hello World")
 
-What is `STR`? `STR` is a macro that tell your compiler a that the literal string is a  wide-byte string 
-if `NANA_UNICODE` is defined in *config.hpp*, otherwise - multi-byte. With `STR` you can easier switch your program 
+What is `STR`? `STR` is a macro which tells your compiler that the literal string is a  wide-byte string 
+if `NANA_UNICODE` is defined in *config.hpp*, otherwise - multi-byte. With `STR` you can easy switch your program 
 between multi-byte and wide-byte. 
 
 \todo Better explain what STR() is. No run-time cost: just preprocesing, 100%. Clean and simple.
