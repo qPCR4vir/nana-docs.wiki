@@ -1,4 +1,3 @@
-## Introduction   
 [(Original site)](https://sourceforge.net/p/nanapro/blog/2012/11/preliminary-study-of-nana-c-library/)
 
 Nana is a C++ framework with provides GUI, threads and file system API. 
