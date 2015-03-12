@@ -1,4 +1,3 @@
-### Cross-Platform Programming 
 Nana C++ Library is designed to be used for cross-platform programming. 
 Its first release was under Windows. Now, the library is ported to Linux(X11).
 
