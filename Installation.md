@@ -1,10 +1,8 @@
-## Installation 
-
 [This page can be outdated. Please visit the original](http://nanapro.org/en-us/help/instl_lib_doc.htm).
 
 When you extract the library from its zip files, you have to install the library and configurate it before using. 
 There is a general steps to install the library.
-### General
+## General
 
 #### Some terms for this instruction:
 + *NanaPath*: The path where Nana's files are located.
