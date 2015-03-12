@@ -1,5 +1,3 @@
-#  Advanced topics 
-
 ## Think about the Design  
 Assuming the design of a framework that generates some data and it requires a module 
 for representing these data in a GUI. In general, we just introduce an interface for outputting these data, for example: 
@@ -158,9 +156,9 @@ By using the reasonable technical idioms, we can make the code more slighter, mo
 the benefits are: flexible application, less comment and easy maintenance. 
 
 
-\section impl_b   How to implement a button  
+## How to implement a button  
 
-\subsection  intro 1 Introduction  
+#### Introduction  
 This article explain how to implement a button widget and some basic knowledge about `nana::button`. 
 It is a simple widget and a good start point to learn the implementation of a widget. The implementation 
 of `nana::button` is defined in *"include/nana/gui/widgets/button.hpp"* and *"source/gui/widgets/button.cpp".*
@@ -178,9 +176,9 @@ A drawing operation is driven by the drawer trigger. It provied the internal of 
 to events and is invisible for an user. During the life time of a window manipulator and a drawer 
 trigger, Nana.GUI does not involve creation and destruction of a drawer trigger.
 
-\subsection impl 2. Implementation 
+#### Implementation 
 
-\subsubsection manip 2.1 Window Manipulator 
+##### Window Manipulator 
 
 	template<typename DrawerTrigger>
 	class basic_button: public widget_object<category::widget_tag, DrawerTrigger>
@@ -205,7 +203,7 @@ inherited from `nana::widget`, the widgets just can be inherited from the templa
 The default constructor does not create the widget unless the `create()` method is called. 
 The second constructor will create the widget by calling the `create()` method. Nana.GUI guarantees the safety if an operation is made on a widget before its creation.
 
-\subsubsection trig 2.2. Drawer Trigger  
+##### Drawer Trigger  
 
 A drawer trigger is more complicate than a window manipulator; it reacts to mouse and keyboard events. 
 In this implementation of the button, the code for drawing the button is written inside the drawer trigger 
@@ -317,7 +315,7 @@ The `normal()` method defined by a drawer trigger will be invoked after a widget
 When the mouse leaves the widget, Nana.GUI will call the `mouse_leave`, where the second parameter refers to an `arg_mouse` object which provides some event information. In this implementation we don't take care about this parameter. It's worth noting that `nana::API::lazy_refresh()` is invoked last, it will let the graphics object display on monitor. `lazy_refresh()` only works in an event callback, hence we can't find it in `normal()` method.
 `mouse_down()`, `mouse_up()` and `focus()` are similar to `mouse_leave()`. Refer to "source/gui/widgets/button.cpp" for the details. Refer to Nana.Paint for the details of `nana::paint::graphics`.
 
-\section tab The tabstop in Nana.GUI 
+## The tabstop in Nana.GUI 
 
 A tabstop is used for switching the keyboard focus between two widgets by pressing the Tab. Nana.GUI defines 3 states for tabstop.
 
@@ -326,7 +324,7 @@ Every Nana.GUI window defaultly does not take care about the tabstop, but when i
 There are two functions about the tabstop defined in nana::API. tabstop is used for setting a widget owns a tabstop, eat_tabstop is used for setting a widget as eating tabstop. A widget can be set both tabstop and eat_tabstop . For example, for a textbox that has been set both tabstop and eat_tabstop, if the textbox is not focused, a user can press the Tab key to switch the focus on it, and when the user press a Tab key again, a Tab character is inputted into the textbox and the focus is not changed.
 
 
-\section block  A Method to prevent UI from blocking while busy  
+## A Method to prevent UI from blocking while busy  
 The GUI of Nana C++ Library (0.1.12 or later) is designed to save developers from the difficulties of threading, however, no UI framework will ever be able to provide a single-threaded solution for every sort of problem.
 
 Most respondence to user interactions in events are finished immediately, and does not affect the responsiveness of the UI. The Nana C++ Library event model deals with events in sequence; this means the next event will be processed after current event is finished.
@@ -382,7 +380,7 @@ and a button for cancel the work. However, it is not difficult to imagine, `_m_s
 a long time to run while click the "Start" button, it does affect the responsiveness of the UI. 
 The "Cancel" button does not work until the work is finish, only thing you can do is just wait.
 
-![](long-running.jpg)
+![](https://github.com/qPCR4vir/nana-docs/blob/master/source/long-running.jpg)
 
 Usually, the answer to handle the long-running operation in a separate thread, leaving the UI thread free to respond to user interface. When the long-running opertion is complete, it can report its result back to the UI thread for display.
 
@@ -439,7 +437,7 @@ Consider the following solution:
 		return 0;
 	}
 
-![](long-running2.jpg)
+![](https://github.com/qPCR4vir/nana-docs/blob/master/source/long-running2.jpg)
 
 The Nana C++ Library provides a threadpool class. To solute this problem, threadpool can help developer to get rid of thread managment, such as, how to create thread? how to wait for a thread finish? and so on. Compare these tow pieces of code, they are very close, but the most important difference between these tow pieces of code is `_m_start()` is dispatched to the threadpool and execute in a background thread, the UI thread is not blocking and free to accept new events.
 
@@ -503,7 +501,7 @@ A long time blocking operation is usually uncancellable and not able to get the 
 	return 0;
 	}
 
-![](long-running3.jpg)
+![](https://github.com/qPCR4vir/nana-docs/blob/master/source/long-running3.jpg)
 
 
 When click on the start button, application pushs `_m_start()` and `_m_ui_update()` into threadpool. It is very easy!
