@@ -1,6 +1,6 @@
 Check the repository [nana-demo](https://github.com/qPCR4vir/nana-demo).  
 See [Hello-World](https://github.com/qPCR4vir/nana-docs/wiki/Hello-World).   
-From the example documentation:
+From the [example documentation](http://qpcr4vir.github.io/nana-docs/nana-doxy/examples.html):
 * [Two posible implementations of a Group widget](http://qpcr4vir.github.io/nana-docs/nana-doxy/d5/d39/a_group_impl_8cpp-example.html)
 * [A calculator](http://qpcr4vir.github.io/nana-docs/nana-doxy/d0/d14/calculator_8cpp-example.html)
 * [Background effects] (http://qpcr4vir.github.io/nana-docs/nana-doxy/d5/d9f/background-effects_8cpp-example.html)
