@@ -1,6 +1,3 @@
-
-# Getting Started #
-
 See also:
  
  + [An application of Clone Method to Nana C++ Library](http://nanaproject.wordpress.com/2011/03/20/clone_method/) (March 20, 2011 )
@@ -12,17 +9,13 @@ See also:
  + Demo of Nana C++ Library
  + See the examples in this documentation.
 
-\tableofcontents
-
-\section exam Examples
+## Examples
 
 This chapter shows how to create an small graphical user interface (GUI) application with Nana C++ Library. 
 
-\subsection HelloN Hello Nana  
+#### Hello Nana  
 
 Let's start with a simple program, we will study it line by line. 
-
-\code
 
 	1 #include <nana/gui/wvl.hpp> 
 	2 #include <nana/gui/widgets/label.hpp> 
@@ -33,8 +26,7 @@ Let's start with a simple program, we will study it line by line.
 	7 	label.caption(STR("Hello Nana")); 
 	8 	form.show(); 
 	9 	nana::exec(); 
-	  } 
-\endcode
+	10 } 
 
 Lines 1 and 2 include the definitions of class `form` and class `label` in namespace `nana`. 
 Every GUI application written with Nana C++ Library must include the header file `nana/gui/wvl.hpp`. 
@@ -52,18 +44,17 @@ Line 9 passes the control of the application to Nana. At this point, the program
 and receiving a user action, such as mouse move, mouse click and keyboard press. The function `nana::exec` blocks till
 `form` is destroyed, and what the example demonstrate is that the program exits when a user closes the window. 
 
-![Figure 1.1 Hello Nana](HelloNana.jpg)
+![Figure 1.1 Hello Nana](https://github.com/qPCR4vir/nana-docs/blob/master/source/HelloNana.jpg)
 
 Now, you can run the program on your own machine. But firstly you should have Nana C++ Library 
 installed in your system. A method to install is explained in [Installation Library Documentation](http://nanapro.org/en-us/help/instl_lib_doc.htm) 
 in Nana Programmer`s Guide. 
 
-\subsection Event Making An Event  
+#### Making An Event  
 The second example shows how to respond a user action. To receive a user action, an event 
 handler should be registered to a widget. Nana waits for a user action and invokes the event 
 handler of the corresponding event. The example application consists of a button that the user can click to quit. 
 
-\code
 	#include <nana/gui/wvl.hpp> 
 	#include <nana/gui/widgets/button.hpp> 
 	int main() 
@@ -76,7 +67,6 @@ handler of the corresponding event. The example application consists of a button
 		fm.show(); 
 		exec(); 
 	} 
-\endcode
 
 This source code is similar to Hello Nana, except that we are using a button instead of a label, and 
 we are making an event to respond a user click. Every widget class has a set of methods to make events, 
@@ -85,10 +75,10 @@ event handler. As above code shown, we make the `API::exit()` as an event handle
 The `exit()` function is an API in Nana C++ Library. It closes all windows in current GUI thread and terminates 
 the event loop. It will be called when the user clicks the button. 
 
-![Figure 1.2 Event Example](Quit.jpg)
+![Figure 1.2 Event Example](https://github.com/qPCR4vir/nana-docs/blob/master/source/Quit.jpg)
  
 
-\section Functor Function Objects  
+## Function Objects  
 
 This chapter shows two basic concepts: function object and lambdas. Function object is a requirement to understand Nana C++ Library. 
 
@@ -98,8 +88,6 @@ if it is a function. More generally, it is an object of a class that defines a f
 The function object is an impressive technology. A function object is a more general concept than a function 
 because a function object can have state that persist across several calls and can be initialized and examined 
 from outside the object, unlike a static local variable. For example: 
-
-\code
 
 	class sum 
 	{ public: 
@@ -115,7 +103,6 @@ from outside the object, unlike a static local variable. For example:
 	{ 			//gather the sum of all elements. 
 	   std::cout<<std::for_each(v.begin(), v.end(), sum())<<std::endl; 
 	} 
-\endcode
 
 `std::for_each()` returns a copy of the object `sum`, and we are able to retrieve the state or result. 
 On the basis of the feature that function objects retain its own state, it is easy used for concurrency 
@@ -129,7 +116,6 @@ To make the framework flexible enough, Nana C++ Library the general std::functio
 The template parameter Ftype specify what function type the functor delegates. By using the functor 
 class template, we are able to make Nana C++ Library get rid of types that involved. For example: 
 
-\code
     #include <nana/gui/wvl.hpp> 
     #include <iostream> 
     void foo() 
@@ -180,17 +166,15 @@ class template, we are able to make Nana C++ Library get rid of types that invol
         fm.show(); 
         exec(); 
     } 
-\endcode
 
 There are four different types of event handlers that can be processed. It is flexible and reduce the complexity of study and use. 
 
-![Figure 2.1 Various methods to make events to respond click.] (make_event.jpg)
+![Figure 2.1 Various methods to make events to respond click.] (https://github.com/qPCR4vir/nana-docs/blob/master/source/make_event.jpg)
 
 In the previous example, we illustrated the use of std::function and the flexibility of using a 
 function object. Practically, creating a functor object is not required. Using these 
 functions this way instead of creating a functor: ?????
 
-\code
 	int main() 
 	{ 
 		using namespace nana; 
@@ -203,9 +187,7 @@ functions this way instead of creating a functor: ?????
 		fm.show(); 
 		exec(); 
 	} 
-\endcode
-
-\subsection Predefined Predefined Function Objects 
+#### Predefined Function Objects 
 
 Nana C++ Library includes many different predefined function objects. Using these 
 function objects together with function templates increases the expressive power of 
@@ -216,43 +198,36 @@ a C++ program wants to close the form when the form is being clicked.
 
 Please include <nana/gui/functional.hpp> before using these function objects. 
 
-\code
 	class destroy 
 	{ public: 
 		destroy(nana::window wd); 
 		void operator()() const; 
 	}; 
-\endcode
 
 Destroy the window. 
 
-\code
 	class hide 
 	{ public: 
 		hide(nana::window wd); 
 		void operator()() const; 
 	}; 
-\endcode
 
 Hide the window.
- 
-\code
+
 	class show 
 	{ public: 
 		show(nana::window wd); 
 		void operator()() const; 
 	}; 
-\endcode
 
 Show the window. 
 
-\subsection Lambda The Lambda Expression 
+#### The Lambda Expression 
 
 A lambda expression is a mechanism for specifying a function object. The lambda 
 is a new feature that introduced into C++ language recently, the primary use for a 
 lambda is to specify a simple action to be performed by some functions. For example: 
 
-\code
 	#include <nana/gui/wvl.hpp> 
 	#include <iostream> 
 	int main() 
