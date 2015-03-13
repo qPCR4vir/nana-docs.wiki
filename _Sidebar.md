@@ -10,7 +10,7 @@
   + [Layot with `place`]()
   + [msgbox](), [filebox]()
 - [Advanced topics] (https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics)
-  + [imputbox]()
+  + [inputbox]()
   + [Implement a widget]()
   + [Prevent GUI blocking]()
   + [Enable png]()
