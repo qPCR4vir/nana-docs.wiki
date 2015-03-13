@@ -1,5 +1,3 @@
-Creating forms  
-
 This chapter will teach you how to create a window using Nana C++ Library. 
 A window is a visual element in the operation system or window environment. 
 Form is a window that like a container can contain other widgets, such as button, 
@@ -69,7 +67,6 @@ Lines 21 to 26 define the main function; an object of class monty_hall is define
  
 Let's implement the default constructor and three private member functions. 
 
-\code
 	27 monty_hall() 
 	28        : nana::form(nana::API::make_center(400, 150), 
 	29                                                        appear::decorate<appear::taskbar>()) 
@@ -94,7 +91,6 @@ Let's implement the default constructor and three private member functions.
 	48                                                          &monty_hall::_m_pick_door); 
 	49    } 
 	50 } 
-\endcode
 
 Line 28 and 29 initialize the base class of monty_hall. make_center() is a function that returns 
 a rectangle that specifies an area in the center of screen with size of 400 X 150. The typedef name 
@@ -113,7 +109,6 @@ Line 41 and 42 define a string array which contains the names of three doors.
 
 Lines 43 to 48 create the buttons in a loop, and set the caption, make a click event for three buttons. 
 
-\code
 	51 void _m_pick_door(const nana::eventinfo& ei) 
 	52 { 
 	53 	int index = 0; 
@@ -124,7 +119,7 @@ Lines 43 to 48 create the buttons in a loop, and set the caption, make a click e
 	58 	} 
 	59 	_m_play(index); 
 	   } 
-\endcode
+
 
 On line 51, the member function has a parameter, eventinfo that contains the event 
 information, such as which widget the event is taking place. We need the information to 
@@ -133,7 +128,6 @@ and the same.
 
 Lines 53 to 59 find the index of the button which is clicked. The button which is click is specified by ei.window. _m_play() handles the logic of game. 
 
-\code
 	60 void _m_play(int door) 
 	61 { 
 	62    switch(state_) 
@@ -150,7 +144,6 @@ Lines 53 to 59 find the index of the button which is clicked. The button which i
 	73                 break; 
 		  } 
 	   } 
-\endcode
 
 Line 60 defines the _m_play() to handle the logic of this game, it contains a parameter to indicate 
 what the number of door is picked. There are two states we would handle, state_begin indicates the 
@@ -172,7 +165,6 @@ In fact, in the lines from 51 to 59, the member function _m_pick_door() can be r
 std::bind(), refer to section 2.3 Think about the Design. By using std::bind(), we can bind the 
 the index of door to the _m_play() and make it as the event handler for the click of button. 
 
-\code
 	74 void _m_remove_door(int exclude) 
 	75 { 
 	76 		std::vector<int> doors; 
@@ -199,7 +191,6 @@ the index of door to the _m_play() and make it as the event handler for the clic
 	96 		text.replace(pos + 8, 1, 1, door_char); 
 	97 		label_.caption(text); 
 	} 
-\endcode
 
 Line 74 defines the _m_remove_door() to removes a door which is a goat behind it and 
 is not picked by gamer. The parameter exclude is a door number that picked by gamer. 
@@ -219,7 +210,7 @@ Now run the program. Verify that the shortcut keys Alt+1, Alt+2 and Alt+3 trigge
 Press Tab key to navigate through the buttons with keyboard, the default tabstop order is the order in which the buttons were created. 
 
 
-\subsection loader Creating An Instance of the Form with form_loader<form>()  
+## Creating An Instance of the Form with form_loader<form>()  
 
 
 In the previous chapters we provided examples of defining the form objects. 
@@ -230,7 +221,6 @@ and call the constructor. In this case, the pointer variable must be explicitly 
 But the question is when shall we delete the pointer variable? In fact, we can create a form object by using form_loader. 
 Nana C++ Library will manage the form objects created by form_loader and destroy the objects when the user closes the form. For example:
 
-\code
 	#include <nana/gui/wvl.hpp> 
 	int main() 
 	{ 
@@ -238,14 +228,12 @@ Nana C++ Library will manage the form objects created by form_loader and destroy
 	form_loader<form>()().show(); 
 	exec(); 
 	} 
-\endcode
 
 nana::form_loader is a template functor class. It creates an object of the template 
 parameter class. nana::form_loader is useful when you create a form and don't want to 
 take care about the lifetime of the object. Continuing with the next example, we see a form 
 is created when the button is being clicked. 
 
-\code
 	#include <nana/gui/wvl.hpp> 
 	#include <nana/gui/widgets/button.hpp> 
 	void click() 
@@ -263,7 +251,6 @@ is created when the button is being clicked.
 		fm.show(); 
 		exec(); 
 	} 
-\endcode
 
 In fact, a form_loader object can be passed to make_event because it is a functor. 
 Take a look at above code: form would not be shown immediately after initialization, 
@@ -279,13 +266,12 @@ the form visible. So, we can specify the second template parameter by giving tru
 	btn.events().click(form_loader<form, true>()); 
 
 See also [this discussion](https://nanapro.codeplex.com/discussions/443128).
-\subsection mmodal Modal Form  
+### Modal Form  
 Modal form is a modality of forms. It would handle all interactions with the user 
 while the form is active. This is what makes the form modal, the user can not interact 
 with its owner window until the form is closed. Modal form is useful to block the program 
 execution and wait for a user input. For example:
 
-\code
 	#include <nana/gui/wvl.hpp> 
 	#include <nana/gui/widgets/button.hpp> 
 	#include <iostream> 
@@ -307,12 +293,113 @@ execution and wait for a user input. For example:
 		fm.show(); 
 		exec(); 
 	} 
-\endcode
 
 Call nana::API::modal_window() to enable modal form. Only if an owner is 
 specified for the form initialization, will the form enable as modal form. The 
 object fm in function foo() is created and specified ei.window as its owner. The 
 ei.window refers to the form that is defined in function main(), and passed by event argument. 
+
+
+### Appearance of Window 
+A window has an appearance. This appearance can be specified when a window is being created. 
+To determine the appearance of a window there is a structure named nana::appearance with 
+a bool member for each feature with can be included or excluded in the "apereance" of the windows form. 
+But in practical development is hard to describe the style of the appearance using the struct nana::appearance.
+If a form would to be defined without min/max button and sizable border, then
+
+     nana::form form(x, y, width, height, nana::appearance(false, false, false, true, false));
+
+This piece of code may be confused because of the 5th parameter of constructor from `nana::form`. So the library provides a helper 
+class for making it easy.  
+For better readability and understandability Nana provides three templates classes to generate an appearance object: 
+nana::appear::decorate, nana::appear::bald and nana::appear::optional. Each provide an operator 
+that return a corresponding nana::appearance with predefined values. 
+ 
+     namespace nana {
+	struct appear 
+	{ 
+		struct minimize; 
+		struct maximize; 
+		struct sizable; 
+		struct taskbar; 
+		struct floating; 
+		struct no_activate; 
+		template<   typename Minimize = null_type, 
+					typename Maximize = null_type, 
+					typename Sizable = null_type, 
+					typename Floating = null_type, 
+					typename NoActive = null_type   > struct decorate; 
+		template<   typename Taskbar = null_type, 
+					typename Floating = null_type, 
+					typename NoActive = null_type, 
+					typename Minimize = null_type, 
+					typename Maximize = null_type, 
+					typename Sizable = null_type   > struct bald; 
+		template<   bool HasDecoration = true, 
+					typename Taskbar = null_type, 
+					typename Floating = null_type, 
+					typename NoActive = null_type > struct optional; 
+	}; }
+
+These templates generate appearances. Every template receives the template parameters for specifying the attributes of the appearance. 
+
+__template nana::appear::decorate__ is used for creating an appearance of a window with "decoration". 
+A window decoration in Windows is called the non-client area, such as title bar.
+
+So, we can create a form without min/max button and sizable border like this:
+  
+       using nana::appear;
+       nana::form form(x, y, width, height, appear::decorate<appear::taskbar>());
+
+![Decoration appear::decorate<>() - generating an appearance with a border and titlebar] (Decoration.jpg) 
+
+The appearance created by appear::decorate<>() has a titlebar and borders that are draw by the platform- window manager. 
+If a window needs a minimize button, it should be:
+\code
+appear::decorate<appear::minimize, appear::taskbar>()
+\endcode
+__nana::appear::bald__ is used for creating a window without decoration. 
+
+![No decoration appear::bald<>()](noDecoration.jpg) 
+
+The appearance created by nana::appear::bald<>() has no titlebar and no 3D-look borders. 
+
+The appearances of these figures were created by templates without specifying the template parameters. 
+Each template provides some parameters, and each template parameter name indicates what attribute is supported
+by the template. For example template nana::appear::decorate receives the parameters nana::appear::minimize, appear::maximize, 
+appear::sizable, appear::floating and appear::no_activate. So, creating an appearance with decoration 
+that has a minimize button and maximize button will be: 
+
+	#include <nana/gui/wvl.hpp> 
+	int main() 
+	{ 
+		using namespace nana; 
+		form fm(API::make_center(240, 160), 
+		appear::decorate<appear::minimize, appear::maximize>()); 
+		fm.show(); 
+		exec(); 
+	} 
+
+![Decoration with minimize button and maximize button] (minimize.jpg)
+
+__The nana::appear::optional__ is used to create a window with decoration depending on the first non-type template parameter.
+
+There is a feature for these templates: the order of template parameters does not affect 
+the order of explicit specifying template parameters, the name of template parameters just 
+tell you which attribute can affect the appearance. For example: 
+
+nana::appear::decorate<appear::minimize, appear::maximize>() creates an appearance that is the same as the result 
+created by nana::appear::decorate<appear::maximize, appear::minimize>().
+ 
+nana::appear::decorate<>() creates an appearance that is the same as nana::appear::decorate<int, int, int, int, int>(), 
+because the type of int is not wanted. 
+
+The parameter of class template nana::appear::decorate can be minimize, maximize, sizable, taskbar, floating.
+
+The parameter of class template nana::appear::bald     can be taskbar, floating.
+
+The parameter of class template nana::appear::optional can be true, false, taskbar, floating.
+
 
 
 
