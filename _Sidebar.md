@@ -8,7 +8,7 @@
   + [Colors and schemes]()
   + [Events](https://github.com/qPCR4vir/nana-docs/wiki/Event-Handling)
   + [Layot with `place`]()
-  + [msgbox](), [filebox]()
+  + [msgbox](https://github.com/qPCR4vir/nana-docs/wiki/Message-box), [filebox]()
 - [Advanced topics] (https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics)
   + [inputbox]()
   + [Implement a widget]()
