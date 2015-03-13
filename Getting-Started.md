@@ -1,9 +1,6 @@
 See also:
  
- + [Creating forms](https://github.com/qPCR4vir/nana-docs/wiki/Creating-forms)
- + [An application of Clone Method to Nana C++ Library](http://nanaproject.wordpress.com/2011/03/20/clone_method/) (March 20, 2011 )
- + [An introduction to the image processing interfaces from release of 0.2.2](http://nanaproject.wordpress.com/2012/04/17/an-introduction-to-the-image-processing-interfaces-from-release-of-0-2-2/) (April 17, 2012)
- + [Blending Images](http://nanaproject.wordpress.com/2012/02/22/blending-images/) (February 22, 2012)
+#### + [Creating forms](https://github.com/qPCR4vir/nana-docs/wiki/Creating-forms)
  + [Introduction to The Support of Bidirectional Language](https://nanaproject.wordpress.com/2012/06/18/introduce-to-the-support-of-bidirectional-language/) (June 18, 2012)
  + [Nana Tutorial: Creating A GUI Calculator ](https://sourceforge.net/p/nanapro/blog/2013/03/nana-tutorial-creating-a-gui-calculator/) (2013-03-03 ) 
  + [The FreeMe](http://nanapro.sourceforge.net/help/tutorials/thefreeme.htm)
