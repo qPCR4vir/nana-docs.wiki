@@ -9,5 +9,8 @@
   + [Events]()
   + [Layot with `place`]()
 - [Advanced topics] (https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics)
+  + [Implement a widget]()
+  + [Prevent GUI blocking]()
+  + [Enable png]()
 - [Examples](https://github.com/qPCR4vir/nana-docs/wiki/Examples)
 
