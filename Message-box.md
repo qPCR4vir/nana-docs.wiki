@@ -4,6 +4,7 @@ The `class nana::msgbox` is used for displaying a modal dialog box to prompt a b
 	m<<STR("This is a msgbox example.");
 	m();
 
+![Figure 1.1 Hello Nana](https://github.com/qPCR4vir/nana-docs/blob/master/source/HelloNana.jpg)
 ![Modal dialog box to prompt a brief message](https://github.com/qPCR4vir/nana-docs/blob/master/source/msgbox.jpg)
 
 The msgbox is a C++ stream style, so we can easy display strings, numbers and all the objects 
