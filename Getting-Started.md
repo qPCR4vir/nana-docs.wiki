@@ -109,12 +109,9 @@ On the basis of the feature that function objects retain its own state, it is ea
 process, and it is extensively used for providing flexibility in the library implementation. 
 
 Nana C++ Library uses a large number of function objects to make the framework work. 
-To make the framework flexible enough, Nana C++ Library the general std::function class template: 
+To make the framework flexible enough, Nana C++ Library uses the general `std::function` class template. 
 
-	template<typename Ftype> class nana::functor; 
-
-The template parameter Ftype specify what function type the functor delegates. By using the functor 
-class template, we are able to make Nana C++ Library get rid of types that involved. For example: 
+By using the functor class template, we are able to make Nana C++ Library get rid of types that involved. For example: 
 
     #include <nana/gui/wvl.hpp> 
     #include <iostream> 
@@ -180,14 +177,16 @@ functions this way instead of creating a functor: ?????
 		using namespace nana; 
 		form fm; 
 		click_stat cs; 
-		fm.events().click(foo); 
-		fm.events().click(cs, &click_stat::respond); 
-		fm.events().click(foo_with_eventinfo); 
-		fm.events().click(cs, &click_stat::respond_ei); 
+
+		fm.events().click( foo                                      ); 
+		fm.events().click( std::bind( &click_stat::respond,    &cs) ); 
+		fm.events().click( foo_with_eventinfo                       ); 
+		fm.events().click( std::bind( &click_stat::respond_ei, &cs) ); 
+
 		fm.show(); 
 		exec(); 
 	} 
-#### Predefined Function Objects 
+#### Predefined Function Objects (deprecated - ?)
 
 Nana C++ Library includes many different predefined function objects. Using these 
 function objects together with function templates increases the expressive power of 
@@ -239,29 +238,25 @@ lambda is to specify a simple action to be performed by some functions. For exam
 		form.show(); 
 		nana::exec(); 
 	} 
-\endcode
 
-The argument []{ std::cout<<"form is clicked"<<std::endl; } is a "lambda" 
-(or "lambda function" or "lambda expression") in C++ language(C++11). A lambda starts with plain [],
-and compound-state block {} defines a function body. In fact, A lambda defines an anonymous 
+The argument `[]{ std::cout<<"form is clicked"<<std::endl; }` is a "lambda" 
+(or "lambda function" or "lambda expression") in C++ language(C++11). A lambda starts with plain `[]`,
+and compound-state block `{}` defines a function body. In fact, A lambda defines an anonymous 
 function object, and therefore a lambda could be invoked through a function-call syntax. 
 
 	[]{ std::cout<<"hello, Nana"<<std::endl; }(); 
 
 The use of lambda is creating an anonymous function object and so the arguments should be specified. For example: 
 
-\code
 	form.events().click( 
 			[](const nana::arg_mouse& ei) 
 			{ std::cout<<"mouse pos=("<<ei.pos.x<<", "<<ei.pos.y <<std::endl;} 
 		); 
-\endcode
 
-The lambda-declarator () is used like a parameter-list. Let's stop the introduction to the lambda, if you want more details of lambda, please refer to other C++ books. 
-
+The lambda-declarator `()` is used like a parameter-list. Let's stop the introduction to the lambda, if you want more details of lambda, please refer to other C++ books. 
 
 
-\section forms   Creating forms  
+##   Creating forms  
 
 This chapter will teach you how to create a window using Nana C++ Library. 
 A window is a visual element in the operation system or window environment. 
@@ -270,17 +265,16 @@ textbox and listbox. Every GUI program created with the Nana C++ Library need to
 form at least, as in examples of chapter 1. Many forms are created by creating an instance of form. 
 This way of creating a form is easy, but it will make your program complicated if you want to create a bit larger program.
  
-\subsection der Defining a form through Derivation  
+##### Defining a form through Derivation  
 Nana C++ Library is implemented using Object-oriented methods. We can define an own form by deriving from nana::form. 
 
 Our first example is a Monty Hall Problem. This is a game that tests you whether change your choice after you picked a door to win a new Car. 
 
-![Figure.  The Monty Hall Problem.](MontyHall.jpg) 
+![Figure.  The Monty Hall Problem.](https://github.com/qPCR4vir/nana-docs/blob/master/source/MontyHall.jpg) 
 
 Let's start creating this application. First we are going to design architecture for the application. 
 As we saw in figure 3.1, the application needs a form, a label and three buttons. 
 
-\code
 	1 #include <nana/gui/wvl.hpp> 
 	2 #include <nana/gui/widgets/label.hpp> 
 	3 #include <nana/gui/widgets/button.hpp> 
@@ -307,15 +301,15 @@ As we saw in figure 3.1, the application needs a form, a label and three buttons
 	24    mh.show(); 
 	25    nana::exec(); 
 	26 } 
-\endcode
+
 
 Lines 1 to 4 include the headers that are required by this application. 
 The wvl.hpp provides the basis of Nana C++ Library that all GUI program required. label.hpp 
 and button.hpp include the definitions of label and button, and we will specify the door which 
-has the new Car randomly by using timestamp()- platform.hpp provides the timestamp() function. 
+has the new Car randomly by using ``timestamp()`- platform.hpp provides the `timestamp()` function. 
 
-Lines 5 to 20 define the class monty_hall. The monty_hall is derived from nana::form, 
-in another word, class monty_hall is defined as a form and we will put all handlers in this 
+Lines 5 to 20 define the class `monty_hall`. The `monty_hall` is derived from `nana::form`, 
+in another word, class `monty_hall` is defined as a `form` and we will put all handlers in this 
 class scope to keep program clear. 
 
 Line 8 defines a state type that contains three states. state_begin is a state that indicates 
