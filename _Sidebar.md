@@ -11,8 +11,8 @@
   + [msgbox](https://github.com/qPCR4vir/nana-docs/wiki/Message-box), [filebox]()
 - [Advanced topics] (https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics)
   + [inputbox]()
-  + [Implement a widget]()
-  + [Prevent GUI blocking]()
-  + [Enable png]()
+  + [Implement a widget](https://github.com/qPCR4vir/nana-docs/wiki/Implement-a-widget)
+  + [Prevent GUI blocking](https://github.com/qPCR4vir/nana-docs/wiki/Prevent-GUI-blocking)
+  + [Enable png](https://github.com/qPCR4vir/nana-docs/wiki/Enable-the-PNG-support)
 - [Examples](https://github.com/qPCR4vir/nana-docs/wiki/Examples)
 
