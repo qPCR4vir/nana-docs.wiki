@@ -105,7 +105,7 @@ The implementing of the GUI is done. Let's make the framework work.
 
 Run the program. Refer to figure 2.2, when we click a button, the program would output the data that is represented by the button. 
 
-![Figure 2.2 Design of a framework] (framework.jpg)
+![Figure 2.2 Design of a framework] (https://github.com/qPCR4vir/nana-docs/blob/master/source/framework.jpg)
  
 Let's rethink the implementation of the class `bar`. It is a bit complicated, because a check of 
 which button is clicked is needed. In fact, we can reduce the complexity of the previous design 
