@@ -6,7 +6,7 @@
   + [Creating forms](https://github.com/qPCR4vir/nana-docs/wiki/Creating-forms)
   + [Widgets]()
   + [Colors and schemes]()
-  + [Events]()
+  + [Events](https://github.com/qPCR4vir/nana-docs/wiki/Event-Handling)
   + [Layot with `place`]()
 - [Advanced topics] (https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics)
   + [Implement a widget]()
