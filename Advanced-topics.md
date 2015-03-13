@@ -1,3 +1,9 @@
+See also:
+ + [An application of Clone Method to Nana C++ Library](http://nanaproject.wordpress.com/2011/03/20/clone_method/) (March 20, 2011 )
+ + [An introduction to the image processing interfaces from release of 0.2.2](http://nanaproject.wordpress.com/2012/04/17/an-introduction-to-the-image-processing-interfaces-from-release-of-0-2-2/) (April 17, 2012)
+ + [Blending Images](http://nanaproject.wordpress.com/2012/02/22/blending-images/) (February 22, 2012)
+
+
 ## Think about the Design  
 Assuming the design of a framework that generates some data and it requires a module 
 for representing these data in a GUI. In general, we just introduce an interface for outputting these data, for example: 
