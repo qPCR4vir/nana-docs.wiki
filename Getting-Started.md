@@ -2,6 +2,7 @@ See also:
  
 #### + [Creating forms](https://github.com/qPCR4vir/nana-docs/wiki/Creating-forms)
 #### + [Events](https://github.com/qPCR4vir/nana-docs/wiki/Event-Handling)
+#### + [Message box](https://github.com/qPCR4vir/nana-docs/wiki/Message-box)
  + [Introduction to The Support of Bidirectional Language](https://nanaproject.wordpress.com/2012/06/18/introduce-to-the-support-of-bidirectional-language/) (June 18, 2012)
  + [Nana Tutorial: Creating A GUI Calculator ](https://sourceforge.net/p/nanapro/blog/2013/03/nana-tutorial-creating-a-gui-calculator/) (2013-03-03 ) 
  + [The FreeMe](http://nanapro.sourceforge.net/help/tutorials/thefreeme.htm)
