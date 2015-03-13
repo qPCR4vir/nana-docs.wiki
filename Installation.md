@@ -1,4 +1,8 @@
 [This page can be outdated. Please visit the original](http://nanapro.org/en-us/help/instl_lib_doc.htm).
+## Donwload
++ [Donwload from Sourceforge](https://sourceforge.net/projects/nanapro/)
++ [GitHub repository: donwload, clone or fork](https://github.com/cnjinhao/nana)  
+
 
 When you extract the library from its zip files, you have to install the library and configurate it before using. 
 There is a general steps to install the library.
