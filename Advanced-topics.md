@@ -2,6 +2,9 @@ See also:
  + [An application of Clone Method to Nana C++ Library](http://nanaproject.wordpress.com/2011/03/20/clone_method/) (March 20, 2011 )
  + [An introduction to the image processing interfaces from release of 0.2.2](http://nanaproject.wordpress.com/2012/04/17/an-introduction-to-the-image-processing-interfaces-from-release-of-0-2-2/) (April 17, 2012)
  + [Blending Images](http://nanaproject.wordpress.com/2012/02/22/blending-images/) (February 22, 2012)
+  + [Implement a widget](https://github.com/qPCR4vir/nana-docs/wiki/Implement-a-widget)
+  + [Prevent GUI blocking](https://github.com/qPCR4vir/nana-docs/wiki/Prevent-GUI-blocking)
+  + [Enable png](https://github.com/qPCR4vir/nana-docs/wiki/Enable-the-PNG-support)
 
 
 ## Think about the Design  
