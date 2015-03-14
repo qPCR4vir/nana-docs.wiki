@@ -1,5 +1,3 @@
-Welcome to the nana-docs wiki!
-
 # Nana C++ library.                
 ### [nanapro.org](http://nanapro.org/) | [GitHub](https://github.com/cnjinhao/nana) | [Sourceforge](https://sourceforge.net/projects/nanapro/) | [Help](http://nanapro.org/en-us/help/index.htm)
 
