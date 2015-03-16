@@ -17,7 +17,7 @@ This chapter shows how to create an small graphical user interface (GUI) applica
 #### Hello Nana  
 
 Let's start with a simple program, we will study it line by line. 
-
+```cpp
 	1 #include <nana/gui/wvl.hpp> 
 	2 #include <nana/gui/widgets/label.hpp> 
 	3 int main() 
@@ -28,7 +28,7 @@ Let's start with a simple program, we will study it line by line.
 	8 	form.show(); 
 	9 	nana::exec(); 
 	10 } 
-
+```
 Lines 1 and 2 include the definitions of class `form` and class `label` in namespace `nana`. 
 Every GUI application written with Nana C++ Library must include the header file `nana/gui/wvl.hpp`. 
 
