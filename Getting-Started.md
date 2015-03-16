@@ -188,7 +188,7 @@ By using the functor class template, we are able to make Nana C++ Library get ri
         fm.show(); 
         exec(); 
     } 
-```cpp
+```
 There are four different types of event handlers that can be processed. It is flexible and reduce the complexity of study and use. 
 
 ![Figure 2.1 Various methods to make events to respond click.] (https://github.com/qPCR4vir/nana-docs/blob/master/source/make_event.jpg)
