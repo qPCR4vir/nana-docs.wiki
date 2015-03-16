@@ -55,7 +55,7 @@ in Nana Programmer`s Guide.
 The second example shows how to respond a user action. To receive a user action, an event 
 handler should be registered to a widget. Nana waits for a user action and invokes the event 
 handler of the corresponding event. The example application consists of a button that the user can click to quit. 
-
+```cpp
 	#include <nana/gui/wvl.hpp> 
 	#include <nana/gui/widgets/button.hpp> 
 	int main() 
@@ -68,7 +68,7 @@ handler of the corresponding event. The example application consists of a button
 		fm.show(); 
 		exec(); 
 	} 
-
+```
 This source code is similar to Hello Nana, except that we are using a button instead of a label, and 
 we are making an event to respond a user click. Every widget class has a set of methods to make events, 
 they are named "events()". The parameter of the member function is an 
@@ -89,7 +89,7 @@ if it is a function. More generally, it is an object of a class that defines a f
 The function object is an impressive technology. A function object is a more general concept than a function 
 because a function object can have state that persist across several calls and can be initialized and examined 
 from outside the object, unlike a static local variable. For example: 
-
+```cpp
 	class sum 
 	{ public: 
 		sum() : i_(0) {} 
@@ -104,7 +104,7 @@ from outside the object, unlike a static local variable. For example:
 	{ 			//gather the sum of all elements. 
 	   std::cout<<std::for_each(v.begin(), v.end(), sum())<<std::endl; 
 	} 
-
+```
 `std::for_each()` returns a copy of the object `sum`, and we are able to retrieve the state or result. 
 On the basis of the feature that function objects retain its own state, it is easy used for concurrency 
 process, and it is extensively used for providing flexibility in the library implementation. 
@@ -113,13 +113,19 @@ Nana C++ Library uses a large number of function objects to make the framework w
 To make the framework flexible enough, Nana C++ Library uses the general `std::function` class template. 
 
 By using the functor class template, we are able to make Nana C++ Library get rid of types that involved. For example: 
-
+```cpp
     #include <nana/gui/wvl.hpp> 
     #include <iostream> 
     void foo() 
     { 
-        std::system("cls"); 
+        //std::system("cls"); 
         std::cout<<"foo"<<std::endl; 
+    } 
+    int bar() 
+    { 
+        //std::system("cls"); 
+        std::cout<<"bar"<<std::endl; 
+        return 1;
     } 
     void foo_with_eventinfo(const nana::arg_mouse& ei) 
     { 
@@ -128,43 +134,61 @@ By using the functor class template, we are able to make Nana C++ Library get ri
     } 
     class click_stat 
     { public: 
-        click_stat(): n_(0) {} 
-        void respond   ()   { std::cout<<"click_stat = "<<++n_<<std::endl; } 
+        click_stat(): n_(0), id(++glob_id) { } 
+        click_stat(const click_stat&o):n_(o.n_), id(++glob_id) {} ; 
+
+        void respond   ()   { std::cout<<"click_stat     "<<id<< " = "<<++n_<<std::endl; } 
+        int  respond_I ()   { std::cout<<"click_stat int "<<id<< " = "<<++n_<<std::endl; return 1;} 
         void respond_ei(const nana::arg_mouse& ei) 
         { 
-             std::cout << "click_state width eventinfo = " << n_ 
+             std::cout << "click_state "<<id<< " width eventinfo = " << ++n_ 
             << ", mouse pos = ("  <<ei.pos.x<<", "<<ei.pos.y<<")"
             << std::endl; 
         } 
      private: 
-       int n_; 
+        //click_stat(const click_stat&) ; 
+       int n_;
+       const int id; 
+       static int glob_id ;
     }; 
+    int click_stat::glob_id{0};
 
     int main() 
     { 
         using namespace nana; 
-        using fun_t            = std::function<void(                )>  ; 
+        using fun_t            = std::function<void(      void      )>  ; 
         using fun_with_param_t = std::function<void(const arg_mouse&)>  ; 
 
         form        fm; 
         click_stat  cs; 
     
+        fm.events().click(foo); 
         fun_t       f=foo; 
         fm.events().click(f); 
+        fm.events().click(bar); 
 
+        fm.events().click(foo_with_eventinfo); 
         fun_with_param_t fp(foo_with_eventinfo); 
         fm.events().click(fp); 
 
+        fm.events().click( [&cs](){cs.respond();}                  ); 
         f= std::bind( &click_stat::respond, cs); 
-        fm.events().click(f ); 
+        fm.events().click(  f                                      ); 
+        fm.events().click( std::bind( &click_stat::respond  , &cs) ); 
+        fm.events().click( [& ](){cs.respond();}                   ); 
+        //fm.events().click( std::bind( &click_stat::respond_I, &cs) ); 
+        fm.events().click( [& ](){cs.respond_I();}                   ); 
 
-        fp= std::bind( &click_stat::respond_ei, cs , std::placeholders::_1 );
-        fm.events().click(fp); 
+
+        fp= std::bind( &click_stat::respond_ei, &cs , std::placeholders::_1 ); 
+        fm.events().click(   fp                                                            ); 
+        fm.events().click( [&](const arg_mouse&ma){cs.respond_ei(ma);}                     ); 
+        fm.events().click( std::bind( &click_stat::respond_ei, cs, std::placeholders::_1)  ); 
 
         fm.show(); 
         exec(); 
     } 
-
+```cpp
 There are four different types of event handlers that can be processed. It is flexible and reduce the complexity of study and use. 
 
 ![Figure 2.1 Various methods to make events to respond click.] (https://github.com/qPCR4vir/nana-docs/blob/master/source/make_event.jpg)
