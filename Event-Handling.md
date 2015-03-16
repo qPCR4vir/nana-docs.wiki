@@ -59,43 +59,41 @@ Nana.GUI provides some raw events, such as `click`, `mouse_move` and so on.
 Most of these events can work with all widgets implemented by Nana.GUI, but some of them are individual, 
 like `unload` for `root widget` and `elapse` for `timer`.
 
-Every widget has an interface for registering an event, named `events`.    \todo Actualize!
+Every widget has an interface for registering an event. It uses `events()` to return a reference to the widget´s member `general_events`. From then we select one of the events and call the template call operator to set the event handler   
 
-	  template<typename Event, typename Function>
-	event_handle make_event(Function) const;
+These template function calls specifies as template parameter the corresponding `event_arg` type. 
+The events are:
 
-	  template<typename Event, typename Class, typename Concept>
-	event_handle make_event(Class& object, 
-	   void (Concept::*mf)(const  nana::eventinfo&));
+Event | argument	|	Description
+------|----------|---------------------------------------
+`click`	| 	`arg_mouse`	| A mouse click event that occurs after `mouse_down` and before `mouse_up`
+`dbl_click`	| 	`arg_mouse`	| A mouse double click event.
+`mouse_enter`	| 	`arg_mouse`	| A mouse enters a widget.
+`mouse_move`	| 	`arg_mouse`	| A mouse moves over a widget.
+`mouse_leave`	| 	`arg_mouse`	| A mouse leaves a widget.
+`mouse_down`	| 	`arg_mouse`	| A mouse button is pressed on a widget.
+`mouse_up`	| 	`arg_mouse`	| A mouse button is released on a widget.
+`mouse_wheel`	| `arg_wheel`	| A mouse scrolls the wheel on a widget.
+`expose`	| `arg_expose`	| the visibility changes.
+`focus		|`arg_focus`	| A widget's focus is changed.
+`mouse_dropfiles` | `arg_dropfiles` | the mouse drops some external data while the window enable accepting files
+`key_press` | `arg_keyboard`	| A key is pressed on a focus widget.
+`key_release` | `arg_keyboard`	| A key is released on a focus widget.
+`key_char` | `arg_keyboard`	| A character, whitespace or backspace is pressed
+`shortkey` | `arg_keyboard`	| The widgets received a defined shortkey.
 
-	  template<typename Event, typename Class, typename Concept>
-	event_handle make_event(Class& object, void(Concept::*mf)());
+`move`	| `arg_move`	| The widgets changes position
+`resizing`| `arg_resizing`| A widget's size is changing.
+`resized`| `arg_resized`| A widget's size is changing.
 
-These template function calls explicitly specifies the first template parameter. 
-The Event is a type defined by Nana.GUI in nana::events. The events are:
+`destroy`| `arg_destroy`| A widget is about to be destroyed but occurs when all children have been destroyed
 
-Event			|	Description
-----------------|---------------------------------------
-click			| A mouse click event.
-dbl_click		| A mouse double click event.
-mouse_enter		| A mouse enters a widget.
-mouse_move		| A mouse moves over a widget.
-mouse_leave		| A mouse leaves a widget.
-mouse_down		| A mouse button is pressed on a widget.
-mouse_up		| A mouse button is released on a widget.
-mouse_wheel		| A mouse scrolls the wheel on a widget.
-mouse_drop		| A mouse release over a window that is registered as recipient of drag and drop.
-size			| A widget's size is changing.
-unload			| A form is closed by clicking the X button, only works for root widget.
-destroy			| A widget is about to be destroyed.
-focus			| A widget's focus is changed.
-key_down		| A keyboard is pressed on a focus widget.
-key_char		| The focus widget received a character.
-key_up			| A keyboard is released on a focus widget.
-shortkey		| The widgets received a shortkey message.
-elapse			| A widget received a tick that is sended by timer.
+`unload	` |`?`		| A form is closed by clicking the X button, only works for root widget.
+`elapse	` |`?`	| A widget received a tick that is sended by timer.
+`mouse_drop` |`?`| A mouse release over a window that is registered as recipient of drag and drop. deprecated??
+
 				
-An user-defined event function may have a parameter of type `const nana::eventinfo&` for queering the event information, such as mouse position.
+An user-defined event function may have a parameter of type `const nana::event_arg&` for queering the event information, such as mouse position.
 
 	void foo();
 	void foo_with_parameter(const nana::arg_mouse&);
