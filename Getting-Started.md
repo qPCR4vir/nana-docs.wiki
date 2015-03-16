@@ -191,12 +191,13 @@ By using the functor class template, we are able to make Nana C++ Library get ri
 ```
 There are four different types of event handlers that can be processed. It is flexible and reduce the complexity of study and use. 
 
-![Figure 2.1 Various methods to make events to respond click.] (https://github.com/qPCR4vir/nana-docs/blob/master/source/make_event.jpg)
+![Figure 2.1 Various methods to make events to respond click.] (https://raw.githubusercontent.com/qPCR4vir/nana-demo/master/Examples/events.png)
 
 In the previous example, we illustrated the use of std::function and the flexibility of using a 
 function object. Practically, creating a functor object is not required. Using these 
 functions this way instead of creating a functor: ?????
-
+example: 
+```cpp
 	int main() 
 	{ 
 		using namespace nana; 
@@ -211,6 +212,7 @@ functions this way instead of creating a functor: ?????
 		fm.show(); 
 		exec(); 
 	} 
+```
 #### Predefined Function Objects (deprecated - ?)
 
 Nana C++ Library includes many different predefined function objects. Using these 
@@ -221,29 +223,29 @@ a C++ program wants to close the form when the form is being clicked.
 	form.events().click(destroy(form)); 
 
 Please include <nana/gui/functional.hpp> before using these function objects. 
-
+```cpp
 	class destroy 
 	{ public: 
 		destroy(nana::window wd); 
 		void operator()() const; 
 	}; 
-
+```
 Destroy the window. 
-
+```cpp
 	class hide 
 	{ public: 
 		hide(nana::window wd); 
 		void operator()() const; 
 	}; 
-
+```
 Hide the window.
-
+```cpp
 	class show 
 	{ public: 
 		show(nana::window wd); 
 		void operator()() const; 
 	}; 
-
+```
 Show the window. 
 
 #### The Lambda Expression 
@@ -251,7 +253,7 @@ Show the window.
 A lambda expression is a mechanism for specifying a function object. The lambda 
 is a new feature that introduced into C++ language recently, the primary use for a 
 lambda is to specify a simple action to be performed by some functions. For example: 
-
+```cpp
 	#include <nana/gui/wvl.hpp> 
 	#include <iostream> 
 	int main() 
@@ -263,59 +265,21 @@ lambda is to specify a simple action to be performed by some functions. For exam
 		form.show(); 
 		nana::exec(); 
 	} 
-
+```
 The argument `[]{ std::cout<<"form is clicked"<<std::endl; }` is a "lambda" 
 (or "lambda function" or "lambda expression") in C++ language(C++11). A lambda starts with plain `[]`,
 and compound-state block `{}` defines a function body. In fact, A lambda defines an anonymous 
 function object, and therefore a lambda could be invoked through a function-call syntax. 
-
+```cpp
 	[]{ std::cout<<"hello, Nana"<<std::endl; }(); 
-
+```
 The use of lambda is creating an anonymous function object and so the arguments should be specified. For example: 
-
+```cpp
 	form.events().click( 
 			[](const nana::arg_mouse& ei) 
 			{ std::cout<<"mouse pos=("<<ei.pos.x<<", "<<ei.pos.y <<std::endl;} 
 		); 
-
+```
 The lambda-declarator `()` is used like a parameter-list. Let's stop the introduction to the lambda, if you want more details of lambda, please refer to other C++ books. 
-
-
-\section icon Window Icon
-There are two interfaces to set an icon for a window which is a root_widget, such as form 
-and nested_form, thay are defined in namespace nana::API.
-
-\code
-	void window_icon_default(const nana::paint::image&);
-	void window_icon(nana::window, const nana::paint::image&);
-\endcode
-
-window_icon_default() sets a default icon, and after calling it, all windows will set 
-the default icon automatically while they are creating.
-Although the Nana C++ Library is aimed for cross-platform, there is a distinction in Nana 
-between Windows and Linux(X11). The icon of a window only could be an ICON file in Windows. 
-If cross-platform is desired, the code should be treated differently.
-
-\code
-	using namespace nana;
-	form fm;
-	#if defined(NANA_WINDOWS)
-	API::window_icon(fm, nana::paint::image(STR("icon.ico")));
-	#else
-	API::window_icon(fm, nana::paint::image(STR("icon.bmp")));
-	#endif
-\endcode
-
-Under Windows, the icon of window is the icon of exe file usually, the icon file is 
-stored in the exe file as a resouce. To set the icon resouce for the window, we just 
-open the exe with class image in this way.
-
-	API::window_icon_default(nana::paint::image(STR("program.exe")));
-
-or
-
-	API::window_icon(a_form_object, nana::paint::image(STR("program.exe")));
-
-Posted in Nana C++ Library | Tags: c++, Cross-platform, gui, nana
 
 
