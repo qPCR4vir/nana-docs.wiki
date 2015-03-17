@@ -4,7 +4,7 @@
   + [Hello Word & Quit] (https://github.com/qPCR4vir/nana-docs/wiki/Hello-World)
 - [Getting Started](https://github.com/qPCR4vir/nana-docs/wiki/Getting-Started)
   + [Creating forms](https://github.com/qPCR4vir/nana-docs/wiki/Creating-forms)
-  + [Widgets]()
+  + [Widgets](https://github.com/qPCR4vir/nana-docs/wiki/Widgets)
   + [Colors and schemes]()
   + [Events](https://github.com/qPCR4vir/nana-docs/wiki/Event-Handling)
   + [Layot with `place`]()
