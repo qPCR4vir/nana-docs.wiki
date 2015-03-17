@@ -99,7 +99,7 @@ An user-defined event function may have a parameter of type `const nana::event_a
 	nana::button().events().click(foo);
 	nana::button().events().click(foo_with_parameter);
 	nana::button().events().click(user_def_functor());
-
+```
 `click()` returns a handle which may be used to uninstall the associated user-defined event function. Nana.GUI destroys the user-defined event function automatically when the widget is beginning to be destroyed.
 
 This just describes these raw events, but some widgets like nana::treebox provides some high-level events, 
