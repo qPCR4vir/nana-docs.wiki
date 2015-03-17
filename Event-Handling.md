@@ -139,8 +139,23 @@ The structure of mouse wheel event contains:
 		unsigned distance;	///< expressed in multiples or divisions of 120
 	};
 ```
-In an event handler function, we can refer to the structure by using `event_arg` object. ????????
+In an event handler function, we can refer to the structure by using `event_arg` or some other base argument.  
 For example: 
+```cpp
+void foo(const nana::arg_mouse& ae) 
+{ 
+    using namespace nana; 
+    switch(ea.evt_code) 
+    { default:            
+                          //refers to the structure of mouse events in arg_mouse. 
+             break; 
+    case evt_code::mouse_wheel: 
+                         //refers to the structure of mouse_wheel event. 
+            break; 
+    } 
+} 
+``` 
+or:
 ```cpp
 void foo(const nana::event_arg& ea) 
 { 
