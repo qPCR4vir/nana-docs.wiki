@@ -1,18 +1,18 @@
-- [Home] (https://github.com/qPCR4vir/nana-docs/wiki)
-- [Installation] (https://github.com/qPCR4vir/nana-docs/wiki/Installation)[:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm)
+- [Home] (https://github.com/qPCR4vir/nana-docs/wiki) [:books:](http://nanapro.org/en-us/help/index.htm)
+- [Installation] (https://github.com/qPCR4vir/nana-docs/wiki/Installation) [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm)
 - [Introduction] (https://github.com/qPCR4vir/nana-docs/wiki/Introduction)
   + [Hello Word & Quit] (https://github.com/qPCR4vir/nana-docs/wiki/Hello-World)
 - [Getting Started](https://github.com/qPCR4vir/nana-docs/wiki/Getting-Started)
   + [Creating forms](https://github.com/qPCR4vir/nana-docs/wiki/Creating-forms)
-  + [Widgets](https://github.com/qPCR4vir/nana-docs/wiki/Widgets)[:books:](http://nanapro.org/en-us/help/widgets/overview.htm) :construction:
-  + [Colors and schemes](https://github.com/qPCR4vir/nana-docs/wiki/Colors-and-schemes) :construction:
-  + [Layot with `place`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place) :construction:
-  + [Events](https://github.com/qPCR4vir/nana-docs/wiki/Event-Handling)
-  + [`msgbox`](https://github.com/qPCR4vir/nana-docs/wiki/Message-box), [`filebox`]() :construction:
+  + [Widgets:construction:](https://github.com/qPCR4vir/nana-docs/wiki/Widgets) [:books:](http://nanapro.org/en-us/help/widgets/overview.htm) 
+  + [Colors and schemes :construction:](https://github.com/qPCR4vir/nana-docs/wiki/Colors-and-schemes) [:books:](http://sourceforge.net/p/nanapro/blog/2015/01/tour-of-nana-10/)
+  + [Layot with `place`:construction:](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place) [:books:](http://nanapro.org/en-us/help/utilities/place.htm)
+  + [Events](https://github.com/qPCR4vir/nana-docs/wiki/Event-Handling) [:books:](http://nanapro.org/en-us/help/core/events.htm)
+  + [`msgbox`:construction:](https://github.com/qPCR4vir/nana-docs/wiki/Message-box) [:books:](http://nanapro.org/en-us/help/utilities/msgbox.htm), [`filebox`]() [:books:](http://nanapro.org/en-us/help/utilities/filebox.htm) 
 - [Advanced topics] (https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics)
-  + [`Inputbox`]() [:books:](http://nanapro.org/en-us/help/utilities/inputbox.htm):construction:
+  + [`Inputbox`:construction:]() [:books:](http://nanapro.org/en-us/help/utilities/inputbox.htm)
   + [Implement a widget](https://github.com/qPCR4vir/nana-docs/wiki/Implement-a-widget)
   + [Prevent GUI blocking](https://github.com/qPCR4vir/nana-docs/wiki/Prevent-GUI-blocking)
-  + [Enable png](https://github.com/qPCR4vir/nana-docs/wiki/Enable-the-PNG-support)
+  + [Enable png](https://github.com/qPCR4vir/nana-docs/wiki/Enable-the-PNG-support) [:books:](http://sourceforge.net/p/nanapro/blog/2014/12/enable-the-png-support-for-nana-c-library/)
 - [Examples](https://github.com/qPCR4vir/nana-docs/wiki/Examples)
 
