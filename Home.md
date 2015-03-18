@@ -1,7 +1,7 @@
 # Nana C++ library.                
-### [nanapro.org](http://nanapro.org/) | [GitHub](https://github.com/cnjinhao/nana) | [Sourceforge](https://sourceforge.net/projects/nanapro/) | [Help](http://nanapro.org/en-us/help/index.htm)
+### [nanapro.org](http://nanapro.org/) | [GitHub](https://github.com/cnjinhao/nana) :octocat: | [Sourceforge](https://sourceforge.net/projects/nanapro/) | [Help :books: ](http://nanapro.org/en-us/help/index.htm)
 
-## What is [Nana C++ Library](https://github.com/cnjinhao/nana)? 
+## What is [Nana C++ Library :octocat:](https://github.com/cnjinhao/nana) ? 
 
 The Nana project is aimed at providing a software framework for cross-platform GUI programming, 
 with commponents, such as graphics user interface and threads. Nana is a free/open-source 
@@ -16,7 +16,7 @@ Nana is a free/open-source library, it is distributed under *Boost Software Lice
 which is a lax, permissive non-copyleft free software license. Now, Nana is trying to 
 build an active developer community to give help in using this library.
 
-## [Installation](https://github.com/qPCR4vir/nana-docs/wiki/Installation) 
+## [Installation](https://github.com/qPCR4vir/nana-docs/wiki/Installation) [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm)
 ## [Introduction](https://github.com/qPCR4vir/nana-docs/wiki/Introduction)    
  [Threading] (https://github.com/qPCR4vir/nana-docs/wiki/Threading)  
  [RAII](https://github.com/qPCR4vir/nana-docs/wiki/RAII)  
