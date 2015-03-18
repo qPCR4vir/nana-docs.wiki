@@ -1,7 +1,7 @@
 # Nana C++ library.                
-### [nanapro.org:books:](http://nanapro.org/) | [GitHub](https://github.com/cnjinhao/nana) :octocat: | [Sourceforge](https://sourceforge.net/projects/nanapro/) | [Help :books: ](http://nanapro.org/en-us/help/index.htm)
+### [nanapro.org:books:](http://nanapro.org/) | [GitHub](https://github.com/cnjinhao/nana) :octocat: | [Sourceforge](https://sourceforge.net/projects/nanapro/) & [Blog:books:](http://sourceforge.net/p/nanapro/blog/) | [Help :books: ](http://nanapro.org/en-us/help/index.htm)
 :books: External alternative link to documentation provided by [Jin Hao:octocat:](https://github.com/cnjinhao)  
-:octocat: Link point to some GitHub page.
+:octocat: alternative link that point to some other GitHub page.
 ## What is [Nana C++ Library :octocat:](https://github.com/cnjinhao/nana) ? 
 
 The Nana project is aimed at providing a software framework for cross-platform GUI programming, 
