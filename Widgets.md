@@ -1,6 +1,6 @@
 # Widget abstract base
 # Widgets
-[button](http://nanapro.org/en-us/help/widgets/button.htm), [combox](http://nanapro.org/en-us/help/widgets/combox.htm), [label](http://nanapro.org/en-us/help/widgets/label.htm), [listbox](http://nanapro.org/en-us/help/widgets/listbox.htm), [treebox](http://nanapro.org/en-us/help/widgets/treebox.htm)   
+[button](http://nanapro.org/en-us/help/widgets/button.htm), [combox](http://nanapro.org/en-us/help/widgets/combox.htm), [label](http://nanapro.org/en-us/help/widgets/label.htm), [listbox](http://nanapro.org/en-us/help/widgets/listbox.htm), [treebox](http://nanapro.org/en-us/help/widgets/treebox.htm), categorize, checkbox, date_chooser, form, nested_form, frame, menu, menubar, panel, picture, progress, radio_group, scroll, slider, spinbox, tabbar, textbox, toolbar
  
 Name | Picture
 -----------------|--------
