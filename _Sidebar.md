@@ -10,7 +10,7 @@
   + [Events](https://github.com/qPCR4vir/nana-docs/wiki/Event-Handling)
   + [`msgbox`](https://github.com/qPCR4vir/nana-docs/wiki/Message-box), [`filebox`]() :construction:
 - [Advanced topics] (https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics)
-  + [`Inputbox`]() :construction:
+  + [`Inputbox`]() [:books:](http://nanapro.org/en-us/help/utilities/inputbox.htm):construction:
   + [Implement a widget](https://github.com/qPCR4vir/nana-docs/wiki/Implement-a-widget)
   + [Prevent GUI blocking](https://github.com/qPCR4vir/nana-docs/wiki/Prevent-GUI-blocking)
   + [Enable png](https://github.com/qPCR4vir/nana-docs/wiki/Enable-the-PNG-support)
