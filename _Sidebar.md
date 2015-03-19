@@ -5,7 +5,7 @@
 - [Getting Started](https://github.com/qPCR4vir/nana-docs/wiki/Getting-Started)
   + [Creating forms](https://github.com/qPCR4vir/nana-docs/wiki/Creating-forms)
   + [Widgets:construction:](https://github.com/qPCR4vir/nana-docs/wiki/Widgets) [:books:](http://nanapro.org/en-us/help/widgets/overview.htm) 
-  + [Colors and schemes :construction:](https://github.com/qPCR4vir/nana-docs/wiki/Colors-and-schemes) [:books:](http://sourceforge.net/p/nanapro/blog/2015/01/tour-of-nana-10/)
+  + [Colors & schemes :construction:](https://github.com/qPCR4vir/nana-docs/wiki/Colors-and-schemes) [:books:](http://sourceforge.net/p/nanapro/blog/2015/01/tour-of-nana-10/)
   + [Layot with `place`:construction:](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place) [:books:](http://nanapro.org/en-us/help/utilities/place.htm)
   + [Events](https://github.com/qPCR4vir/nana-docs/wiki/Event-Handling) [:books:](http://nanapro.org/en-us/help/core/events.htm)
   + [`msgbox`:construction:](https://github.com/qPCR4vir/nana-docs/wiki/Message-box) [:books:](http://nanapro.org/en-us/help/utilities/msgbox.htm), [`filebox`]() [:books:](http://nanapro.org/en-us/help/utilities/filebox.htm) 
