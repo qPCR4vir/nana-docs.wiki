@@ -26,3 +26,4 @@ int main()
     ::nana::exec();
 }
 ```
+![](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/drawing.png)
