@@ -14,5 +14,7 @@
   + [Implement a widget](https://github.com/qPCR4vir/nana-docs/wiki/Implement-a-widget)
   + [Prevent GUI blocking](https://github.com/qPCR4vir/nana-docs/wiki/Prevent-GUI-blocking)
   + [Enable png](https://github.com/qPCR4vir/nana-docs/wiki/Enable-the-PNG-support) [:books:](http://sourceforge.net/p/nanapro/blog/2014/12/enable-the-png-support-for-nana-c-library/)
+  + [graphics:construction:](https://github.com/qPCR4vir/nana-docs/wiki/graphics) 
+    - [`drawing`:construction:]()[:books:](http://nanapro.org/en-us/help/utilities/drawing.htm)
 - [Examples:construction:](https://github.com/qPCR4vir/nana-docs/wiki/Examples)
 
