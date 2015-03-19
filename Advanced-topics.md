@@ -5,7 +5,7 @@ See also:
   + [Implement a widget](https://github.com/qPCR4vir/nana-docs/wiki/Implement-a-widget)
   + [Prevent GUI blocking](https://github.com/qPCR4vir/nana-docs/wiki/Prevent-GUI-blocking)
   + [Enable png](https://github.com/qPCR4vir/nana-docs/wiki/Enable-the-PNG-support)
-
+ + [The tabstop in Nana.GUI](https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics#the-tabstop-in-nanagui)
 
 ## Think about the Design  
 Assuming the design of a framework that generates some data and it requires a module 
