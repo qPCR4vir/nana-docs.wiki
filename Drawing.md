@@ -7,19 +7,21 @@ The drawing function self is a callable object taking a reference to an [`graphi
 
 Draw a 10 X 10 red rectangle at point(5,5) of a form (and a line diagonal): [:octocat:](https://github.com/qPCR4vir/nana-demo/edit/master/Examples/draw.cpp)  
 ```cpp
-#include <nana/gui.hpp>
+#include <nana/gui/wvl.hpp>
 
 int main()
 {
-     using namespace nana;
-     form fm;
-     drawing dw{fm}.draw([](paint::graphics& graph)
-     {
-         graph.rectangle(rectangle{5, 5, 55, 55},0xff0000, true);
-         graph.line(5, 5, 55, 55, 0xFFFFFF);
-     });
-     dw.update();
-     fm.show();
-     exec();
-}	
-```
+    using namespace nana;
+
+    form fm;
+    drawing dw(fm);
+    dw.draw([](paint::graphics& graph)
+    {
+        graph.rectangle(rectangle{5, 5, 50, 50}, true, colors::red );
+        graph.line(point(5, 5), point(55, 55), colors::blue);
+    });
+
+    dw.update();
+    fm.show();
+    ::nana::exec();
+}```
