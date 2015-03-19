@@ -1,4 +1,4 @@
- :construction: [:books:](http://nanapro.org/en-us/help/utilities/drawing.htm)
+ :construction: [:books:](http://nanapro.org/en-us/help/utilities/drawing.htm)  
 The wrapper class `drawing` provides interfaces to draw graphics on the surface of a widget, having only a handle (`nana::window`) to it. 
 Once the wrapper is created you use the functions `draw` or `draw_diehard` to set the function you want to be used to draw on the surface of the widget. The difference between the two versions is that the drawing functions set with `draw` are all unset with `clear()`, while `draw_diehard` return a handle (of type diehard_t) which you need to pass to erase to unset the drawing function. 
 The drawing function self is a callable object taking a reference to an graphics object and returning void. Every time the widget redraws, this drawing method will be applied. 
