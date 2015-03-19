@@ -1,59 +1,12 @@
  :construction: [:books:](http://nanapro.org/en-us/help/utilities/drawing.htm)
-The wrapper class `drawing` provides interfaces to draw graphics on the surface of a widget, having only a handle (`nana::window`) to it. You specifies a drawing method, and then everytime the widget redraws, the drawing method will be applied. 
+The wrapper class `drawing` provides interfaces to draw graphics on the surface of a widget, having only a handle (`nana::window`) to it. 
+Once the wrapper is created you use the functions `draw` or `draw_diehard` to set the function you want to be used to draw on the surface of the widget. The difference between the two versions is that the drawing functions set with `draw` are all unset with `clear()`, while `draw_diehard` return a handle (of type diehard_t) which you need to pass to erase to unset the drawing function. 
+The drawing function self is a callable object taking a reference to an graphics object and returning void. Every time the widget redraws, this drawing method will be applied. 
 
-Member types: `draw_fn_t` and `diehard_t`:`std::function<void(paint::graphics&)>` A function object type, wappers a function to draw.
-A handle to a drawing method.
-
-drawing(window handle);
-
-determines whether the drawing object is invalid
-
-Modifiers
-draw
-
-sets a drawing function.
-
-void draw(const draw_fn_t& draw_fn);
-
-void draw(draw_fn_t&& draw_fn);
-draw_fn - 
-
-a drawing function.
-
-draw_diehard
-
-sets a diehard drawing function.
-
-diehard_t draw_diehard(const draw_fn_t& draw_fn);
-
-diehard_t draw_diehard(draw_fn_t&& draw_fn);
-
-A diehard drawing function is a drawing function, but it will not be removed by clear().
-draw_fn - 
-
-a drawing function.
-
-erase
-
-erases a diehard drawing function
-
-void erase(diehard_t handle);
-
-handle - 
-
-the handle to a drawing function
-
-clear
-
-clears all non-diehard drawing functions
-
-void clear();
-
- 
-
-Example
+#### Example:
 
 Draw a 10 X 10 red rectangle at point(5,5) 
+```cpp
 #include <nana/gui.hpp>
 
 int main()
@@ -68,3 +21,4 @@ int main()
      fm.show();
      exec();
 }	
+```
