@@ -1,5 +1,5 @@
  :construction: [:books:](http://nanapro.org/en-us/help/utilities/drawing.htm)
-The class `drawing` provides interfaces to draw graphics on the surface of a widget, having only a handle (`nana::window`) to it. You specifies a drawing method, and then everytime the widget redraws, the drawing method will be applied. 
+The wrapper class `drawing` provides interfaces to draw graphics on the surface of a widget, having only a handle (`nana::window`) to it. You specifies a drawing method, and then everytime the widget redraws, the drawing method will be applied. 
 
 Member types: `draw_fn_t` and `diehard_t`:`std::function<void(paint::graphics&)>` A function object type, wappers a function to draw.
 A handle to a drawing method.
