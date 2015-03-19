@@ -5,7 +5,7 @@ The drawing function self is a callable object taking a reference to an [`graphi
 
 #### Example:
 
-Draw a 10 X 10 red rectangle at point(5,5) of a form (and a line diagonal): [:octocat:](https://github.com/qPCR4vir/nana-demo/edit/master/Examples/draw.cpp)  
+Draw a 50 X 50 red rectangle at point(5,5) of a form (and a line diagonal): [:octocat:](https://github.com/qPCR4vir/nana-demo/edit/master/Examples/draw.cpp)  
 ```cpp
 #include <nana/gui/wvl.hpp>
 
