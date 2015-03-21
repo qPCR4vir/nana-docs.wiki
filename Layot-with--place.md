@@ -1,4 +1,4 @@
-[:books:](http://nanapro.org/en-us/help/utilities/place.htm)  [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d1/d87/classnana_1_1panel.html)  :construction:  
+[:books:](http://nanapro.org/en-us/help/utilities/place.htm)  [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d1/d87/classnana_1_1panel.html)   
 The class place is used for layout management. Generally, an object of class place binds to a widget, and automatically positions and resizes the widgets which are the children of the that widget.
 The desired format or layout is set with `div(const char* div_text);` which cause a default or root field (surface of the attached widget), to be divided into others fields in the specified manner using the position rules described below. Then the children widgets are inserted into the desired field for layouting using a map-like notation. If the field name specified is not (or will not) present in the `div-text`, an invisible field is creates and all widgets corresponding to the field will be hidden. An entire field can be temporary retired from the view using `field_display(const char* name, bool display);`. A widget can be retired from a field using `erase(window handle);`. A field can be also set invisible with `field_visible(const char* name, bool visibility);`. The difference is that an invisible field still occupy the space, while a field not displayed - not. Finally `collocate();` collocates the fields and widgets through the rule set in `div()`. 
 In most cases, place collocates automatically when the binded window resizes. But when you reset a new divide text `collocate()` should be invoked manually, otherwise the widgets will not be positioned until the place binded window is resized.  
@@ -256,7 +256,7 @@ The combination of these divide-texts:
 ```
     <><weight=80% vertical <><weight=70% vertical <vertical textboxs><weight=25 buttons>><>><>
 ```
-Let's start programming: [:octocat:](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_login.cpp)  
+Let's start programming: [:octocat:](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_login.cpp) :construction:    
 ```cpp
     #include <nana/gui/wvl.hpp>
     #include <nana/gui/place.hpp>
