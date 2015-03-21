@@ -135,8 +135,17 @@ The keyword variable is an unspecified value. It is interpreted differently by d
     }
     ```
     ![Place Grid](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_grid.png)  
-
-+ gap  
++ **collapse**  
+    Merges blocks.
+    ```
+    <grid=[3,2] collapse(0,1,3,1)>
+    ```
+    It can be specified with more than one collapse, but overlapped collapses will be ignored.  
+    ```
+    <grid=[3,2] collapse(0,1,3,1) collapse(1,1,2,2)>
+    ```
+    The second collapse is ignored, because of overlap with the first.  
++ **gap**  
      It specifies a gap in pixel between widgets in any field.
     ```
         <grid [3, 2] gap=5>
@@ -144,10 +153,10 @@ The keyword variable is an unspecified value. It is interpreted differently by d
 3. An illustration for the place.
 
     Let's create a user interface for login validation. The program GUI looks like:
-    ![](place_illustrate.png)
+    ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_illustrate.png)
 
     First of all, we should divide the form into fields. For this result, it may be divided like this
-    ![Divided into fields](place_illustrate_divided.png)
+    ![Divided into fields](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_illustrate_divided.png)
 
     The divide-text of red rectangle should be:
 
@@ -174,11 +183,11 @@ The keyword variable is an unspecified value. It is interpreted differently by d
     These 2 fields we will refer to and then insert widgets into them, so a name is given for each field.
 
     The combination of these divide-texts:
-
+    ```
         <><weight=80% vertical <><weight=70% vertical <vertical textboxs><weight=25 buttons>><>><>
-
+    ```
     Let's start programming:
-    \code
+    ```cpp
     #include <nana/gui/wvl.hpp>
     #include <nana/gui/place.hpp>
     #include <nana/gui/widgets/button.hpp>
@@ -222,6 +231,6 @@ The keyword variable is an unspecified value. It is interpreted differently by d
         fm.show();
         exec();
     }
-    \endcode
+    ```
     \example place_login.cpp
-    ![](place_illustrate.png)
+    ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_illustrate.png)
