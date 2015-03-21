@@ -1,7 +1,12 @@
 [:books:](http://nanapro.org/en-us/help/utilities/place.htm)  [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d1/d87/classnana_1_1panel.html)  :construction:  
 The class place is used for layout management. Generally, an object of class place binds to a widget, and automatically positions and resizes the widgets which are the children of the that widget.
-The desired format or layout is set with `div(const char* div_text);` which cause a default or root field (surface of the attached widget), to be divided into others fields in the specified manner using the position rules described below. Then the children widgets are inserted into the desired field for layouting using a map-like notation. If the field name specified is not (or will not) present in the `div-text`, an invisible field is creates and all widgets corresponding to the field will be hidden. An entire field can be temporary retired from the view using `field_display(const char* name, bool display);`. A widget can be retired from a field using `erase(window handle);`. A field can be also set invisible with `field_visible(const char* name, bool visibility);`. The difference is that an invisible field still occupy the space, while a field not displayed - not. Finally `collocate();` collocates the fields and widgets through the rule set in `div()`.
+The desired format or layout is set with `div(const char* div_text);` which cause a default or root field (surface of the attached widget), to be divided into others fields in the specified manner using the position rules described below. Then the children widgets are inserted into the desired field for layouting using a map-like notation. If the field name specified is not (or will not) present in the `div-text`, an invisible field is creates and all widgets corresponding to the field will be hidden. An entire field can be temporary retired from the view using `field_display(const char* name, bool display);`. A widget can be retired from a field using `erase(window handle);`. A field can be also set invisible with `field_visible(const char* name, bool visibility);`. The difference is that an invisible field still occupy the space, while a field not displayed - not. Finally `collocate();` collocates the fields and widgets through the rule set in `div()`. 
 In most cases, place collocates automatically when the binded window resizes. But when you reset a new divide text `collocate()` should be invoked manually, otherwise the widgets will not be positioned until the place binded window is resized.  
+
+*In develop:*   
+- `void modify (const char *field_name, const char *div_text)` method to modifie a specified field. 
+- `template<typename Panel , typename... Args> void dock (const char *dockname, Args &&...args)`  - Add a panel factory  
+
 The field is a basic concept for place. There are four different types of fields. Each type describes how widgets are positioned. These types of fields are: 
  
 Field type | Description
@@ -11,23 +16,26 @@ Vertical   | Widgets are positioned vertically, such as the items in a menu.
 Grid       | Widgets are positioned like a grid, such as keys on the keyboard.
 Splitter   | A splitter bar is used for adjusting the size of fields on both sides of it. 
 
-The syntax of divide-text.
-
-    The divide-text is used to divide a widget into fields to position and resize its children widgets.
-
-    + Define a field
-
+### The syntax of divide-text.
+The divide-text is used to divide a widget into fields to position and resize its children widgets.
++ Define a field  
+```
         <>
-
-    + Fields can be nested.
-
+```
++ Fields can be nested.  
+```
         <<>>
-
-    + Root field
-
+```
++ Root field  
     There is an implicit root field. All the fields defined by divide-text are children of root field.
++ Splitter bar 
+```
+<a>|<b> *or* <a>|30<b> *or* <a>|30%<b> 
+```
+Sets a splitter bar between field a and b. When a number is specified behind |, it stands for an initial weight of right field. 30% indicates the pixels = (weight of a + weight of b)*30%
+ Attributes weight will be ignored if right field is specified. 
 
-    + Specify attributes for a field.
++ Specify attributes for a field.
 
     __name__ : Specify an  identifier for a name of field 
 
