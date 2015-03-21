@@ -40,7 +40,7 @@ When a number is specified behind `|`, it stands for an initial weight of the ri
 ```
 [1,2,3]
 ```
-An array that has 1, 2 and 3 three elements.
+An array that has the elements 1, 2 and 3 - three elements.
 ```
 [1,2,3,repeated]
 ```
@@ -52,62 +52,72 @@ The keyword variable is an unspecified value. It is interpreted differently by d
 
 ### Specify attributes for a field.
 
-+ name
++ name  
     Specify an  identifier for a name of field 
-
-    < __id_you_specified__ > :  The field is named `id_you_specified`, and we can refer to it by using: 
-    `place_obj.field("id_you_specified")`.
-
-    __vertical__ : Specify a field wich all its children fields laied out vertical. 
-    If it is not specified, its children fields are laied out horizontally defaultly. For example:
-    \code
-    place plc(fm);
+    ```
+    < __id_you_specified__ >  
+    ```
+    The field is named `id_you_specified`, and we can refer to it by using: 
+    ```
+    place_obj.field("id_you_specified")
+    ```
+    *or*
+    ```
+    place_obj["id_you_specified"]
+    ```
++ **vertical** or **vert**   
+    Specify a field wich all its children fields laied out vertical. If it is not specified, its children fields are laied out horizontally defaultly. For example:
+    ```cpp
+    place plc(fm);      // fm is an instance of ::nana::form
 
     plc.div("<abc>");
-    plc.field("abc") << btn0 << btn1 << btn2 << btn3 ;
+    plc.field("abc") << btn0 << btn1 << btn2 << btn3 ; // These buttons are children of fm.
     plc.collocate();
-    \endcode
-    ![Place Horizontal](place_horizontal.png)
+    ```
+    ![Place Horizontal](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_horizontal.png)
 
     If we replace this line:
-
+    ```
         plc.div("<abc>");
-
+    ```
     into
-
+    ```
         plc.div("<vertical abc>");
-
+    ```
     we will get
 
-    ![Place Vertical](place_vertical.png)
+    ![Place Vertical](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_vertical.png)
 
-    __weight__ : It stands for the width or height of a field. It depends on the type of its owner field's layout.
++ **weight**  
+     It stands for the width or height of a field. It depends on the type of its owner field's layout.
 
     Specify the weight in pixel:
-
+    ```
         <abc><weight=200 def>
-
+    ```
     If the width of the form is 1000px, the field `abc` is 800px and `def` is 200.
-
+    ```
         <abc><weight=60% def><ghi>
-
+    ```
     If the width of form is 1000px, the field `abc` is 200px, `def` is 600px and `ghi` is 200px.
 
-    __grid [X, Y]__ : It specifies a field that lays its children widgets out as a grid.
-
++ grid [X, Y]  
+     It specifies a field that lays its children widgets out as a grid.
+    ```
         <grid [3, 2]>
-
+    ```
     The field is divided a 3 X 2 grid.
-
+    ```cpp
         place plc(fm);
         plc.div("<grid [3, 2] abc>");
         plc.field("abc")<<btn0<<btn1<<btn2<<plc.room(btn3, 3, 1);
     ![Place Grid](place_grid.png)
-
-    __gap__ : It specifies a gap in pixel between widgets in any field.
-
+    ```
++ gap  
+     It specifies a gap in pixel between widgets in any field.
+    ```
         <grid [3, 2] gap=5>
-
+    ```
 3. An illustration for the place.
 
     Let's create a user interface for login validation. The program GUI looks like:
