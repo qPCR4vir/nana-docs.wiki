@@ -256,7 +256,7 @@ The combination of these divide-texts:
 ```
     <><weight=80% vertical <><weight=70% vertical <vertical textboxs><weight=25 buttons>><>><>
 ```
-Let's start programming: [:octocat:](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_login.cpp) :construction:    
+Let's start programming: [:octocat:](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/place_login.cpp) :construction:    
 ```cpp
     #include <nana/gui/wvl.hpp>
     #include <nana/gui/place.hpp>
