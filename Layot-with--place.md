@@ -158,8 +158,8 @@ The keyword variable is an unspecified value. It is interpreted differently by d
      It specifies a gap in pixel between widgets in any field.
     ```
         <grid [3, 2] gap=5>
-    ```
-        ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_gap.png)
+    ```  
+![](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_gap.png)
 
     When a field is a grid, gap can be specified by an Array, but it always uses the first element, other elements will be ignored.  
     the first element of array is variable for gap, the variable here is interpreted as zero. 
@@ -184,23 +184,23 @@ Specifies the empty space at sides of the place field. It can have from 1 to 4 v
     ```cpp
     <margin=[10,20,30,40]>
     ```
-    top margin      = 10
-    right margin   = 20
-    bottom margin = 30
-    left margin    = 40
+    top margin      = 10  
+    right margin   = 20  
+    bottom margin = 30  
+    left margin    = 40  
 
     ```cpp
     <margin=[10,20,30]>
     ```
-    top margin      = 10
-    right margin   = 20
-    bottom margin = 30  
+    top margin      = 10  
+    right margin   = 20  
+    bottom margin = 30    
 
     ```cpp
     <margin=[10,20]>
     ```
-    top and bottom margin = 10
-    left and right margin = 20  
+    top and bottom margin = 10  
+    left and right margin = 20    
 
     ```
     <margin=[10]>
@@ -211,11 +211,11 @@ Specifies the empty space at sides of the place field. It can have from 1 to 4 v
     ```
     top, right, bottom and left margin = 10
 
-If variable is specified in the array, it stands for zero. 
+If variable is specified in the array, it stands for zero.   
     ```
     <margin=[variable]>
     ```    
-    top margin = 0
+    top margin = 0  
     ```
     <margin=[variable,repeated]>
     ```
