@@ -302,5 +302,6 @@ Let's start programming:
         exec();
     }
 ```
- [Example:](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_login.cpp)
+ [Example:](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_login.cpp)  
+
 ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_illustrate.png)
