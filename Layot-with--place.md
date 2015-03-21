@@ -133,8 +133,9 @@ The keyword variable is an unspecified value. It is interpreted differently by d
        btns.back()->caption(L"Button");
        plc.field("abc")<<btns.back()->handle();
     }
-    ```
     ![Place Grid](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_grid.png)  
+    ```
+
 + **collapse**  
     Merges blocks.
     ```
@@ -142,14 +143,71 @@ The keyword variable is an unspecified value. It is interpreted differently by d
     ```
     It can be specified with more than one collapse, but overlapped collapses will be ignored.  
     ```
-    <grid=[3,2] collapse(0,1,3,1) collapse(1,1,2,2)>
+    <grid=[3,2] collapse(0,1,3,1) collapse(1,1,2,2)> 
+        ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_collapse.png)
     ```
     The second collapse is ignored, because of overlap with the first.  
 + **gap**  
      It specifies a gap in pixel between widgets in any field.
     ```
         <grid [3, 2] gap=5>
+        ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_illustrate.png)
     ```
+    When a field is a grid, gap can be specified by an Array, but it always uses the first element, other elements will be ignored.  
+    the first element of array is variable for gap, the variable here is interpreted as zero. 
+    ```
+    <grid=[3,3] gap=[variable]>
+    ```
+    is equal to
+    ```
+    <grid=[3,3] gap=0>
+    ```
+    The gap can also work with arrange.
+    ```
+    <arrange=80 gap=5>
+    gap=5 is equal to gap=[5,repeated]
+        ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_arrange_gap.png)
+    ```
+    Gaps only appear between widgets. 
+    gap interprets an array differently than other attributes. Refer to margin and arrange for more details. 
+
+
+  
+margin
+
+Specifies the empty space at sides of the place field. It can have from 1 to 4 values
+
+<margin=[10,20,30,40]>
+    top margin      = 10
+    right margin   = 20
+    bottom margin = 30
+    left margin    = 40
+
+
+<margin=[10,20,30]>
+    top margin      = 10
+    right margin   = 20
+    bottom margin = 30
+
+
+<margin=[10,20]>
+    top and bottom margin = 10
+    left and right margin = 20
+
+
+<margin=[10]>
+    top margin = 10
+
+
+<margin=20>
+    top, right, bottom and left margin = 10
+
+If variable is specified in the array, it stands for zero. 
+<margin=[variable]>
+    top margin = 0
+ <margin=[variable,repeated]>
+    top, right, bottom and left margin = 0
+
 3. An illustration for the place.
 
     Let's create a user interface for login validation. The program GUI looks like:
