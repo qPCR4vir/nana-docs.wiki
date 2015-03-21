@@ -208,17 +208,17 @@ Specifies the empty space at sides of the place field. It can have from 1 to 4 v
     top margin = 10
     ```
     <margin=20>
-    ```
+    ```  
     top, right, bottom and left margin = 10
 
-If variable is specified in the array, it stands for zero.   
+    If variable is specified in the array, it stands for zero.   
     ```
     <margin=[variable]>
     ```    
     top margin = 0  
     ```
     <margin=[variable,repeated]>
-    ```
+    ```  
     top, right, bottom and left margin = 0
 
 ### An illustration for the place.
