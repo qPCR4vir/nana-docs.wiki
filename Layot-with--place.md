@@ -100,32 +100,24 @@ The keyword variable is an unspecified value. It is interpreted differently by d
         <abc><weight=60% def><ghi>
     ```
     If the width of form is 1000px, the field `abc` is 200px, `def` is 600px and `ghi` is 200px.
-min/max
-
-Specifies the minimized or maximized weight for a field.
- If a field is specified with weight and min/max at same time, the weight attribute will be ignored. 
-
-
-
-  
-arrange
-
-Specifies weights for a group of widgets.
-
-place.div("<abc arrange=[50,100]>");
- place.field("abc")<<btn0<<btn1;
- 
-
-If the number of widgets in the field is larger than the number of elements in arrange, the extra widgets will be resized by place. 
-place.div("<abc arrange=[50,100]>");
- place.field("abc")<<btn0<<btn1<<btn2<<btn3;
-
-
-Specifies variable in the array, it indicates a corresponding widget's weight is not specified, the widget will be resized by place. 
-place.div("<abc arrange=[30,variable,60,repeated]>");
- place.field("abc")<<btn0<<btn1<<btn2<<btn3<<btn4<<btn5<<btn3;
-
-
++ **min** or **max**
+    Specifies the minimized or maximized weight for a field.  If a field is specified with weight and min/max at same time, the weight attribute will be ignored.  
++ **arrange**  
+    Specifies weights for a group of widgets.
+    ```
+    place.div("<abc arrange=[50,100]>");
+    place.field("abc")<<btn0<<btn1;
+    ```
+    If the number of widgets in the field is larger than the number of elements in arrange, the extra widgets will be resized by place. 
+    ```
+    place.div("<abc arrange=[50,100]>");
+    place.field("abc")<<btn0<<btn1<<btn2<<btn3;
+    ```
+    Specifie `variable` in the array to indicates a corresponding widget's weight is not specified, and the widget will be resized by place. 
+    ```
+    place.div("<abc arrange=[30,variable,60,repeated]>");
+    place.field("abc")<<btn0<<btn1<<btn2<<btn3<<btn4<<btn5<<btn3;
+    ```
 + **grid [X, Y]**  
      It specifies a field that lays its children widgets out as a grid.
     ```
