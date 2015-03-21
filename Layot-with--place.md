@@ -176,7 +176,7 @@ The keyword variable is an unspecified value. It is interpreted differently by d
     ```
     `gap=5` is equal to `gap=[5,repeated]`
 
-        ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_arrange_gap.png)
+    ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_arrange_gap.png)
 
     Gaps only appear between widgets. gap interprets an array differently than other attributes. Refer to margin and arrange for more details. 
 + **margin**  
