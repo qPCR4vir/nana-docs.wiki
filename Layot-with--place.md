@@ -28,16 +28,32 @@ The divide-text is used to divide a widget into fields to position and resize it
 ```
 + Root field  
     There is an implicit root field. All the fields defined by divide-text are children of root field.
+
 + Splitter bar 
 ```
-<a>|<b> *or* <a>|30<b> *or* <a>|30%<b> 
+<a>|<b> or <a>|30<b> or <a>|30%<b> ; <horizontal <a>|<b>> ; <vertical <a>|<b>>
 ```
-Sets a splitter bar between field a and b. When a number is specified behind |, it stands for an initial weight of right field. 30% indicates the pixels = (weight of a + weight of b)*30%
- Attributes weight will be ignored if right field is specified. 
+Sets a splitter bar between field `a` and `b`. It can be vertical or horizontal.   
+When a number is specified behind `|`, it stands for an initial weight of the right field. `30%` indicates the percent of total pixels = (weight of `a` + weight of `b`)*30%. In such cases the attribute weight will be ignored if specified for `a` or `b`.  
 
-+ Specify attributes for a field.
++ Array 
+```
+[1,2,3]
+```
+An array that has 1, 2 and 3 three elements.
+```
+[1,2,3,repeated]
+```
+The keyword repeated indicates the array is countless, and its elements are 1,2,3,1,2,3,1,2,3...
+```
+[1,2,variable,3]
+```
+The keyword variable is an unspecified value. It is interpreted differently by different attributes of field(`arrange`, `gap`, `margin`). Refer to *Attributes of field* section for more details. 
 
-    __name__ : Specify an  identifier for a name of field 
+### Specify attributes for a field.
+
++ name
+    Specify an  identifier for a name of field 
 
     < __id_you_specified__ > :  The field is named `id_you_specified`, and we can refer to it by using: 
     `place_obj.field("id_you_specified")`.
