@@ -3,7 +3,7 @@ The class place is used for layout management. Generally, an object of class pla
 The desired format or layout is set with `div(const char* div_text);` which cause a default or root field (surface of the attached widget), to be divided into others fields in the specified manner using the position rules described below. Then the children widgets are inserted into the desired field for layouting using a map-like notation. If the field name specified is not (or will not) present in the `div-text`, an invisible field is creates and all widgets corresponding to the field will be hidden. An entire field can be temporary retired from the view using `field_display(const char* name, bool display);`. A widget can be retired from a field using `erase(window handle);`. A field can be also set invisible with `field_visible(const char* name, bool visibility);`. The difference is that an invisible field still occupy the space, while a field not displayed - not. Finally `collocate();` collocates the fields and widgets through the rule set in `div()`. 
 In most cases, place collocates automatically when the binded window resizes. But when you reset a new divide text `collocate()` should be invoked manually, otherwise the widgets will not be positioned until the place binded window is resized.  
 
-*In develop:*   
+*In develop:*   :construction:  
 - `void modify (const char *field_name, const char *div_text)` method to modifie a specified field. 
 - `template<typename Panel , typename... Args> void dock (const char *dockname, Args &&...args)`  - Add a panel factory  
 
@@ -119,17 +119,23 @@ The keyword variable is an unspecified value. It is interpreted differently by d
     place.field("abc")<<btn0<<btn1<<btn2<<btn3<<btn4<<btn5<<btn3;
     ```
 + **grid [X, Y]**  
-     It specifies a field that lays its children widgets out as a grid.
+     It specifies a field that lays its children widgets out as a grid. For example into a 3x2 block
     ```
         <grid [3, 2]>
     ```
-    The field is divided a 3 X 2 grid.
+    The field is divided a 3 X 2 grid. For 3x3:
     ```cpp
-        place plc(fm);
-        plc.div("<grid [3, 2] abc>");
-        plc.field("abc")<<btn0<<btn1<<btn2<<plc.room(btn3, 3, 1);
-    ![Place Grid](place_grid.png)
+    place plc(fm);
+    plc.div("< abc grid=[3,3]> ");
+    std::vector<std::shared_ptr<button>> btns;
+    for(auto i = 0; i < 9; ++i) {
+       btns.emplace_back(new button(fm));
+       btns.back()->caption(L"Button");
+       plc.field("abc")<<btns.back()->handle();
+    }
     ```
+    ![Place Grid](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_grid.png)  
+
 + gap  
      It specifies a gap in pixel between widgets in any field.
     ```
