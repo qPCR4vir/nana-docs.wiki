@@ -194,29 +194,34 @@ Specifies the empty space at sides of the place field. It can have from 1 to 4 v
     ```
     top margin      = 10
     right margin   = 20
-    bottom margin = 30
+    bottom margin = 30  
+
     ```cpp
     <margin=[10,20]>
     ```
     top and bottom margin = 10
-    left and right margin = 20
+    left and right margin = 20  
+
     ```
     <margin=[10]>
     ```
     top margin = 10
-
     ```
     <margin=20>
     ```
     top, right, bottom and left margin = 10
 
 If variable is specified in the array, it stands for zero. 
-<margin=[variable]>
+    ```
+    <margin=[variable]>
+    ```    
     top margin = 0
- <margin=[variable,repeated]>
+    ```
+    <margin=[variable,repeated]>
+    ```
     top, right, bottom and left margin = 0
 
-3. An illustration for the place.
+### An illustration for the place.
 
     Let's create a user interface for login validation. The program GUI looks like:
     ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_illustrate.png)
@@ -225,23 +230,23 @@ If variable is specified in the array, it stands for zero.
     ![Divided into fields](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_illustrate_divided.png)
 
     The divide-text of red rectangle should be:
-
+    ```
         <><weight=80% vertical children_fields_of_red_rectangle><>
-
+    ```
     The root field is horizontal defaultly, so these 3 fields are laied out horizontally. 
     The red rectangle in the middle takes 80% spaces, we specify its weight is 80%. 
     As you see, the children of red rectangle are laied out vertically, it should be specified by vertical.
 
     The divide-text of orange rectangle:
-
+    ```
         <><weight=70% vertical children_fields_of_orange_rectangle><>
-
+    ```
     The orange rectangle is laied out in the middle about 70% space, it also specified with vertical.
 
     The divide-text of green rectangle and blue rectangle:
-
+    ```
         <vertical textboxs><weight=25 buttons>
-
+    ```
     The widgets in green rectangle are laied out vertically, and widgets in blue rectangle are laied 
     out horizontally, so we only specify the vertical for the green rectangle. 
     And the blue rectangle manages buttons and it is horizontal, in other words, the height of 
