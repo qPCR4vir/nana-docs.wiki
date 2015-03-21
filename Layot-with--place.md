@@ -221,7 +221,7 @@ Specifies the empty space at sides of the place field. It can have from 1 to 4 v
     ```  
     top, right, bottom and left margin = 0
 
-### An illustration for the place.
+### An illustration for the place. :construction: 
 
 Let's create a user interface for login validation. The program GUI looks like:
 ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_illustrate.png)
