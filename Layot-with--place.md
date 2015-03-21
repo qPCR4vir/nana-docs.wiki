@@ -102,18 +102,23 @@ The keyword variable is an unspecified value. It is interpreted differently by d
     If the width of form is 1000px, the field `abc` is 200px, `def` is 600px and `ghi` is 200px.
 + **min** or **max**
     Specifies the minimized or maximized weight for a field.  If a field is specified with weight and min/max at same time, the weight attribute will be ignored.  
+
 + **arrange**  
-    Specifies weights for a group of widgets.
+    Specifies weights for a group of widgets.  
+
     ```
     place.div("<abc arrange=[50,100]>");
     place.field("abc")<<btn0<<btn1;
     ```
-    If the number of widgets in the field is larger than the number of elements in arrange, the extra widgets will be resized by place. 
+    ![Place Vertical](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_arrange.png)  
+
+    If the number of widgets in the field is larger than the number of elements in arrange, the extra widgets will be resized by place.   
+
     ```
     place.div("<abc arrange=[50,100]>");
     place.field("abc")<<btn0<<btn1<<btn2<<btn3;
     ```
-    Specifie `variable` in the array to indicates a corresponding widget's weight is not specified, and the widget will be resized by place. 
+    Specifie `variable` in the array to indicates a corresponding widget's weight is not specified, and the widget will be resized by place.  
     ```
     place.div("<abc arrange=[30,variable,60,repeated]>");
     place.field("abc")<<btn0<<btn1<<btn2<<btn3<<btn4<<btn5<<btn3;
