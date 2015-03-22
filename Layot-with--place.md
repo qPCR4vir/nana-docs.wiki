@@ -244,7 +244,7 @@ The divide-text of orange rectangle:
 The orange rectangle is laied out in the middle about 70% space, it also specified with vertical.
 The divide-text of green rectangle and blue rectangle:
 ```
-   <vertical textboxs><weight=25 buttons>
+   <vertical weight=60 gap=10 textboxs><weight=25 gap=10 buttons>
 ```
 The widgets in green rectangle are laied out vertically, and widgets in blue rectangle are laied 
 out horizontally, so we only specify the vertical for the green rectangle. 
@@ -265,7 +265,7 @@ Let's start programming: [:octocat:](https://github.com/qPCR4vir/nana-demo/blob/
 
     int main()
     {
-        using namespace nana::gui;
+        using namespace nana;
 
                  //Define widgets
         form fm;
@@ -282,16 +282,16 @@ Let's start programming: [:octocat:](https://github.com/qPCR4vir/nana-demo/blob/
         place plc(fm);
 
                 //Divide the form into fields
-        plc.div("<><weight=80% vertical<><weight=70% vertical<vertical textboxs><weight=25 buttons>><>><>");
+        plc.div("<><weight=80% vertical<><weight=70% vertical<vertical weight=60 gap=10 textboxs><weight=25 gap=10 buttons>><>><>");
 
         //Insert widgets
 
         //The field textboxs is vertical, it automatically adjusts the widgets' top
         //and height. The usr and pswd are single-line textboxs, and we should specify
         //them with a fixed height.
-        plc.field("textboxs")<<plc.fixed(usr, 25)<<10<<plc.fixed(pswd, 25);
+        plc.field("textboxs")<< usr  << pswd ;
 
-        plc.field("buttons")<<login<<10<<cancel;
+        plc.field("buttons") <<login << cancel;
 
         //Finially, the widgets should be collocated.
         //Do not miss this line, otherwise the widgets are not collocated
