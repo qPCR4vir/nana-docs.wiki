@@ -19,10 +19,16 @@ Splitter   | A splitter bar is used for adjusting the size of fields on both sid
 ## The syntax of divide-text.
 ### Simbols and keywords
 [`<` and `>`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#-define-a-field), 
-[`|`](), 
-[`[` and `]`](), 
-[`repeated`](), 
-[`variable`](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), []().
+[`|`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#splitter-bar), 
+[`%`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#splitter-bar),
+[`[` and `]`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#array), 
+[`repeated`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#repeated), 
+[`variable`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#variable), 
+[`vertical` or `vert`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#vertical-or-vert), 
+[](), 
+[](), 
+[](), 
+[](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), []().
 The divide-text is used to divide a widget into fields to position and resize its children widgets.
 #### Define a field  
 ```
@@ -60,21 +66,21 @@ The keyword variable is an unspecified value. It is interpreted differently by d
 
 ### Specify attributes for a field.
 
-#### **name**  
-    Specify an  identifier for a name of field 
+#### name
+Specify an  identifier for a name of field 
     ```
     < __id_you_specified__ >  
     ```
-    The field is named `id_you_specified`, and we can refer to it by using: 
+The field is named `id_you_specified`, and we can refer to it by using: 
     ```
     place_obj.field("id_you_specified")
     ```
-    *or*
+*or*
     ```
     place_obj["id_you_specified"]
     ```
-#### **vertical** or **vert**   
-    Specify a field wich all its children fields laied out vertical. If it is not specified, its children fields are laied out horizontally defaultly. For example:
+#### vertical or vert   
+Specify a field wich all its children fields laied out vertical. If it is not specified, its children fields are laied out horizontally defaultly. For example:
     ```cpp
     place plc(fm);      // fm is an instance of ::nana::form
 
@@ -82,32 +88,32 @@ The keyword variable is an unspecified value. It is interpreted differently by d
     plc.field("abc") << btn0 << btn1 << btn2 << btn3 ; // These buttons are children of fm.
     plc.collocate();
     ```
-    ![Place Horizontal](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_horizontal.png)
+![Place Horizontal](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_horizontal.png)
 
-    If we replace this line:
+If we replace this line:
     ```
         plc.div("<abc>");
     ```
-    into
+into
     ```
         plc.div("<vertical abc>");
     ```
-    we will get
+we will get
 
-    ![Place Vertical](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_vertical.png)
+![Place Vertical](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_vertical.png)
 
-#### **weight**  
-     It stands for the width or height of a field. It depends on the type of its owner field's layout.
+#### weight 
+It stands for the width or height of a field. It depends on the type of its owner field's layout.
 
-    Specify the weight in pixel:
+Specify the weight in pixel:
     ```
         <abc><weight=200 def>
     ```
-    If the width of the form is 1000px, the field `abc` is 800px and `def` is 200.
+If the width of the form is 1000px, the field `abc` is 800px and `def` is 200.
     ```
         <abc><weight=60% def><ghi>
     ```
-    If the width of form is 1000px, the field `abc` is 200px, `def` is 600px and `ghi` is 200px.
+If the width of form is 1000px, the field `abc` is 200px, `def` is 600px and `ghi` is 200px.
 #### **min** or **max**
     Specifies the minimized or maximized weight for a field.  If a field is specified with weight and min/max at same time, the weight attribute will be ignored.  
 
