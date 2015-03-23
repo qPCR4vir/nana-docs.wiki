@@ -20,6 +20,13 @@ int main()
     {
         graph.rectangle(rectangle{5, 5, 50, 50}, true, colors::red );
         graph.line(point(5, 5), point(55, 55), colors::blue);
+        graph.line_begin(200,100);
+        graph.line_to(point(300,300));
+        graph.line_to(point(100,200));
+        graph.line_to(point(300,200));
+        graph.line_to(point(100,300));
+        graph.line_to(point(200,100));
+
     });
 
     dw.update();
@@ -29,4 +36,4 @@ int main()
 ```
 ![](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/drawing.png)
 
-See also [Draw-through of Form](Draw-through of Form) to draw graphics directly on the system native window. By using this feature, it is possible to render graphics with OpenGL and DX.   
+See also [Draw-through of Form:books:](Draw-through of Form) to draw graphics directly on the system native window. By using this feature, it is possible to render graphics with OpenGL and DX.   
