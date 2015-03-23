@@ -169,7 +169,7 @@ It can be specified with more than one collapse, but overlapped collapses will b
 The second collapse is ignored, because of overlap with the first.  
 
 #### **gap**  
-     It specifies a gap in pixel between widgets in any field.
+It specifies a gap in pixel between widgets in any field.
 ```
         <grid [3, 2] gap=5>
 ```  
@@ -188,52 +188,52 @@ The gap can also work with arrange.
 ```
     <arrange=80 gap=5>
 ```
-    `gap=5` is equal to `gap=[5,repeated]`
+`gap=5` is equal to `gap=[5,repeated]`
 
-    ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_arrange_gap.png)
+![](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_arrange_gap.png)
 
-    Gaps only appear between widgets. gap interprets an array differently than other attributes. Refer to margin and arrange for more details. 
+Gaps only appear between widgets. gap interprets an array differently than other attributes. Refer to margin and arrange for more details. 
 #### **margin**  
 Specifies the empty space at sides of the place field. It can have from 1 to 4 values
-    ```cpp
+```cpp
     <margin=[10,20,30,40]>
-    ```
-    top margin      = 10  
-    right margin   = 20  
-    bottom margin = 30  
-    left margin    = 40  
+```
+top margin      = 10  
+right margin   = 20  
+bottom margin = 30  
+left margin    = 40  
 
-    ```cpp
+```cpp
     <margin=[10,20,30]>
-    ```
-    top margin      = 10  
-    right margin   = 20  
-    bottom margin = 30    
+```
+top margin      = 10  
+right margin   = 20  
+bottom margin = 30    
 
-    ```cpp
+```cpp
     <margin=[10,20]>
-    ```
-    top and bottom margin = 10  
-    left and right margin = 20    
+```
+top and bottom margin = 10  
+left and right margin = 20    
 
-    ```
+```
     <margin=[10]>
-    ```
-    top margin = 10
-    ```
+```
+top margin = 10
+```
     <margin=20>
-    ```  
-    top, right, bottom and left margin = 10
+```  
+top, right, bottom and left margin = 10
 
-    If variable is specified in the array, it stands for zero.   
-    ```
+If variable is specified in the array, it stands for zero.   
+```
     <margin=[variable]>
-    ```    
-    top margin = 0  
-    ```
+```    
+top margin = 0  
+```
     <margin=[variable,repeated]>
-    ```  
-    top, right, bottom and left margin = 0
+```  
+top, right, bottom and left margin = 0
 
 ### An illustration for the place.  
 
