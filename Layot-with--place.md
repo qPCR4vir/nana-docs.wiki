@@ -138,7 +138,7 @@ If the width of form is 1000px, the field `abc` is 200px, `def` is 600px and `gh
     place.field("abc")<<btn0<<btn1<<btn2<<btn3<<btn4<<btn5<<btn3;
 ```
 #### **grid [X, Y]**  
-     It specifies a field that lays its children widgets out as a grid. For example into a 3x2 block
+It specifies a field that lays its children widgets out as a grid. For example into a 3x2 block
 ```
         <grid [3, 2]>
 ```
