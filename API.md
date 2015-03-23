@@ -1,0 +1,1 @@
+A set of basic functions, to implement much of the functionality of most classes normally in user code, like widgets. This fuctions can be also called by the user diretly. 
