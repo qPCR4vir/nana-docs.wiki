@@ -22,13 +22,17 @@ Splitter   | A splitter bar is used for adjusting the size of fields on both sid
 [`|`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#splitter-bar), 
 [`%`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#splitter-bar),
 [`[` and `]`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#array), 
+[`arrange`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#arrange), 
+[`collapse`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#collapse), 
+[`gap`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#gap), 
+[`grid`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#grid-x-y), 
+[`margin`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#margin) 
+[`min` or `max`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#min-or-max), 
 [`repeated`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#repeated), 
 [`variable`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#variable), 
 [`vertical` or `vert`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#vertical-or-vert), 
-[](), 
-[](), 
-[](), 
-[](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), []().
+[`weight`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#weight), 
+
 The divide-text is used to divide a widget into fields to position and resize its children widgets.
 #### Define a field  
 ```
@@ -115,24 +119,24 @@ If the width of the form is 1000px, the field `abc` is 800px and `def` is 200.
 ```
 If the width of form is 1000px, the field `abc` is 200px, `def` is 600px and `ghi` is 200px.
 #### min or max
-    Specifies the minimized or maximized weight for a field.  If a field is specified with weight and min/max at same time, the weight attribute will be ignored.  
+Specifies the minimized or maximized weight for a field.  If a field is specified with weight and min/max at same time, the weight attribute will be ignored.  
 
 #### arrange  
-    Specifies weights for a group of widgets.  
+Specifies weights for a group of widgets.  
 
 ```
     place.div("<abc arrange=[50,100]>");
     place.field("abc")<<btn0<<btn1;
 ```
-    ![Place Vertical](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_arrange.png)  
+![Place Vertical](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_arrange.png)  
 
-    If the number of widgets in the field is larger than the number of elements in arrange, the extra widgets will be resized by place.   
+If the number of widgets in the field is larger than the number of elements in arrange, the extra widgets will be resized by place.   
 
 ```
     place.div("<abc arrange=[50,100]>");
     place.field("abc")<<btn0<<btn1<<btn2<<btn3;
 ```
-    Specifie `variable` in the array to indicates a corresponding widget's weight is not specified, and the widget will be resized by place.  
+Specifie `variable` in the array to indicates a corresponding widget's weight is not specified, and the widget will be resized by place.  
 ```
     place.div("<abc arrange=[30,variable,60,repeated]>");
     place.field("abc")<<btn0<<btn1<<btn2<<btn3<<btn4<<btn5<<btn3;
