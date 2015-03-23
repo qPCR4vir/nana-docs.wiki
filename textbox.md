@@ -3,8 +3,7 @@
 
 Interface for textbox to define a group of highlighted words:    
 `set_highlight()` defines a scheme.
-`set_keywords()` appends the strings to the specified scheme, and these two bool parameters represent "case sensitive" and "whole word match".
-
+`set_keywords()` appends the strings to the specified scheme, and these two bool parameters represent "case sensitive" and "whole word match".  
 It's easy-to-use.
 
 ```cpp
