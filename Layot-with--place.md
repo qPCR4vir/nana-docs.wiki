@@ -91,13 +91,13 @@ Specify a field wich all its children fields laied out vertical. If it is not sp
 ![Place Horizontal](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_horizontal.png)
 
 If we replace this line:  
-    ```
+```
         plc.div("<abc>");
-    ```
-into  
-    ```
+```
+into   
+```
         plc.div("<vertical abc>");
-    ```
+```
 we will get  
 
 ![Place Vertical](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_vertical.png)
@@ -106,44 +106,44 @@ we will get
 It stands for the width or height of a field. It depends on the type of its owner field's layout.
 
 Specify the weight in pixel:
-    ```
+```
         <abc><weight=200 def>
-    ```
+```
 If the width of the form is 1000px, the field `abc` is 800px and `def` is 200.
-    ```
+```
         <abc><weight=60% def><ghi>
-    ```
+```
 If the width of form is 1000px, the field `abc` is 200px, `def` is 600px and `ghi` is 200px.
-#### **min** or **max**
+#### min or max
     Specifies the minimized or maximized weight for a field.  If a field is specified with weight and min/max at same time, the weight attribute will be ignored.  
 
-#### **arrange**  
+#### arrange  
     Specifies weights for a group of widgets.  
 
-    ```
+```
     place.div("<abc arrange=[50,100]>");
     place.field("abc")<<btn0<<btn1;
-    ```
+```
     ![Place Vertical](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_arrange.png)  
 
     If the number of widgets in the field is larger than the number of elements in arrange, the extra widgets will be resized by place.   
 
-    ```
+```
     place.div("<abc arrange=[50,100]>");
     place.field("abc")<<btn0<<btn1<<btn2<<btn3;
-    ```
+```
     Specifie `variable` in the array to indicates a corresponding widget's weight is not specified, and the widget will be resized by place.  
-    ```
+```
     place.div("<abc arrange=[30,variable,60,repeated]>");
     place.field("abc")<<btn0<<btn1<<btn2<<btn3<<btn4<<btn5<<btn3;
-    ```
+```
 #### **grid [X, Y]**  
      It specifies a field that lays its children widgets out as a grid. For example into a 3x2 block
-    ```
+```
         <grid [3, 2]>
-    ```
-    The field is divided a 3 X 2 grid. For 3x3:
-    ```cpp
+```
+The field is divided a 3 X 2 grid. For 3x3:
+```cpp
     place plc(fm);
     plc.div("< abc grid=[3,3]> ");
     std::vector<std::shared_ptr<button>> btns;
@@ -152,42 +152,42 @@ If the width of form is 1000px, the field `abc` is 200px, `def` is 600px and `gh
        btns.back()->caption(L"Button");
        plc.field("abc")<<btns.back()->handle();
     }
-    ```
-    ![Place Grid](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_grid.png)  
+```
+![Place Grid](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_grid.png)  
 
 #### **collapse**  
-    Merges blocks.
-    ```
+Merges blocks.
+```
     <grid=[3,2] collapse(0,1,3,1)>
-    ```
-    ![Place Grid](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_collapse.png)  
+```
+![Place Grid](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_collapse.png)  
 
-    It can be specified with more than one collapse, but overlapped collapses will be ignored.  
-    ```
+It can be specified with more than one collapse, but overlapped collapses will be ignored.  
+```
     <grid=[3,2] collapse(0,1,3,1) collapse(1,1,2,2)> 
-    ```
-    The second collapse is ignored, because of overlap with the first.  
+```
+The second collapse is ignored, because of overlap with the first.  
 
 #### **gap**  
      It specifies a gap in pixel between widgets in any field.
-    ```
+```
         <grid [3, 2] gap=5>
-    ```  
+```  
 ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_gap.png)
 
-    When a field is a grid, gap can be specified by an Array, but it always uses the first element, other elements will be ignored.  
-    the first element of array is variable for gap, the variable here is interpreted as zero. 
-    ```
+When a field is a grid, gap can be specified by an Array, but it always uses the first element, other elements will be ignored.  
+the first element of array is variable for gap, the variable here is interpreted as zero. 
+```
     <grid=[3,3] gap=[variable]>
-    ```
-    is equal to
-    ```
+```
+is equal to
+```
     <grid=[3,3] gap=0>
-    ```
-    The gap can also work with arrange.
-    ```
+```
+The gap can also work with arrange.
+```
     <arrange=80 gap=5>
-    ```
+```
     `gap=5` is equal to `gap=[5,repeated]`
 
     ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_arrange_gap.png)
