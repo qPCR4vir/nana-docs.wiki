@@ -20,35 +20,39 @@ Splitter   | A splitter bar is used for adjusting the size of fields on both sid
 ### Simbols and keywords
 [`<` and `>`](), 
 [`|`](), 
-[`\[` and `\]`](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), []().
+[`[` and `]`](), 
+[`repeated`](), 
+[`variable`](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), []().
 The divide-text is used to divide a widget into fields to position and resize its children widgets.
-+ Define a field  
+#### + Define a field  
 ```
         <>
 ```
-+ Fields can be nested.  
+#### + Fields can be nested.  
 ```
         <<>>
 ```
-+ Root field  
+#### + Root field  
     There is an implicit root field. All the fields defined by divide-text are children of root field.
 
-+ Splitter bar 
+#### + Splitter bar 
 ```
 <a>|<b> or <a>|30<b> or <a>|30%<b> ; <horizontal <a>|<b>> ; <vertical <a>|<b>>
 ```
 Sets a splitter bar between field `a` and `b`. It can be vertical or horizontal.   
 When a number is specified behind `|`, it stands for an initial weight of the right field. `30%` indicates the percent of total pixels = (weight of `a` + weight of `b`)*30%. In such cases the attribute weight will be ignored if specified for `a` or `b`.  
 
-+ Array 
+#### + Array 
 ```
 [1,2,3]
 ```
 An array that has the elements 1, 2 and 3 - three elements.
+#### repeated
 ```
 [1,2,3,repeated]
 ```
 The keyword repeated indicates the array is countless, and its elements are 1,2,3,1,2,3,1,2,3...
+#### variable
 ```
 [1,2,variable,3]
 ```
