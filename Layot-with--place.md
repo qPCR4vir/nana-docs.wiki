@@ -18,31 +18,31 @@ Splitter   | A splitter bar is used for adjusting the size of fields on both sid
 
 ## The syntax of divide-text.
 ### Simbols and keywords
-[`<` and `>`](), 
+[`<` and `>`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#-define-a-field), 
 [`|`](), 
 [`[` and `]`](), 
 [`repeated`](), 
 [`variable`](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), []().
 The divide-text is used to divide a widget into fields to position and resize its children widgets.
-#### + Define a field  
+#### Define a field  
 ```
         <>
 ```
-#### + Fields can be nested.  
+#### Fields can be nested.  
 ```
         <<>>
 ```
-#### + Root field  
-    There is an implicit root field. All the fields defined by divide-text are children of root field.
+#### Root field  
+There is an implicit root field. All the fields defined by divide-text are children of root field.
 
-#### + Splitter bar 
+#### Splitter bar 
 ```
 <a>|<b> or <a>|30<b> or <a>|30%<b> ; <horizontal <a>|<b>> ; <vertical <a>|<b>>
 ```
 Sets a splitter bar between field `a` and `b`. It can be vertical or horizontal.   
 When a number is specified behind `|`, it stands for an initial weight of the right field. `30%` indicates the percent of total pixels = (weight of `a` + weight of `b`)*30%. In such cases the attribute weight will be ignored if specified for `a` or `b`.  
 
-#### + Array 
+#### Array 
 ```
 [1,2,3]
 ```
@@ -60,7 +60,7 @@ The keyword variable is an unspecified value. It is interpreted differently by d
 
 ### Specify attributes for a field.
 
-+ **name**  
+#### **name**  
     Specify an  identifier for a name of field 
     ```
     < __id_you_specified__ >  
@@ -73,7 +73,7 @@ The keyword variable is an unspecified value. It is interpreted differently by d
     ```
     place_obj["id_you_specified"]
     ```
-+ **vertical** or **vert**   
+#### **vertical** or **vert**   
     Specify a field wich all its children fields laied out vertical. If it is not specified, its children fields are laied out horizontally defaultly. For example:
     ```cpp
     place plc(fm);      // fm is an instance of ::nana::form
@@ -96,7 +96,7 @@ The keyword variable is an unspecified value. It is interpreted differently by d
 
     ![Place Vertical](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_vertical.png)
 
-+ **weight**  
+#### **weight**  
      It stands for the width or height of a field. It depends on the type of its owner field's layout.
 
     Specify the weight in pixel:
@@ -108,10 +108,10 @@ The keyword variable is an unspecified value. It is interpreted differently by d
         <abc><weight=60% def><ghi>
     ```
     If the width of form is 1000px, the field `abc` is 200px, `def` is 600px and `ghi` is 200px.
-+ **min** or **max**
+#### **min** or **max**
     Specifies the minimized or maximized weight for a field.  If a field is specified with weight and min/max at same time, the weight attribute will be ignored.  
 
-+ **arrange**  
+#### **arrange**  
     Specifies weights for a group of widgets.  
 
     ```
@@ -131,7 +131,7 @@ The keyword variable is an unspecified value. It is interpreted differently by d
     place.div("<abc arrange=[30,variable,60,repeated]>");
     place.field("abc")<<btn0<<btn1<<btn2<<btn3<<btn4<<btn5<<btn3;
     ```
-+ **grid [X, Y]**  
+#### **grid [X, Y]**  
      It specifies a field that lays its children widgets out as a grid. For example into a 3x2 block
     ```
         <grid [3, 2]>
@@ -149,7 +149,7 @@ The keyword variable is an unspecified value. It is interpreted differently by d
     ```
     ![Place Grid](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_grid.png)  
 
-+ **collapse**  
+#### **collapse**  
     Merges blocks.
     ```
     <grid=[3,2] collapse(0,1,3,1)>
@@ -162,7 +162,7 @@ The keyword variable is an unspecified value. It is interpreted differently by d
     ```
     The second collapse is ignored, because of overlap with the first.  
 
-+ **gap**  
+#### **gap**  
      It specifies a gap in pixel between widgets in any field.
     ```
         <grid [3, 2] gap=5>
@@ -187,7 +187,7 @@ The keyword variable is an unspecified value. It is interpreted differently by d
     ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_arrange_gap.png)
 
     Gaps only appear between widgets. gap interprets an array differently than other attributes. Refer to margin and arrange for more details. 
-+ **margin**  
+#### **margin**  
 Specifies the empty space at sides of the place field. It can have from 1 to 4 values
     ```cpp
     <margin=[10,20,30,40]>
