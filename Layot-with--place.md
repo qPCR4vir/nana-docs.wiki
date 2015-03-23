@@ -67,38 +67,38 @@ The keyword variable is an unspecified value. It is interpreted differently by d
 ### Specify attributes for a field.
 
 #### name
-Specify an  identifier for a name of field 
-    ```
+Specify an  identifier for a name of field   
+```
     < __id_you_specified__ >  
-    ```
-The field is named `id_you_specified`, and we can refer to it by using: 
-    ```
+```
+The field is named `id_you_specified`, and we can refer to it by using:   
+```
     place_obj.field("id_you_specified")
-    ```
-*or*
-    ```
+```
+*or*  
+```
     place_obj["id_you_specified"]
-    ```
+```
 #### vertical or vert   
-Specify a field wich all its children fields laied out vertical. If it is not specified, its children fields are laied out horizontally defaultly. For example:
-    ```cpp
+Specify a field wich all its children fields laied out vertical. If it is not specified, its children fields are laied out horizontally defaultly. For example:  
+```cpp
     place plc(fm);      // fm is an instance of ::nana::form
 
     plc.div("<abc>");
     plc.field("abc") << btn0 << btn1 << btn2 << btn3 ; // These buttons are children of fm.
     plc.collocate();
-    ```
+```
 ![Place Horizontal](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_horizontal.png)
 
-If we replace this line:
+If we replace this line:  
     ```
         plc.div("<abc>");
     ```
-into
+into  
     ```
         plc.div("<vertical abc>");
     ```
-we will get
+we will get  
 
 ![Place Vertical](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_vertical.png)
 
