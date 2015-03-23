@@ -242,19 +242,20 @@ The divide-text of orange rectangle:
     <><weight=70% vertical children_fields_of_orange_rectangle><>
 ```
 The orange rectangle is laied out in the middle about 70% space, it also specified with vertical.
-The divide-text of green rectangle and blue rectangle:
+The divide-text of green and blue rectangles:
 ```
-   <vertical weight=60 gap=10 textboxs><weight=25 gap=10 buttons>
+   <vertical gap=10 textboxs arrange=[25,25]>  <weight=25 gap=10 buttons>
 ```
 The widgets in green rectangle are laied out vertically, and widgets in blue rectangle are laied 
 out horizontally, so we only specify the vertical for the green rectangle. 
+The usr and pswd are single-line textboxs, and we should specify them with a fixed height.
 And the blue rectangle manages buttons and it is horizontal, in other words, the height of 
 blue rectangle is same as buttons', so we specify its weight is 25 pixels. 
-These 2 fields we will refer to and then insert widgets into them, so a name is given for each field.
+We will refer to these 2 fields to insert widgets into them, so a name is given for each field.
 
 The combination of these divide-texts:
 ```
-    <><weight=80% vertical <><weight=70% vertical <vertical textboxs><weight=25 buttons>><>><>
+    <><weight=80% vertical <><weight=70% vertical <vertical gap=10 textboxs arrange=[25,25]>  <weight=25 gap=10 buttons>><>><>
 ```
 Let's start programming: [:octocat:](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/place_login.cpp) :construction:    
 ```cpp
@@ -267,28 +268,25 @@ Let's start programming: [:octocat:](https://github.com/qPCR4vir/nana-demo/blob/
     {
         using namespace nana;
 
-                 //Define widgets
+                 // Define widgets
         form fm;
-        textbox usr(fm), pswd(fm);
-        button login(fm), cancel(fm);
+        textbox usr  {fm},   
+                pswd {fm};
+        button  login {fm, STR("Login")}, 
+                cancel{fm, STR("Cancel")};
 
-        usr.tip_string(STR("User:")).multi_lines(false);
+        usr .tip_string(STR("User:")    ).multi_lines(false);
         pswd.tip_string(STR("Password:")).multi_lines(false).mask('*');
 
-        login.caption(STR("Login"));
-        cancel.caption(STR("Cancel"));
+                // Define a place for the form.
+        place plc {fm};
 
-                //Define a place for the form.
-        place plc(fm);
-
-                //Divide the form into fields
-        plc.div("<><weight=80% vertical<><weight=70% vertical<vertical weight=60 gap=10 textboxs><weight=25 gap=10 buttons>><>><>");
+                // Divide the form into fields
+        plc.div("<><weight=80% vertical<><weight=70% vertical <vertical gap=10 textboxs arrange=[25,25]>  <weight=25 gap=10 buttons> ><>><>");
 
         //Insert widgets
 
-        //The field textboxs is vertical, it automatically adjusts the widgets' top
-        //and height. The usr and pswd are single-line textboxs, and we should specify
-        //them with a fixed height.
+        //The field textboxs is vertical, it automatically adjusts the widgets' top and height. 
         plc.field("textboxs")<< usr  << pswd ;
 
         plc.field("buttons") <<login << cancel;
