@@ -10,7 +10,7 @@
   + [Events](https://github.com/qPCR4vir/nana-docs/wiki/Event-Handling) [:books:](http://nanapro.org/en-us/help/core/events.htm)
   + [`msgbox`:construction:](https://github.com/qPCR4vir/nana-docs/wiki/Message-box) [:books:](http://nanapro.org/en-us/help/utilities/msgbox.htm), [`filebox`]() [:books:](http://nanapro.org/en-us/help/utilities/filebox.htm) 
 - [Advanced topics] (https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics)
-  + [`Inputbox`:construction:]() [:books:](http://nanapro.org/en-us/help/utilities/inputbox.htm)
+  + [`Inputbox`:construction:](https://github.com/qPCR4vir/nana-docs/wiki/inputbox) [:books:](http://nanapro.org/en-us/help/utilities/inputbox.htm)
   + [Implement a widget](https://github.com/qPCR4vir/nana-docs/wiki/Implement-a-widget)
   + [Prevent GUI blocking](https://github.com/qPCR4vir/nana-docs/wiki/Prevent-GUI-blocking)
   + [Enable png](https://github.com/qPCR4vir/nana-docs/wiki/Enable-the-PNG-support) [:books:](http://sourceforge.net/p/nanapro/blog/2014/12/enable-the-png-support-for-nana-c-library/)
