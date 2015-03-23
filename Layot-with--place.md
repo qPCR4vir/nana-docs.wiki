@@ -16,7 +16,11 @@ Vertical   | Widgets are positioned vertically, such as the items in a menu.
 Grid       | Widgets are positioned like a grid, such as keys on the keyboard.
 Splitter   | A splitter bar is used for adjusting the size of fields on both sides of it. 
 
-### The syntax of divide-text.
+## The syntax of divide-text.
+### Simbols and keywords
+[`<` and `>`](), 
+[`|`](), 
+[`\[` and `\]`](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), [](), []().
 The divide-text is used to divide a widget into fields to position and resize its children widgets.
 + Define a field  
 ```
