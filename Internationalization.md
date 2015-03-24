@@ -36,11 +36,11 @@ int main()
 }
 ```
 
-![Screens ](https://github.com/qPCR4vir/nana-docs/blob/master/source/Quit.jpg)
+![Screens ](https://github.com/qPCR4vir/nana-docs/blob/master/source/i18n_overview.jpg)
 
 In this example, there are 2 languages files:
 
-![Language files](https://github.com/qPCR4vir/nana-docs/blob/master/source/Quit.jpg)
+![Language files](https://github.com/qPCR4vir/nana-docs/blob/master/source/i18n_language_files.jpg)
 
 `%arg0` and `%arg1` in language files refers to arguments. These arguments are specified by the call of `i18n()`.
 
@@ -90,7 +90,7 @@ int main()
     fm.show();
     exec();
 }
-```cpp
+```
 
 When the language file is changed, the button will automatically update the caption.
 
