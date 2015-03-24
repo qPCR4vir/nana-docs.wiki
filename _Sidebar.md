@@ -24,6 +24,7 @@
  - [`drawing`](https://github.com/qPCR4vir/nana-docs/wiki/Drawing)[:books:](http://nanapro.org/en-us/help/utilities/drawing.htm)
  - [fonts :construction: ]()
  - [Display & screen :construction: ]() [:books:](http://nanapro.org/en-us/help/utilities/screen.htm)
+ - [Image :construction: ]() [:octocat:](file:///C:/Prog/ExtLib/nana.dev.Doxygen/html/d9/de1/classnana_1_1paint_1_1image.html)
 + [`API`](https://github.com/qPCR4vir/nana-docs/wiki/API) :construction:  [:books:](http://nanapro.org/en-us/help/utilities/drawing.htm)
 + [Internationalization](https://github.com/qPCR4vir/nana-docs/wiki/Internationalization)
 + [timer :construction: ]()  [:books:](http://nanapro.org/en-us/help/utilities/timer.htm)
