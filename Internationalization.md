@@ -36,11 +36,11 @@ int main()
 }
 ```
 
-![Screens ]()
+![Screens ](https://github.com/qPCR4vir/nana-docs/blob/master/source/Quit.jpg)
 
 In this example, there are 2 languages files:
 
-![Language files]()
+![Language files](https://github.com/qPCR4vir/nana-docs/blob/master/source/Quit.jpg)
 
 `%arg0` and `%arg1` in language files refers to arguments. These arguments are specified by the call of `i18n()`.
 
