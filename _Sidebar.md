@@ -29,6 +29,7 @@
 + [Internationalization](https://github.com/qPCR4vir/nana-docs/wiki/Internationalization)
 + [timer :construction: ]()  [:books:](http://nanapro.org/en-us/help/utilities/timer.htm)
 + [animation:construction:]()   [:books:](http://nanapro.org/en-us/help/animation/animation.htm)
++ [Exceptions:construction:]()
 
 ## [Examples:construction:](https://github.com/qPCR4vir/nana-docs/wiki/Examples)
 
