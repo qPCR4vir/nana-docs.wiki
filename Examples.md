@@ -7,6 +7,7 @@ See [Introductory Hello-World](https://github.com/qPCR4vir/nana-docs/wiki/Introd
 * [Background effects] (http://qpcr4vir.github.io/nana-docs/nana-doxy/d5/d9f/background-effects_8cpp-example.html)
 * [Events](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/various_events.Cpp11.cpp)
 * [Two posible implementations of a Group widget](http://qpcr4vir.github.io/nana-docs/nana-doxy/d5/d39/a_group_impl_8cpp-example.html)
+* See original: [Creating A Simple Notepad In Nana 0.8 :books:](https://sourceforge.net/p/nanapro/blog/2014/08/demo-simple-notepad-in-nana/)
 
 * []()
 Add here your own examples, if posible with explanations.
