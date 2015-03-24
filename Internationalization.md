@@ -34,7 +34,7 @@ int main()
     fm.show();
     exec();
 }
-```cpp
+```
 
 ![Screens ]()
 
