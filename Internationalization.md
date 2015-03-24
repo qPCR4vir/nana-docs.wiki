@@ -1,9 +1,7 @@
-Nana i18n Overview
+# Nana i18n Overview
 
-This is a new feature, it will be shown up in next release(0.9)
-
-A new i18n method was introduced into class widget.
-
+A new i18n method was introduced into class widget in Nana.release(0.9).
+```cpp
 int main()
 {
         using namespace nana;
@@ -36,20 +34,22 @@ int main()
     fm.show();
     exec();
 }
+```cpp
 
-Screens
+![Screens ]()
 
-In this example, there are 2 languages files.
+In this example, there are 2 languages files:
 
-Language files
+![Language files]()
 
-%arg0 and %arg1 in language files refers to arguments, these arguments are specified by the call of i18n().
+`%arg0` and `%arg1` in language files refers to arguments. These arguments are specified by the call of `i18n()`.
 
 In Chinese, the address starts with the largest geographical unit. By changing the order of %arg0 and %arg1, it is easy to conform to language habits.
 
-nana::i18n_eval
-class i18n_eval is a lazy evaluation for the msgid. For example
+    nana::i18n_eval
+`class i18n_eval` have a lazy evaluation for the `msgid`. For example:
 
+```cpp
 nana::internationalization i18n;
 i18n.load("en.txt"); //English
 
@@ -90,8 +90,9 @@ int main()
     fm.show();
     exec();
 }
+```cpp
 
 When the language file is changed, the button will automatically update the caption.
 
-Any feedback is welcomed
+Any feedback is welcomed.
 Originally posted [by Jinhao at 2014-11-25 :books:](https://sourceforge.net/p/nanapro/blog/2014/11/nana-i18n-overview/) 
