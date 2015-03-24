@@ -3,9 +3,16 @@
 
 ## Highlight in Textbox
 
-Interface for textbox to define a group of highlighted words:    
-`set_highlight()` defines a scheme.
-`set_keywords()` appends the strings to the specified scheme, and these two bool parameters represent "case sensitive" and "whole word match".  
+Interface for textbox to define a group of highlighted words:   
+Define a scheme:     
+```cpp
+void set_highlight(const std::string& name, const color& fgcolor, const color& bgcolor); 
+```
+```cpp
+void set_keywords(const std::string& name, bool case_sensitive, bool whole_word_match, std::initializer_list<nana::string> kw_list);   
+void set_keywords(const std::string& name, bool case_sensitive, bool whole_word_match, std::initializer_list<std::string> kw_list_utf8);   
+```
+ 
 It's easy-to-use.
 
 ```cpp
