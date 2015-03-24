@@ -27,6 +27,7 @@
 + [`API`](https://github.com/qPCR4vir/nana-docs/wiki/API) :construction:  [:books:](http://nanapro.org/en-us/help/utilities/drawing.htm)
 + [Internationalization](https://github.com/qPCR4vir/nana-docs/wiki/Internationalization)
 + [timer :construction: ]()  [:books:](http://nanapro.org/en-us/help/utilities/timer.htm)
++ [animation:construction:]()   [:books:](http://nanapro.org/en-us/help/animation/animation.htm)
 
 ## [Examples:construction:](https://github.com/qPCR4vir/nana-docs/wiki/Examples)
 
