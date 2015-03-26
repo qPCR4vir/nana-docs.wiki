@@ -25,9 +25,9 @@ nana::rectangle  valid_rectangle (const nana::size &s, const nana::rectangle &r)
 ```  
 
 
-# Some explanations:
+## Some explanations:
 
-## `gadget`
+### `gadget`
  
 :construction:[:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/d0c/namespacenana_1_1paint_1_1gadget.html) 
 
@@ -38,7 +38,7 @@ void  close_16_pixels (::nana::paint::graphics &, int x, int y, unsigned style, 
 void  cross (::nana::paint::graphics &, int x, int y, unsigned size, unsigned thickness, const nana::color &) 
 ```
 
-## `helper` 
+### `helper` 
 :construction:[:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/dc/dd7/namespacenana_1_1paint_1_1helper.html) 
 
 ```cpp
@@ -49,13 +49,13 @@ struct   extent_auto_changing_lines
 template<typename F >  
 void  for_each_line (const nana::char_t *str, std::size_t len, int top, F &f) 
 ```
-## `detail`
+### `detail`
 :construction:[:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d3/d2a/namespacenana_1_1paint_1_1detail.html) 
 
 
-#### Namespace `algorithms`
+##### Namespace `algorithms`
 :construction:[:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/de/dea/namespacenana_1_1paint_1_1detail_1_1algorithms.html) 
-#### Classes 
+##### Classes 
 ```cpp
 class   image_process_provider 
 struct   drawable_deleter 
@@ -67,7 +67,7 @@ class   image_bmp
 class   image_ico 
 class   image_png 
 ```
-#### Functions 
+##### Functions 
 ```cpp
 nana::size  drawable_size (drawable_type dw) 
 std::unique_ptr< unsigned char[]>  alloc_fade_table (double fade_rate) 
