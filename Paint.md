@@ -1,6 +1,8 @@
-### [graphics:construction:](https://github.com/qPCR4vir/nana-docs/wiki/graphics) [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d6/d47/classnana_1_1paint_1_1graphics.html)|[`drawing`](https://github.com/qPCR4vir/nana-docs/wiki/Drawing)[:books:](http://nanapro.org/en-us/help/utilities/drawing.htm)|[fonts :construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d4/d3c/classnana_1_1paint_1_1font.html)|[Display & screen :construction: ]() [:books:](http://nanapro.org/en-us/help/utilities/screen.htm)|[Image :construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/de1/classnana_1_1paint_1_1image.html) 
-
 Paint is a namespace ...
+
+### [graphics:construction:](https://github.com/qPCR4vir/nana-docs/wiki/graphics) [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d6/d47/classnana_1_1paint_1_1graphics.html) | [`drawing`](https://github.com/qPCR4vir/nana-docs/wiki/Drawing) [:books:](http://nanapro.org/en-us/help/utilities/drawing.htm) | [fonts :construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d4/d3c/classnana_1_1paint_1_1font.html)|[Display & screen :construction: ]() [:books:](http://nanapro.org/en-us/help/utilities/screen.htm)|[Image :construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/de1/classnana_1_1paint_1_1image.html) 
+And also:
+
 ## [`gadget`:construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/d0c/namespacenana_1_1paint_1_1gadget.html) 
 ```cpp
 void  close_16_pixels (::nana::paint::graphics &, int x, int y, unsigned style, const color &) 
@@ -31,32 +33,17 @@ class   image_bmp
 class   image_ico 
 class   image_png 
 ```
-
-
-
- Functions 
-
+### Functions 
+```cpp
 nana::size  drawable_size (drawable_type dw) 
-  
 std::unique_ptr< unsigned char[]>  alloc_fade_table (double fade_rate) 
-  
 nana::pixel_color_t  fade_color_intermedia (nana::pixel_color_t fgcolor, const unsigned char *fade_table) 
-  
 nana::pixel_color_t  fade_color_by_intermedia (nana::pixel_color_t bgcolor, nana::pixel_color_t fgcolor_intermedia, const unsigned char *const fade_table) 
-  
 void  blend (drawable_type dw, const nana::rectangle &area, pixel_color_t color, double fade_rate) 
-  
 nana::size  raw_text_extent_size (drawable_type dw, const nana::char_t *text, std::size_t len) 
-  
 nana::size  text_extent_size (drawable_type dw, const nana::char_t *text, std::size_t len) 
-  
 void  draw_string (drawable_type dw, const nana::point &pos, const nana::char_t *str, std::size_t len) 
-  
 void  free_fade_table (const unsigned char *) 
-  
 nana::pixel_color_t  fade_color (nana::pixel_color_t bgcolor, nana::pixel_color_t fgcolor, const unsigned char *const fade_table) 
-  
 int  toupper (int c) 
-  
-struct 
-nana::paint::detail::bitmap_file_header  __attribute__ ((packed)) 
+```
