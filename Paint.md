@@ -26,7 +26,8 @@ nana::rectangle  valid_rectangle (const nana::size &s, const nana::rectangle &r)
 
 Some explanations:
 
-## [`gadget`:construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/d0c/namespacenana_1_1paint_1_1gadget.html) 
+## [`gadget`:construction: ]() 
+[:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/d0c/namespacenana_1_1paint_1_1gadget.html) 
 
 ```cpp
 void  close_16_pixels (::nana::paint::graphics &, int x, int y, unsigned style, const color &) 
@@ -35,7 +36,8 @@ void  close_16_pixels (::nana::paint::graphics &, int x, int y, unsigned style, 
 void  cross (::nana::paint::graphics &, int x, int y, unsigned size, unsigned thickness, const nana::color &) 
 ```
 
-## [`helper`:construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/dc/dd7/namespacenana_1_1paint_1_1helper.html) 
+## [`helper`:construction: ]() 
+[:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/dc/dd7/namespacenana_1_1paint_1_1helper.html) 
 
 ```cpp
 struct   draw_string 
@@ -45,10 +47,12 @@ struct   extent_auto_changing_lines
 template<typename F >  
 void  for_each_line (const nana::char_t *str, std::size_t len, int top, F &f) 
 ```
-## [`detail`:construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d3/d2a/namespacenana_1_1paint_1_1detail.html) 
+## [`detail`:construction: ]() 
+[:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d3/d2a/namespacenana_1_1paint_1_1detail.html) 
 
 
-### Namespace [`algorithms`:construction: ]()[:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/de/dea/namespacenana_1_1paint_1_1detail_1_1algorithms.html) 
+### Namespace [`algorithms`:construction: ]()
+[:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/de/dea/namespacenana_1_1paint_1_1detail_1_1algorithms.html) 
 ### Classes 
 ```cpp
 class   image_process_provider 
