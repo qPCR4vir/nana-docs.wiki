@@ -48,11 +48,11 @@ struct   extent_auto_changing_lines
 template<typename F >  
 void  for_each_line (const nana::char_t *str, std::size_t len, int top, F &f) 
 ```
-## [`detail`]() 
+## `detail`
 :construction:[:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d3/d2a/namespacenana_1_1paint_1_1detail.html) 
 
 
-### Namespace [`algorithms`]()
+### Namespace `algorithms`
 :construction:[:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/de/dea/namespacenana_1_1paint_1_1detail_1_1algorithms.html) 
 ### Classes 
 ```cpp
