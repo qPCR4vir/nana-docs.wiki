@@ -3,15 +3,16 @@ How do we paint in Nana? Paint is a namespace and this are related namespaces an
 
 # Namespaces 
 
-#### [`detail`:construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d3/d2a/namespacenana_1_1paint_1_1detail.html) | [`gadget`:construction: ](https://github.com/qPCR4vir/nana-docs/wiki/Paint#gadget) [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/d0c/namespacenana_1_1paint_1_1gadget.html) | [`helper`:construction: ](https://github.com/qPCR4vir/nana-docs/wiki/Paint#helper) [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/dc/dd7/namespacenana_1_1paint_1_1helper.html)  | [`image_process`]()
+#### [`detail`:construction: ](https://github.com/qPCR4vir/nana-docs/wiki/Paint#detail) [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d3/d2a/namespacenana_1_1paint_1_1detail.html) | [`gadget`:construction: ](https://github.com/qPCR4vir/nana-docs/wiki/Paint#gadget) [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/d0c/namespacenana_1_1paint_1_1gadget.html) | [`helper`:construction: ](https://github.com/qPCR4vir/nana-docs/wiki/Paint#helper) [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/dc/dd7/namespacenana_1_1paint_1_1helper.html)  | [`image_process`]()
 
 # Classes
-#### [graphics:construction:](https://github.com/qPCR4vir/nana-docs/wiki/graphics) [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d6/d47/classnana_1_1paint_1_1graphics.html) | [`drawing`](https://github.com/qPCR4vir/nana-docs/wiki/Drawing) [:books:](http://nanapro.org/en-us/help/utilities/drawing.htm) | [fonts :construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d4/d3c/classnana_1_1paint_1_1font.html)|[Display & screen :construction: ]() [:books:](http://nanapro.org/en-us/help/utilities/screen.htm)|[Image :construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/de1/classnana_1_1paint_1_1image.html)
+#### [graphics:construction:](https://github.com/qPCR4vir/nana-docs/wiki/graphics) [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d6/d47/classnana_1_1paint_1_1graphics.html)| [fonts :construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d4/d3c/classnana_1_1paint_1_1font.html) |[Image :construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/de1/classnana_1_1paint_1_1image.html)
 ```cpp 
 class   pixel_buffer 
 class   image_accessor 
 class   text_renderer 
 ```
+See also:  [`drawing`](https://github.com/qPCR4vir/nana-docs/wiki/Drawing) [:books:](http://nanapro.org/en-us/help/utilities/drawing.htm), [Display & screen :construction: ]() [:books:](http://nanapro.org/en-us/help/utilities/screen.htm)
 # Functions:
 ```cpp
 pixel_color_t *  pixel_at (pixel_color_t *p, std::size_t bytes) 
