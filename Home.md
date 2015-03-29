@@ -7,10 +7,7 @@
 
 The Nana project is aimed at providing a software framework for cross-platform GUI programming in standart and  modern C++, with commponents, such as graphics user interface and threads, writen with Object Oriented and Generic programing.
 
-Nana is a C++ library, in Standard C++, that means it work great with modern C++ features, 
-such as lambdas, concurrency and so on. It will give you wonderful experiences on GUI 
-programming with C++11. Using its own widgets, drawing functions abstracted from the 
-Nana abstract GUI system, it allows for writting programs on supported OS, such as Windows/Linux(X11).
+Being writen in Standard C++ means that Nana works great with modern C++ features, such as lambdas, concurrency, the STL and so on. It will give you wonderful experiences on GUI programming with C++11. It also means that you will not use or learn any non standart extention or magic macros for obscure code generation. Only standart use of templates will make some kind of code generation. In fact only very few macros are used, and exlusively for configuration. It also means that there are not any reimplementation of string or any other std container. Using its own widgets and drawing functions abstracted with the Nana abstract GUI system, it allows for writting portables programs on supported OS, such as Windows/Linux(X11).
 
 Nana is a free/open-source library distributed under *Boost Software License*, which is a lax, permissive non-copyleft free software license. Now, Nana is trying to build an active developer community to give help in using this library.
 
