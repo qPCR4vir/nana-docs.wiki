@@ -5,18 +5,14 @@
 :construction: Under construction
 ## What is Nana C++ Library [:octocat:](https://github.com/cnjinhao/nana) ? 
 
-The Nana project is aimed at providing a software framework for cross-platform GUI programming, 
-with commponents, such as graphics user interface and threads. Nana is a free/open-source 
-library written in C++ with Object Oriented and Generic programing.
+The Nana project is aimed at providing a software framework for cross-platform GUI programming in standart and  modern C++, with commponents, such as graphics user interface and threads, writen with Object Oriented and Generic programing.
 
 Nana is a C++ library, in Standard C++, that means it work great with modern C++ features, 
 such as lambdas, concurrency and so on. It will give you wonderful experiences on GUI 
 programming with C++11. Using its own widgets, drawing functions abstracted from the 
 Nana abstract GUI system, it allows for writting programs on supported OS, such as Windows/Linux(X11).
 
-Nana is a free/open-source library, it is distributed under *Boost Software License*, 
-which is a lax, permissive non-copyleft free software license. Now, Nana is trying to 
-build an active developer community to give help in using this library.
+Nana is a free/open-source library distributed under *Boost Software License*, which is a lax, permissive non-copyleft free software license. Now, Nana is trying to build an active developer community to give help in using this library.
 
 ## [Installation](https://github.com/qPCR4vir/nana-docs/wiki/Installation) [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm)
 ## [Introduction](https://github.com/qPCR4vir/nana-docs/wiki/Introduction)    
