@@ -11,7 +11,7 @@ Nana is a free/open-source library distributed under Boost Software License, whi
 Now, Nana is trying to build an active developer community to give help in using this library.
 
 ## [Installation](https://github.com/qPCR4vir/nana-docs/wiki/Installation) [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm)
-Is very simple. Basically you copy the source code of nana and tell your build system where it is. Follow the [link](https://github.com/qPCR4vir/nana-docs/wiki/Installation) for detailed information. 
+Is very simple. Basically you copy the source code of nana (which is tiny: 0.5 MB in zip) and tell your build system where it is. Follow the [link](https://github.com/qPCR4vir/nana-docs/wiki/Installation) for detailed information. 
 ## [Introduction](https://github.com/qPCR4vir/nana-docs/wiki/Introduction)    
  [Threading] (https://github.com/qPCR4vir/nana-docs/wiki/Threading)  
  [RAII](https://github.com/qPCR4vir/nana-docs/wiki/RAII)  
