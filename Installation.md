@@ -1,55 +1,30 @@
+
+### Quick instructions:
++ [MS VC++ 2013 update 4 and the branch `hotfixes-1.0.1`:](https://github.com/qPCR4vir/nana-docs/wiki/Installation#quick-instructions-for--ms-vc-2013-update-4-and-the-branch-hotfixes-101)  
++ [Instructions at Jan for MinGW :books: ](https://github.com/qPCR4vir/nana-docs/wiki/Installation#quick-instructions-at-jan-books--for-mingw-distro---nuwennet)  
+
 ## Download
 + [Download from Sourceforge](https://sourceforge.net/projects/nanapro/)
 + [GitHub repository: download, clone or fork :octocat:](https://github.com/cnjinhao/nana)  
 
-
 When you extract the library from its zip files, you have to install the library and configure it before using. 
-There is a general steps to install the library.
-### Quick instructions for  MS VC++ 2013 update 4 and the branch `hotfixes-1.0.1`:
-- Clone or [download](https://github.com/cnjinhao/nana/archive/hotfixes-1.0.1.zip) hotfixes-1.0.1 into a directory " `nana` ".
-- Open the solution at " `nana\build\vc2013\nana.sln` " . It include only one project: *nana*.
-The library can be compiled in `Release` or `Debug` configurations for the platforms `Win32` or `x64`. An static library will be generated in the directory: " `nana\build\bin\vc2013` " with names: `nana_Debug_x86.lib`, `nana_Release_x64.lib`, etc. corresponding to your building options. 
-- To use it, add to your application (executable) project:    (tip: just copy one of the demo projects) 
-  + " `nana\include` " to the include VC++ directory (here nana is the absolute path to nana or the relative path from your project to nana) and 
-  + " `nana\build\bin\vc2013` " to the Library VC++ directory.
-  + Finally add the corresponding nana-lib name to Linker-Input additional dependencies or alternatively add here just " `nana_$(ConfigurationName)_$(PlatformShortName).lib` " providing you use the same configuration name in your project that in the nana solution.
-
-### Quick [instructions at Jan :books: ](http://nanapro.org/en-us/thread.php?id=1fd721fc943b44874ebbd562b1e7f982&stmp=1428241662227) for [MinGW Distro - nuwen.net](http://nuwen.net/mingw.html):  
-(or make sure you have a distro with full thread support/or use boost thread support as a workaround, like in the suggested distro, but compile yourself)  
-
-- use `cmake` (gui for simple setup) to compile `libnana.a`  
-  + make sure you are disabling features you don't need (in my case `libpng`) to keep the library as small as possible to reduce link times.  
-After this you can use the lib for creating your application:  
-- make sure you are using the right precompiler definitions:  
-  + `DSTD_THREAD_NOT_SUPPORTED`  
-  + `DNANA_MINGW`  
-  + `DNANA_UNICODE`  
-- make sure u are using the right compiler definitions: `-std=c++11` or better  
-- make sure you are linking against the right libraries:
-  + `libnana.a`  
-  + `libboost_system.a`  
-  + `libgdi32.a`  
-  + `libcomdlg32.a`  
-
-If you need further help pls do not hesitate to let me know.  
-best regards, jan  
-
+There are the general steps to install the library:
 ## General
 
 #### Some terms for this instruction:
 + *NanaPath*: The path where Nana's files are located.
 + *IDEName*: The name of a certain Integrated Development Environments. Such as vc2013.
-+ *NanaStatic*: The generated Nana static linkage file, a *.lib/*.a file.
++ *NanaStatic*: The generated Nana static linkage file. Ex: a `*.lib` or a `*.a` file.
 + *BoostPath*: The path where Boost C++ Libraries are located.
 
 #### Step One:
 Start the IDE you use, set C++ include path and library path.
 + Include Path: *NanaPath*/include
-+ Library Path: *NanaPath*/extrlib, *NanaPath*/build/bin/IDEName.
++ Library Path: *NanaPath*/extrlib (for `png` support ), *NanaPath*/build/bin/IDEName (to save the nana lib).
 
 #### Step Two:
 Create a static linkage library solution within a IDE which you use, and add all the files 
-which are placed in *NanaPath*/source and in its all sub directories to the solution. 
+which are placed in *NanaPath*/source and in all its sub directories to the solution. 
 Then compile the solution and you will get a static linkage file *NanaStatic* in the path *NanaPath*/build/bin/IDEName.
 
 #### Step Three:
@@ -60,6 +35,7 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
 [This page can be outdated. Please visit the original :books:](http://nanapro.org/en-us/help/instl_lib_doc.htm).
 
 ### Microsoft Visual C++
+[See for an alternative](https://github.com/qPCR4vir/nana-docs/wiki/Installation#quick-instructions-for--ms-vc-2013-update-4-and-the-branch-hotfixes-101)  
 1. Set directories
 
    Add the Include Path *NanaPath*/include and the Library Path *NanaPath*/build/bin/IDEName and *NanaPath*/extrlib.
@@ -147,4 +123,34 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
 				-nana -lX11 -lpthread -lrt -lXft
 				-lpng (if the support of PNG is enabled)
 				-lasound (if nana::audio::player is called)
+
+### Quick instructions for  MS VC++ 2013 update 4 and the branch `hotfixes-1.0.1`:
+- Clone or [download](https://github.com/cnjinhao/nana/archive/hotfixes-1.0.1.zip) hotfixes-1.0.1 into a directory " `nana` ".
+- Open the solution at " `nana\build\vc2013\nana.sln` " . It include only one project: *nana*.
+The library can be compiled in `Release` or `Debug` configurations for the platforms `Win32` or `x64`. An static library will be generated in the directory: " `nana\build\bin\vc2013` " with names: `nana_Debug_x86.lib`, `nana_Release_x64.lib`, etc. corresponding to your building options. 
+- To use it, add to your application (executable) project:    (tip: just copy one of the demo projects) 
+  + " `nana\include` " to the include VC++ directory (here nana is the absolute path to nana or the relative path from your project to nana) and 
+  + " `nana\build\bin\vc2013` " to the Library VC++ directory.
+  + Finally add the corresponding nana-lib name to Linker-Input additional dependencies or alternatively add here just " `nana_$(ConfigurationName)_$(PlatformShortName).lib` " providing you use the same configuration name in your project that in the nana solution.
+
+### Quick [instructions at Jan :books: ](http://nanapro.org/en-us/thread.php?id=1fd721fc943b44874ebbd562b1e7f982&stmp=1428241662227) for [MinGW Distro - nuwen.net](http://nuwen.net/mingw.html):  
+(or make sure you have a distro with full thread support/or use boost thread support as a workaround, like in the suggested distro, but compile yourself)  
+
+- use `cmake` (gui for simple setup) to compile `libnana.a`  
+  + make sure you are disabling features you don't need (in my case `libpng`) to keep the library as small as possible to reduce link times.  
+After this you can use the lib for creating your application:  
+- make sure you are using the right precompiler definitions:  
+  + `DSTD_THREAD_NOT_SUPPORTED`  
+  + `DNANA_MINGW`  
+  + `DNANA_UNICODE`  
+- make sure u are using the right compiler definitions: `-std=c++11` or better  
+- make sure you are linking against the right libraries:
+  + `libnana.a`  
+  + `libboost_system.a`  
+  + `libgdi32.a`  
+  + `libcomdlg32.a`  
+
+If you need further help pls do not hesitate to let me know.  
+best regards, jan  
+
 
