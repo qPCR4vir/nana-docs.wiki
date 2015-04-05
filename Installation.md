@@ -32,7 +32,7 @@ Write a program and use Nana to create a GUI, and compile it with the *NanaStati
 Make sure that enable the compiler for supports of RTTI, MultiThreading and exception.
 
 ### Instructions for  MS VC++ 2013 update 4   
-(and the branch `hotfixes-1.0.1`:)  
+(with the branch `hotfixes-1.0.1`:)  
 1. Compile nana:  
     - Clone or [download](https://github.com/cnjinhao/nana/archive/hotfixes-1.0.1.zip) hotfixes-1.0.1 into a directory " `NanaPath` ".  
     - Open the solution at " ` NanaPath\build\vc2013\nana.sln ` " . It include only one project: *nana*.
