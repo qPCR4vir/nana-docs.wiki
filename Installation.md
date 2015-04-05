@@ -34,34 +34,7 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
 
 [This page can be outdated. Please visit the original :books:](http://nanapro.org/en-us/help/instl_lib_doc.htm).
 
-### Microsoft Visual C++
-[See for an alternative](https://github.com/qPCR4vir/nana-docs/wiki/Installation#quick-instructions-for--ms-vc-2013-update-4-and-the-branch-hotfixes-101)  
-1. Set directories
-    Add the Include Path *NanaPath*/include and the Library Path *NanaPath*/build/bin/IDEName and *NanaPath*/extrlib.  
-    #### Microsoft Visual C++ 2013
-    Open the directory of "%UserProfile%/AppData/Local/Microsoft/MSBuild/v4.0", the %UserProfile% is a system environment variable.   
-    Then you can find some files which are named like "Microsoft.CPP.XXX.user.props", choose one of them for your target platform, and edit it as follow:
-	
-	Insert "NanaPath/include" to the section <IncludePath>.
-	
-	Insert "NanaPath/build/bin/IDEName(e.g. vc2013)" and "NanaPath/extrlib" to the section <LibraryPath>, and split them up with a semicolon.
 
-2. Compile Nana C++ Library
-	
-	Open "NanaPath/build/IDEName(e.g. vc2013)/Nana.sln" with Visual C++. Click the menu Build->Rebuild All.  After building, a NanaStatic(e.g. nana_debug.lib, nana_release.lib) file should be generated in "NanaPath/build/bin/IDEName".
-
-3. Programming with Nana C++ Library
-	
-	Create a Win32 Application Project, and make it as an empty project.
-	
-	Change properties of the project. Open the solution Properties Dialog.
-
-	MDd and MTd for Debug Mode; MD and MT for Release Mode.
-	Choosing the MD/MDd or MT/MTd depends on the property which is chose for building the Nana.
-
-	Link the NanaStatic file.
-
-	Input the name of NanaStatic file, such as nana_debug.lib or nana_release.lib.
 
 ### Code::Blocks
 1. Set directories
@@ -131,6 +104,32 @@ The library can be compiled in `Release` or `Debug` configurations for the platf
   + " `nana\include` " to the include VC++ directory (here nana is the absolute path to nana or the relative path from your project to nana) and 
   + " `nana\build\bin\vc2013` " to the Library VC++ directory.
   + Finally add the corresponding nana-lib name to Linker-Input additional dependencies or alternatively add here just " `nana_$(ConfigurationName)_$(PlatformShortName).lib` " providing you use the same configuration name in your project that in the nana solution.
+
+### Microsoft Visual C++ 2013  
+[For an alternative see...](https://github.com/qPCR4vir/nana-docs/wiki/Installation#quick-instructions-for--ms-vc-2013-update-4-and-the-branch-hotfixes-101)  
+1. Set directories   
+    Set the Include Path *NanaPath*/include and the Library Path *NanaPath*/build/bin/IDEName and *NanaPath*/extrlib.   
+    Open the directory of "%UserProfile%/AppData/Local/Microsoft/MSBuild/v4.0", the %UserProfile% is a system environment variable.    
+    You will find some files with names like "Microsoft.CPP.XXX.user.props". Choose one of them for your target platform, and edit it as follow:  
+    + Insert "NanaPath/include" to the section <IncludePath>.  
+    + Insert "NanaPath/build/bin/IDEName(e.g. vc2013)" and "NanaPath/extrlib" to the section <LibraryPath>, and split them up with a semicolon.  
+
+2. Compile Nana C++ Library
+	
+	Open "NanaPath/build/IDEName(e.g. vc2013)/Nana.sln" with Visual Studio. Click the menu Build->Rebuild All.  After building, a Nana Static (e.g. nana_debug.lib, nana_release.lib) file should be generated in "NanaPath/build/bin/IDEName".
+
+3. Programming with Nana C++ Library
+	
+	Create a Win32 Application Project, and make it as an empty project.
+	
+	Change properties of the project. Open the solution Properties Dialog.
+
+	MDd and MTd for Debug Mode; MD and MT for Release Mode.
+	Choosing the MD/MDd or MT/MTd depends on the property which is chose for building the Nana.
+
+	Link the NanaStatic file.
+
+	Input the name of NanaStatic file, such as nana_debug.lib or nana_release.lib.
 
 ### Quick [instructions at Jan :books: ](http://nanapro.org/en-us/thread.php?id=1fd721fc943b44874ebbd562b1e7f982&stmp=1428241662227) for [MinGW Distro - nuwen.net](http://nuwen.net/mingw.html):  
 (or make sure you have a distro with full thread support/or use boost thread support as a workaround, like in the suggested distro, but compile yourself)  
