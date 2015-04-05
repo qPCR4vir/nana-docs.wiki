@@ -1,5 +1,5 @@
 ## [Home] (https://github.com/qPCR4vir/nana-docs/wiki) [:books:](http://nanapro.org/en-us/help/index.htm)
-## [Installation:construction:] (https://github.com/qPCR4vir/nana-docs/wiki/Installation) [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm)
+## [Installation] (https://github.com/qPCR4vir/nana-docs/wiki/Installation) [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm)
 ## [Introduction] (https://github.com/qPCR4vir/nana-docs/wiki/Introduction)  
 [Hello Word & Quit] (https://github.com/qPCR4vir/nana-docs/wiki/Hello-World)  
 
