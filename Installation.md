@@ -20,7 +20,7 @@ There are the general steps to install the library:
 #### Step One:
 Start the IDE you use, set C++ include path and library path.
 + Include Path: *NanaPath*/include
-+ Library Path: *NanaPath*/extrlib (for `png` support ), *NanaPath*/build/bin/IDEName (to save the nana lib).
++ Library Path: *NanaPath*/extrlib ([for `png` support](https://github.com/qPCR4vir/nana-docs/wiki/Enable-the-PNG-support) ), *NanaPath*/build/bin/IDEName (to save the nana lib).
 
 #### Step Two:
 Create a static linkage library solution within a IDE which you use, and add all the files 
