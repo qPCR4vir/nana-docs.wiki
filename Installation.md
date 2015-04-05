@@ -39,7 +39,7 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
 1. Set directories
 
    Add the Include Path *NanaPath*/include and the Library Path *NanaPath*/build/bin/IDEName and *NanaPath*/extrlib.  
-   #### Microsoft Visual C++ 2013
+#### Microsoft Visual C++ 2013
    Open the directory of "%UserProfile%/AppData/Local/Microsoft/MSBuild/v4.0", the %UserProfile% is a system environment variable. 
    Then you can find some files which are named like "Microsoft.CPP.XXX.user.props", choose one of them for your target platform, and edit it as follow:
 	
