@@ -33,15 +33,15 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
 
 ### Instructions for  MS VC++ 2013 update 4   
 (and the branch `hotfixes-1.0.1`:)  
-1. Compile nana:
-    - Clone or [download](https://github.com/cnjinhao/nana/archive/hotfixes-1.0.1.zip) hotfixes-1.0.1 into a directory " `NanaPath` ".
+1. Compile nana:  
+    - Clone or [download](https://github.com/cnjinhao/nana/archive/hotfixes-1.0.1.zip) hotfixes-1.0.1 into a directory " `NanaPath` ".  
     - Open the solution at " ` NanaPath\build\vc2013\nana.sln ` " . It include only one project: *nana*.
     The library can be compiled in `Release` or `Debug` configurations for the platforms `Win32` or `x64`. An static library will be generated in the directory: `NanaPath\build\bin\vc2013` with names: `nana_Debug_x86.lib`, `nana_Release_x64.lib`, etc. corresponding to your building options.   
-2. Programming with Nana 
-    - Add to your application (executable) project:    ( :bulb: just copy one of the demo projects) 
-     + ` NanaPath\include ` to the include VC++ directory (here *NanaPath* is the absolute path to nana *or* the relative path from your project to nana) and 
-     + ` NanaPath\build\bin\vc2013 ` to the Library VC++ directory.
-     + Finally add the corresponding nana-lib name to Linker-Input additional dependencies or alternatively add here just ` nana_$(ConfigurationName)_$(PlatformShortName).lib ` providing you use the same configuration name in your project that in the nana solution.
+2. Programming with Nana   
+    - Add to your application (executable) project:    ( :bulb: just copy one of the demo projects)   
+     + ` NanaPath\include ` to the include VC++ directory (here *NanaPath* is the absolute path to nana *or* the relative path from your project to nana) and   
+     + ` NanaPath\build\bin\vc2013 ` to the Library VC++ directory.  
+     + Finally add the corresponding nana-lib name to Linker-Input additional dependencies or alternatively add here just ` nana_$(ConfigurationName)_$(PlatformShortName).lib ` providing you use the same configuration name in your project that in the nana solution.  
 
 #### Alternativelly:   
 [This page can be outdated. Please visit the original :books:](http://nanapro.org/en-us/help/instl_lib_doc.htm).
