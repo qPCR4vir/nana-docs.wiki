@@ -6,6 +6,11 @@
 
 When you extract the library from its zip files, you have to install the library and configurate it before using. 
 There is a general steps to install the library.
+### Quick instructions for  MS VC++ 2013 update 4 and the branch hotfixes-1.0.1:
+Clone or [download](https://github.com/cnjinhao/nana/archive/hotfixes-1.0.1.zip) hotfixes-1.0.1 into a directory "nana".
+Open the solution at "nana\build\vc2013\nana.sln" . It include only one project: nana.
+The library can be compiled in Release or Debug mode and configuration Win32 or x64. An static library will be generated in the directory: "nana\build\bin\vc2013" with names: nana_Debug_x86.lib, nana_Release_x64.lib, etc. corresponding to your building options. 
+
 ## General
 
 #### Some terms for this instruction:
