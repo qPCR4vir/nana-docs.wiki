@@ -1,4 +1,3 @@
-[This page can be outdated. Please visit the original :books:](http://nanapro.org/en-us/help/instl_lib_doc.htm).
 ## Donwload
 + [Donwload from Sourceforge](https://sourceforge.net/projects/nanapro/)
 + [GitHub repository: donwload, clone or fork :octocat:](https://github.com/cnjinhao/nana)  
@@ -6,14 +5,14 @@
 
 When you extract the library from its zip files, you have to install the library and configurate it before using. 
 There is a general steps to install the library.
-### Quick instructions for  MS VC++ 2013 update 4 and the branch hotfixes-1.0.1:
-- Clone or [download](https://github.com/cnjinhao/nana/archive/hotfixes-1.0.1.zip) hotfixes-1.0.1 into a directory "nana".
-- Open the solution at "nana\build\vc2013\nana.sln" . It include only one project: nana.
-The library can be compiled in Release or Debug mode and configuration Win32 or x64. An static library will be generated in the directory: "nana\build\bin\vc2013" with names: nana_Debug_x86.lib, nana_Release_x64.lib, etc. corresponding to your building options. 
-- To use it, add to your application (executable) project: 
-  + "nana\include" to the include VC++ directory (here nana is the absolute path to nana or the relative path from your project to nana) and 
-  + "nana\build\bin\vc2013" to the Library VC++ directory.
-  + Finally add the corresponding nana-lib name to Linker-Input additional dependencies or alternatively add here just "nana_$(ConfigurationName)_$(PlatformShortName).lib" providing you use the same configuration name in your project that in the nana solution.
+### Quick instructions for  MS VC++ 2013 update 4 and the branch `hotfixes-1.0.1`:
+- Clone or [download](https://github.com/cnjinhao/nana/archive/hotfixes-1.0.1.zip) hotfixes-1.0.1 into a directory " `nana` ".
+- Open the solution at " `nana\build\vc2013\nana.sln` " . It include only one project: *nana*.
+The library can be compiled in `Release` or `Debug` configurations for the platforms `Win32` or `x64`. An static library will be generated in the directory: " `nana\build\bin\vc2013` " with names: `nana_Debug_x86.lib`, `nana_Release_x64.lib`, etc. corresponding to your building options. 
+- To use it, add to your application (executable) project:    (tip: just copy one of the demo projects) 
+  + " `nana\include` " to the include VC++ directory (here nana is the absolute path to nana or the relative path from your project to nana) and 
+  + " `nana\build\bin\vc2013` " to the Library VC++ directory.
+  + Finally add the corresponding nana-lib name to Linker-Input additional dependencies or alternatively add here just " `nana_$(ConfigurationName)_$(PlatformShortName).lib` " providing you use the same configuration name in your project that in the nana solution.
 
 ## General
 
@@ -36,6 +35,9 @@ Then compile the solution and you will get a static linkage file *NanaStatic* in
 #### Step Three:
 Write a program and use Nana to create a GUI, and compile it with the *NanaStatic* file linked. 
 Make sure that enable the compiler for supports of RTTI, MultiThreading and exception.
+
+
+[This page can be outdated. Please visit the original :books:](http://nanapro.org/en-us/help/instl_lib_doc.htm).
 
 ### Microsoft Visual C++
 1. Set directories
