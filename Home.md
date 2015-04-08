@@ -10,7 +10,8 @@ Being written in Standard C++ means that Nana works great with modern C++ featur
 It also means that you will not need to use or learn any non standard extension or magic macros for obscure code generation. Only standard use of templates will make some kind of code generation. In fact only **very few** macros are used, and **exclusively for configuration**.  
 It also means that there are any re implementation of string or any other std:: containers.  
 Using its own widgets and drawing functions abstracted with the Nana abstract GUI system, it allows for writing portables programs on supported OS, such as Windows/Linux(X11).  
-Aimed solely at GUI Nana not pollute your executable with anything innecesary: typical statically linked release-executables will be of few MB (1 to 3 even for non trivial application, less than 1 MB for the demos)
+Aimed solely at GUI, Nana not pollute your executable with anything innecesary: typical statically linked release-executables will be of few MB (1 to 3 even for non trivial application, less than 1 MB for the demos). This make Nana ideal for beginners (no need of any installation to distribute - you will not have the problem: it works only in my machine!), but also to distribute applications in many large organizations where users can run programs but not change the systems.
+
 Nana is a free/open-source library distributed under Boost Software License, which is a lax, permissive non-copyleft free software license.   
 Now, Nana is trying to build an active developer community to give help in using this library.
 
