@@ -1,0 +1,44 @@
+Prequisites:
+Make shure you have the following already installed:
+* git (http://git-scm.com/downloads)
+* cmake (http://www.cmake.org/download/)
+* mingw (i'm using this distro: http://nuwen.net/)
+* an IDE or code editor of your choice
+
+#compiling nana step by stept#
+1. go to your mingw folder and start open_distro_window.bat. A Terminal window should occure.
+2. go to the folder you want nana inserted to
+3. type "git clone https://github.com/cnjinhao/nana.git"
+4. go into nana's new folder ("cd nana")
+5. download the hotfix branch via "git checkout -t origin/hofixes-1.0.1"
+6. start cmake (gui version)
+7. chose where the source code is (its the new created nana folder, git created it for you)
+8. chose a folder where you want the compilat at (button "browse build")
+9. click "generate"
+10. as of now, i need to reload the cache files, do this via "Menu-->File-->Reload Cache"
+11. Go to the NANA entry and uncheck "NANA_ENABLE_PNG" and "NANA_LIBPNG"
+12. click generate
+13. close cmake
+14. in the terminal window (opened with step 1) go to the folder you have chosen for the build folder
+15. type "mingw32-make"
+
+after ~2mins of compilation you should have gotten a debug build of nana without errors.
+
+if you want to have a release build (e.g. for shorter linking times when building your own programms) opene cmake-gui again and goto "CMAKE-->CMAKE_BUILD_TYPE" and set it to "Release".
+after this build again (maybe change the build dir aswell so the old debug build won't get overwritten)
+
+#compiling your own application via nana step by step#
+i will write part without a special ide in mind, as it should be very similar with the most.
+
+1. create a new project
+2. make sure you set the compiler is at least in c++11 mode (compiler option "-std=c++11")
+3. add "nana/include" to your include-paths
+4. set the following preprocessor directives NANA_UNICODE NANA_MINGW STD_THREAD_NOT_SUPPORTED (usually separated with a ';')
+5. add the the path where you have built nana to to the library path
+6. add the followng libraries to used libraries: libnana.a libboost_system.a libgdi32.a libcomdlg32.a
+7. write a little nice programm
+8. compile
+
+have fun with nana
+
+
