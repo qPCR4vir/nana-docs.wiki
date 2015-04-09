@@ -1,11 +1,11 @@
-Prequisites:
+###Prequisites###
 Make shure you have the following already installed:
 * git (http://git-scm.com/downloads)
 * cmake (http://www.cmake.org/download/)
 * mingw (i'm using this distro: http://nuwen.net/)
 * an IDE or code editor of your choice
 
-#compiling nana step by stept#
+###compiling nana step by stept###
 1. go to your mingw folder and start open_distro_window.bat. A Terminal window should occure.
 2. go to the folder you want nana inserted to
 3. type "git clone https://github.com/cnjinhao/nana.git"
@@ -27,7 +27,7 @@ after ~2mins of compilation you should have gotten a debug build of nana without
 if you want to have a release build (e.g. for shorter linking times when building your own programms) opene cmake-gui again and goto "CMAKE-->CMAKE_BUILD_TYPE" and set it to "Release".
 after this build again (maybe change the build dir aswell so the old debug build won't get overwritten)
 
-#compiling your own application via nana step by step#
+###compiling your own application with nana step by step###
 i will write part without a special ide in mind, as it should be very similar with the most.
 
 1. create a new project
