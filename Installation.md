@@ -1,7 +1,7 @@
 Basically, you copy the source code of nana (which is a tiny - 0.5 MB - .zip file) and tell your build system where it is. 
 ### Quick instructions:
 + [MS VC++ 2013 update 4 and the branch `hotfixes-1.0.1`:](https://github.com/qPCR4vir/nana-docs/wiki/Installation#instructions-for--ms-vc-2013-update-4)  
-+ [Instructions at Jan for MinGW :books: ](https://github.com/qPCR4vir/nana-docs/wiki/Installation#quick-instructions-at-jan-books--for-mingw-distro---nuwennet)  
++ [Instructions for MinGW](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)  
 
 ## Download
 + [Download from Sourceforge](https://sourceforge.net/projects/nanapro/)
@@ -70,28 +70,6 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
 
 	Input the name of NanaStatic file, such as nana_debug.lib or nana_release.lib.
 
-### Quick [instructions at Jan :books: ](http://nanapro.org/en-us/thread.php?id=1fd721fc943b44874ebbd562b1e7f982&stmp=1428241662227) for [MinGW Distro - nuwen.net](http://nuwen.net/mingw.html):  
-(or make sure you have a distro with full thread support/or use boost thread support as a workaround, like in the suggested distro, but compile yourself)  
-
-- use `cmake` (gui for simple setup) to compile `libnana.a`  
-  + make sure you are disabling features you don't need (in my case `libpng`) to keep the library as small as possible to reduce link times.  
-After this you can use the lib for creating your application:  
-- make sure you are using the right precompiler definitions:  
-  + `DSTD_THREAD_NOT_SUPPORTED`  
-  + `DNANA_MINGW`  
-  + `DNANA_UNICODE`  
-- make sure u are using the right compiler definitions: `-std=c++11` or better  
-- make sure you are linking against the right libraries:
-  + `libnana.a`  
-  + `libboost_system.a`  
-  + `libgdi32.a`  
-  + `libcomdlg32.a`  
-
-If you need further help pls do not hesitate to let me know.  
-best regards, jan  
-
-
-
 ### Code::Blocks
 1. Set directories
 	
@@ -151,5 +129,4 @@ best regards, jan
 				-nana -lX11 -lpthread -lrt -lXft
 				-lpng (if the support of PNG is enabled)
 				-lasound (if nana::audio::player is called)
-
 
