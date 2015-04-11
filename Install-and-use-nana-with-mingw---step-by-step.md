@@ -1,5 +1,5 @@
 ###Prequisites###
-Make shure you have the following already installed:
+Make sure you have the following already installed:
 * git (http://git-scm.com/downloads)
 * cmake (http://www.cmake.org/download/)
 * mingw (i'm using this distro: http://nuwen.net/)
