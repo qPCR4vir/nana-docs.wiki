@@ -12,6 +12,7 @@ void set_highlight(const std::string& name, const color& fgcolor, const color& b
 void set_keywords(const std::string& name, bool case_sensitive, bool whole_word_match, std::initializer_list<nana::string> kw_list);   
 void set_keywords(const std::string& name, bool case_sensitive, bool whole_word_match, std::initializer_list<std::string> kw_list_utf8);   
 ```
+
  
 It's easy-to-use.
 
@@ -29,4 +30,11 @@ tb.set_highlight ( "field", colors::deep_sky_blue, {});
 tb.set_keywords  ( "field", false, true, { "score" });
 ```
 
-
+Another example:
+```cpp
+_textBox.set_highlight("place_keywords", nana::colors::blue, nana::colors::white);
+_textBox.set_keywords ("place_keywords", true,true, { "arrange", "collapse", "gap", "grid", 
+                                "margin", "min", "max", "repeated", "variable", "vertical", "vert", "weight", "horizontal" });
+_textBox.set_highlight("place_simbols", nana::colors::blue, nana::colors::yellow);
+_textBox.set_keywords ("place_simbols", true,false, {"<",">", "|", "%", "[","]" });
+```
