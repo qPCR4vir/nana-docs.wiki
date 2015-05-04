@@ -38,3 +38,4 @@ _textBox.set_keywords ("place_keywords", true,true, { "arrange", "collapse", "ga
 _textBox.set_highlight("place_simbols", nana::colors::blue, nana::colors::yellow);
 _textBox.set_keywords ("place_simbols", true,false, {"<",">", "|", "%", "[","]" });
 ```
+ ![](https://raw.githubusercontent.com/qPCR4vir/nana-docs/master/source/textbox.png)
