@@ -5,7 +5,8 @@ A rectangle containing a list of strings from which the user can select. This wi
 
 2. nana::listbox creates the category 0 by default. The member functions without the categ parameter operate the items that belong to category 0.
 
-4. A sort compare is used for sorting the items. It is a strict weak ordering comparer that must meet the requirement:
+3. The final user can sort the list: click the header of the column to sort the list. Click again and it will be sorted in the other direction. Like in file explorer in windows. Programmatically use the listbox function ```sort_col(col_index, reverse)```. This by default sort as normal text. For more control on the sorting we need to set first our own function. Set that function with: ```set_sort_compare(col_index, your_function)```; after that it will get called when need.
+A sort compare is used for sorting the items. It is a strict weak ordering comparer that must meet the requirement:
 
 		Irreflexivity (comp(x, x) returns false) 
 
