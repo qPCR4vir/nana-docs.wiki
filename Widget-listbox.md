@@ -40,9 +40,6 @@ A sort compare is used for sorting the items. It is a strict weak ordering compa
 			return false;
 		}
 
-		listbox.anyobj(0, 0, 10); //the type of customer's object is int.
-		listbox.anyobj(0, 0, 20);
-
 \todo doc: actualize this example listbox.at(0)...
 
 \see nana::drawerbase::listbox::cat_proxy
