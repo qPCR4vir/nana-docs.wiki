@@ -20,7 +20,7 @@ Make sure you have the following already installed:
 12. click generate
 13. close cmake
 14. in the terminal window (opened with step 1) go to the folder you have chosen for the build folder
-15. type "mingw32-make"
+15. type "make" to create the library
 
 after ~2mins of compilation you should have gotten a debug build of nana without errors.
 
@@ -28,14 +28,14 @@ if you want to have a release build (e.g. for shorter linking times when buildin
 after this build again (maybe change the build dir aswell so the old debug build won't get overwritten)
 
 ###compiling your own application with nana step by step###
-i will write part without a special ide in mind, as it should be very similar with the most.
+This part is written without a special ide/code editor in mind, as it should be very similar with most.
 
 1. create a new project
 2. make sure you set the compiler is at least in c++11 mode (compiler option "-std=c++11")
 3. add "nana/include" to your include-paths
 4. set the following preprocessor directives NANA_UNICODE NANA_MINGW STD_THREAD_NOT_SUPPORTED (usually separated with a ';')
 5. add the the path where you have built nana to to the library path
-6. add the followng libraries to used libraries: libnana.a libboost_system.a libgdi32.a libcomdlg32.a
+6. add the following libraries to used libraries: libnana.a libboost_system.a libgdi32.a libcomdlg32.a
 7. write a little nice programm
 8. compile
 
