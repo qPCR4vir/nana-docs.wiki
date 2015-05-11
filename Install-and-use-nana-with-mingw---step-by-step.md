@@ -6,7 +6,7 @@ Make sure you have the following already installed:
 * an IDE or code editor of your choice
 
 ###compiling nana step by stept###
-1. go to your mingw folder and start open_distro_window.bat. A Terminal window should occure.
+1. go to your mingw folder and start "open_distro_window.bat". A Terminal window should occure.
 2. go to the folder you want nana inserted to
 3. type "git clone https://github.com/cnjinhao/nana.git"
 4. go into nana's new folder ("cd nana")
@@ -15,8 +15,8 @@ Make sure you have the following already installed:
 7. chose where the source code is (its the new created nana folder, git created it for you)
 8. chose a folder where you want the compilat at (button "browse build")
 9. click "generate"
-10. as of now, i need to reload the cache files, do this via "Menu-->File-->Reload Cache"
-11. Go to the NANA entry and uncheck "NANA_ENABLE_PNG" and "NANA_LIBPNG"
+10. as of now, on my machines I need to reload the cache files, do this via "Menu-->File-->Reload Cache"
+11. In the Main Area, go to the NANA entry and uncheck "NANA_ENABLE_PNG" and "NANA_LIBPNG"
 12. click generate
 13. close cmake
 14. in the terminal window (opened with step 1) go to the folder you have chosen for the build folder
