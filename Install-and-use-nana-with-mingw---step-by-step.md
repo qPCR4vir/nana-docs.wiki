@@ -55,12 +55,12 @@ use them like:
 same is with the option nana gives you
 you can turn them ON/OFF.
 Currently available are:
-NANA_ENABLE_PNG
-NANA_LIBPNG
-NANA_THREAD_NOT_SUPPORTED
-NANA_UNICODE
+`NANA_ENABLE_PNG`, 
+`NANA_LIBPNG`, 
+`NANA_THREAD_NOT_SUPPORTED` and
+`NANA_UNICODE`
 
-by default all these options are ON. Turn them off if you want.
+by default all these options are `ON`. Turn them `OFF` if you want.
 e.g. with my preference to not have PNG Support, the full commandline looks like this:
 
 `cmake -D CMAKE_BUILD_TYPE=MinSizeRel -D NANA_ENABLE_PNG=OFF -D NANA_LIBPNG=OFF m:\nana -G "MinGW Makefiles"`
