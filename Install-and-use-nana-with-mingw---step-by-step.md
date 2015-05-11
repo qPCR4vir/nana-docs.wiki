@@ -37,7 +37,7 @@ just download nana like in the gui version step 1 - 5.
 
 again, after ~2 mins the compilation should be finnished.
 
-if cmake complains, that "CMAKE_MAKE_PROGRAM is not set.", pls make sure, your mingw/bin folder is in the path environment. If it is, and cmake still complains, make a copy of your "make.exe" in this folder and rename this file to "mingw32-make.exe". this worked for me.
+if cmake complains, that "CMAKE_MAKE_PROGRAM is not set.", pls make sure, your mingw/bin folder is in the path environment. If it is, and cmake still complains, make a copy of your "make.exe" in this folder and rename this file to "mingw32-make.exe". this worked for me (reference: http://stackoverflow.com/questions/6141608/cmake-make-program-not-found).
 
 
 ###compiling your own application with nana step by step###
@@ -53,5 +53,4 @@ This part is written without a special ide/code editor in mind, as it should be 
 8. compile
 
 have fun with nana
-
 
