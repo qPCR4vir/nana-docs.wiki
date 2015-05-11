@@ -5,7 +5,7 @@ Make sure you have the following already installed:
 * mingw (i'm using this distro: http://nuwen.net/)
 * an IDE or code editor of your choice
 
-###compiling nana step by stept###
+###compiling nana step by stept - gui version###
 1. go to your mingw folder and start "open_distro_window.bat". A Terminal window should occure.
 2. go to the folder you want nana inserted to
 3. type "git clone https://github.com/cnjinhao/nana.git"
@@ -26,6 +26,19 @@ after ~2mins of compilation you should have gotten a debug build of nana without
 
 if you want to have a release build (e.g. for shorter linking times when building your own programms) opene cmake-gui again and goto "CMAKE-->CMAKE_BUILD_TYPE" and set it to "Release".
 after this build again (maybe change the build dir aswell so the old debug build won't get overwritten)
+
+###compiling nana step by stept - non-gui version###
+Surpisingly, this was very easy done.
+just download nana like in the gui version step 1 - 5.
+- create a new dir, where you want the library (as we are makeing an "out of source build"
+- type "cmake <your nana location> -G "MinGW Makefiles" (on my pc its `cmake m:\nana -G "MinGW Makefiles"`)
+- cmake will now create your makefiles for you
+- type "make"
+
+again, after ~2 mins the compilation should be finnished.
+
+if cmake complains, that "CMAKE_MAKE_PROGRAM is not set.", pls make sure, your mingw/bin folder is in the path environment. If it is, and cmake still complains, make a copy of your "make.exe" in this folder and rename this file to "mingw32-make.exe". this worked for me.
+
 
 ###compiling your own application with nana step by step###
 This part is written without a special ide/code editor in mind, as it should be very similar with most.
