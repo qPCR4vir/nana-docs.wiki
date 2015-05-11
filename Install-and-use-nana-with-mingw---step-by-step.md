@@ -30,14 +30,41 @@ after this build again (maybe change the build dir aswell so the old debug build
 ###compiling nana step by stept - non-gui version###
 Surpisingly, this was very easy done.
 just download nana like in the gui version step 1 - 5.
-- create a new dir, where you want the library (as we are makeing an "out of source build"
+- create a new dir, where you want the library (as we are makeing an "out of source build") placed.
 - type "cmake <your nana location> -G "MinGW Makefiles" (on my pc its `cmake m:\nana -G "MinGW Makefiles"`) from that directory
 - cmake will now create your makefiles for you
 - type "make", to start the compilation
 
 again, after ~2 mins the compilation should be finnished.
 
-if cmake complains, that "CMAKE_MAKE_PROGRAM is not set.", pls make sure, your mingw/bin folder is in the path environment. If it is, and cmake still complains, make a copy of your "make.exe" in this folder and rename this file to "mingw32-make.exe". this worked for me (reference: http://stackoverflow.com/questions/6141608/cmake-make-program-not-found).
+if cmake complains, that "CMAKE_MAKE_PROGRAM is not set.", pls make sure, your mingw/bin folder is set in the path environment variable. If it is and cmake still complains, make a copy of your "make.exe" in its folder and rename this file to "mingw32-make.exe" (reference: http://stackoverflow.com/questions/6141608/cmake-make-program-not-found).
+
+If you want to set build options, you can do so as follows:
+
+`cmake -D <option name>=<option> <your nana location> -G "MinGW Makefiles"`
+
+this way you can set what kind of build you want
+`Debug`,
+`RelWithDebInfo`,
+`Release` or 
+`MinSizeRel`
+
+use them like:
+`cmake -D CMAKE_BUILD_TYPE=<option> <your nana location> -G "MinGW Makefiles"`
+
+same is with the option nana gives you
+you can turn them ON/OFF.
+Currently available are:
+NANA_ENABLE_PNG
+NANA_LIBPNG
+NANA_THREAD_NOT_SUPPORTED
+NANA_UNICODE
+
+by default all these options are ON. Turn them off if you want.
+e.g. with my preference to not have PNG Support, the full commandline looks like this:
+
+`cmake -D CMAKE_BUILD_TYPE=MinSizeRel -D NANA_ENABLE_PNG=OFF -D NANA_LIBPNG=OFF m:\nana -G "MinGW Makefiles"`
+
 
 
 ###compiling your own application with nana step by step###
@@ -53,4 +80,3 @@ This part is written without a special ide/code editor in mind, as it should be 
 8. compile
 
 have fun with nana
-
