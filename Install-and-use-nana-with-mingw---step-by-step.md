@@ -75,7 +75,7 @@ This part is written without a special ide/code editor in mind, as it should be 
 3. add "nana/include" to your include-paths
 4. set the following preprocessor directives `NANA_UNICODE`, `NANA_MINGW` and `STD_THREAD_NOT_SUPPORTED` (usually separated with a ';')
 5. add the the path where you have built nana to to the library path
-6. add the following libraries to used libraries: `libnana.a` `libboost_system.a` `libgdi32.a` `libcomdlg32.a`
+6. add the following libraries to used libraries: `libnana.a` `libboost_system.a` `libgdi32.a` `libcomdlg32.a` and `libz.a`
 7. write a little nice programm
 8. compile
 
