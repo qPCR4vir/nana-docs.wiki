@@ -2,14 +2,16 @@
 <nana/gui/screen.hpp>
 The class `screen` provides some functions to get metrics of monitors. 
 
-`desktop_size()` gets the size of whole virtual desktop  
-`primary_monitor_size()` gets the resolution of primary monitor  
-`from_point()` gets a display monitor that contains a specified point  
-`from_window()` gets a display monitor that contains a specified window  
+`desktop_size()` gets the size of whole virtual desktop (static function)    
+`primary_monitor_size()` gets the resolution (size in pixels?) of the primary monitor (static function)  
+
+`reload()` Reload has no preconditions, it's safe to call on moved-from  
+`from_point()` gets a reference to the display monitor that contains the specified point  
+`from_window()` gets a reference to the display monitor that contains the specified window  
 `count()` gets the number of display monitors installed in the system  
-`get_display()` gets the display monitor with a specified index  
+`get_display(index)` gets a reference to the display monitor with the specified index  
 `get_primagets()` the primary display monitor  
-`for_each()` applies a give function to all display monitors
+`for_each(std::function< void(display &)>)` applies a give function to all display monitors
 
 # nana::display  
 <nana/gui/screen.hpp>
