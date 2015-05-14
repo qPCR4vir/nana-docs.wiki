@@ -1,12 +1,3 @@
-See also:
- 
-#### [Creating forms](https://github.com/qPCR4vir/nana-docs/wiki/Creating-forms) | [Widgets](https://github.com/qPCR4vir/nana-docs/wiki/Widgets) | [Events](https://github.com/qPCR4vir/nana-docs/wiki/Event-Handling) | [Message box](https://github.com/qPCR4vir/nana-docs/wiki/Message-box) | [Windows Icon](https://github.com/qPCR4vir/nana-docs/wiki/Window-Icon)
- + [Introduction to The Support of Bidirectional Language](https://nanaproject.wordpress.com/2012/06/18/introduce-to-the-support-of-bidirectional-language/) (June 18, 2012)
- + [Nana Tutorial: Creating A GUI Calculator ](https://sourceforge.net/p/nanapro/blog/2013/03/nana-tutorial-creating-a-gui-calculator/) (2013-03-03 ) 
- + Demo of Nana C++ Library
- + See the examples in this documentation.
-
------------------
 #### Hello Nana  
 This chapter shows how to create an small graphical user interface (GUI) application using the Nana C++ Library. 
 
@@ -65,6 +56,14 @@ This code is similar to Hello Nana, except that we are using a button instead of
 we are registering an event handler to respond a user click. Every widget class has a family of methods to register events handlers. These methods are accessed through `events()`. The parameter of the member function (`click()` in this case) is an event handler. Here we register the function `API::exit()` as our event handler for the button's click event.   
 The `exit()` function is an API of the Nana C++ Library. It closes all windows of the current GUI thread and terminates the event loop. It will get called when the user clicks the button.  
 
-![Figure 1.2 Event Example](https://github.com/qPCR4vir/nana-docs/blob/master/source/Quit.jpg)
+![Figure 1.2 Event Example](https://github.com/qPCR4vir/nana-docs/blob/master/source/Quit.jpg)  
+ -----------------
+See also:
  
+#### [Creating forms](https://github.com/qPCR4vir/nana-docs/wiki/Creating-forms) | [Widgets](https://github.com/qPCR4vir/nana-docs/wiki/Widgets) | [Events](https://github.com/qPCR4vir/nana-docs/wiki/Event-Handling) | [Message box](https://github.com/qPCR4vir/nana-docs/wiki/Message-box) | [Windows Icon](https://github.com/qPCR4vir/nana-docs/wiki/Window-Icon)
+ + [Introduction to The Support of Bidirectional Language](https://nanaproject.wordpress.com/2012/06/18/introduce-to-the-support-of-bidirectional-language/) (June 18, 2012)
+ + [Nana Tutorial: Creating A GUI Calculator ](https://sourceforge.net/p/nanapro/blog/2013/03/nana-tutorial-creating-a-gui-calculator/) (2013-03-03 ) 
+ + Demo of Nana C++ Library
+ + See the examples in this documentation.
+
 
