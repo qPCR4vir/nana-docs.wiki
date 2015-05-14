@@ -9,9 +9,9 @@ See also:
 
 -----------------
 #### Hello Nana  
-This chapter shows how to create an small graphical user interface (GUI) application with Nana C++ Library. 
+This chapter shows how to create an small graphical user interface (GUI) application using the Nana C++ Library. 
 
-Let's start with a simple program, we will study it line by line. 
+Let's start with a simple program. We will study it line by line. 
 ```cpp
 	1 #include <nana/gui/wvl.hpp> 
 	2 #include <nana/gui/widgets/label.hpp> 
@@ -24,27 +24,25 @@ Let's start with a simple program, we will study it line by line.
 	9 	nana::exec(); 
 	10 } 
 ```
-Lines 1 and 2 include the definitions of class `form` and class `label` in namespace `nana`. 
+Lines 1 and 2 include the definitions of class `form` and class `label` from namespace `nana`. 
 Every GUI application written with Nana C++ Library must include the header file `nana/gui/wvl.hpp`. 
 
-Line 5 defines a `nana::form object`. It is a window used for placing a label widget in this example. 
+Line 5 defines a `nana::form` object. It is a window. In this example it is used to place a `label` widget. A widget is a visual element in the user interface.   
 
-Line 6 defines a `nana::label` object to display a text string. The label object is created in the form. A widget is a visual element in the user interface. 
+Line 6 defines the `nana::label` object to display a text string. The label object is created in the form.  
 
-Line 7 sets the caption of the label object. Every widget has a caption for displaying a title. In this line, there is a string within a macro named `STR`, 
-this macro is a literal string wrapper used to easy switch the application between UNICODE and ASCII version. 
+Line 7 sets the caption of the `label` object. Every widget has a caption, often to display a title. 
+ 
+In this line, there is a literal string with a macro named `STR`. This is a trivial macro that help you portably select the type of character preferred by your target system. Currently it will do nothing or it will add 'L' before your literal string, depending on the current configuration. You could just ignore it and set directly what you need, but them it could need to be adjusted if you decide to build your application for another platform.
 
 Line 8 makes the form visible. 
 
-Line 9 passes the control of the application to Nana. At this point, the program enters the event loop for waiting for
-and receiving a user action, such as mouse move, mouse click and keyboard press. The function `nana::exec` blocks till
-`form` is destroyed, and what the example demonstrate is that the program exits when a user closes the window. 
+Line 9 passes the control of the application to Nana. At this point, the program enters the event loop for waiting for, and receiving a user action, such as mouse move, mouse click and keyboard press. The function `nana::exec` blocks till `form` is destroyed. This example demonstrates that the program exits when a user closes the window. 
 
 ![Figure 1.1 Hello Nana](https://github.com/qPCR4vir/nana-docs/blob/master/source/HelloNana.jpg)
 
 Now, you can run the program on your own machine. But firstly you should have Nana C++ Library 
-installed in your system. A method to install is explained in [Installation Library Documentation](http://nanapro.org/en-us/help/instl_lib_doc.htm) 
-in Nana Programmer`s Guide. 
+installed in your system. A method to install is explained in [Installation] (https://github.com/qPCR4vir/nana-docs/wiki/Installation) [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm ). 
 
 #### Making An Event  
 The second example shows how to respond a user action. To receive a user action, an event 
