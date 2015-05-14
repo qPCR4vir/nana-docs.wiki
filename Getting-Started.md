@@ -71,10 +71,9 @@ The `exit()` function is an API of the Nana C++ Library. It closes all windows o
 
 ## Function Objects  
 
-This chapter shows two basic concepts: function object and lambdas. Function object is a requirement to understand Nana C++ Library. 
-
+This chapter shows two basic concepts: function objects and lambdas.  
 A Function Object, or Functor (the two terms are synonymous) is simply any object that can be called as 
-if it is a function. More generally, it is an object of a class that defines a function call `operator()`. 
+if it is a function. It can be an object of a class that defines a member function `operator()`. 
 
 The function object is an impressive technology. A function object is a more general concept than a function 
 because a function object can have state that persist across several calls and can be initialized and examined 
@@ -84,7 +83,7 @@ from outside the object, unlike a static local variable. For example:
 	{ public: 
 		sum() : i_(0) {} 
 		operator int() const volatile { return i_; } 
-					   //this makes the objects of this class can be used like a function. 
+					   //this makes the objects of this class "callable" like a function. 
 		void operator()(int x) volatile { i_ += x; } 
 	  private: 
 		int i_; 
@@ -92,7 +91,7 @@ from outside the object, unlike a static local variable. For example:
 
 	void foo(const std::vector<int>& v) 
 	{ 			//gather the sum of all elements. 
-	   std::cout<<std::for_each(v.begin(), v.end(), sum())<<std::endl; 
+	   std::cout << std::for_each(v.begin(), v.end(), sum{} ) << std::endl; 
 	} 
 ```
 `std::for_each()` returns a copy of the object `sum`, and we are able to retrieve the state or result. 
