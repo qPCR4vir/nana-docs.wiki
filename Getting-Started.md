@@ -63,7 +63,7 @@ handler of the corresponding event. The example application consists of a window
 	} 
 ```
 This code is similar to Hello Nana, except that we are using a button instead of a label, and that
-we are registering an event handler to respond a user click. Every widget class has a family of methods to register events handlers. These methods are accessed through ´events()´. The parameter of the member function (`click()` in this case) is an event handler. Here we register the function `API::exit()` as our event handler for the button's click event.   
+we are registering an event handler to respond a user click. Every widget class has a family of methods to register events handlers. These methods are accessed through `events()`. The parameter of the member function (`click()` in this case) is an event handler. Here we register the function `API::exit()` as our event handler for the button's click event.   
 The `exit()` function is an API of the Nana C++ Library. It closes all windows of the current GUI thread and terminates the event loop. It will get called when the user clicks the button.  
 
 ![Figure 1.2 Event Example](https://github.com/qPCR4vir/nana-docs/blob/master/source/Quit.jpg)
