@@ -7,10 +7,9 @@ See also:
  + Demo of Nana C++ Library
  + See the examples in this documentation.
 
-
-This chapter shows how to create an small graphical user interface (GUI) application with Nana C++ Library. 
-
+-----------------
 #### Hello Nana  
+This chapter shows how to create an small graphical user interface (GUI) application with Nana C++ Library. 
 
 Let's start with a simple program, we will study it line by line. 
 ```cpp
