@@ -1,4 +1,4 @@
-# nana::screen  
+# [nana::screen:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d4/d02/classnana_1_1screen.html)
 <nana/gui/screen.hpp>
 The class `screen` provides some functions to get metrics of monitors. 
 
@@ -13,7 +13,7 @@ The class `screen` provides some functions to get metrics of monitors.
 `get_primary()` gets a reference to the primary display monitor  
 `for_each(std::function< void(display &)>)` applies a give function to all display monitors
 
-# nana::display  
+# [nana::display:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d5/d8f/classnana_1_1display.html)   
 <nana/gui/screen.hpp>
 
 The class `display` is an interface to manipulate a display monitor. It can't be instantiated manually, please use class `screen` to get a display monitor.  
