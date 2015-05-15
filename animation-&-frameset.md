@@ -1,6 +1,7 @@
-[Example: animate-bmp](https://github.com/qPCR4vir/nana-demo/blob/dev_nana_in_examples/Examples/animate-bmp.cpp)
 # [nana::animation :octocat:  ]  (http://qpcr4vir.github.io/nana-docs/nana-doxy/dd/d57/classnana_1_1animation.html)
 The class animation provides an easy way to display an animation or create an animated GUI.  
+Set the number of frames per second in the constructor `animation (std::size_t fps=23)` or with `fps (std::size_t n)`, if have to play repeatedly `looped (bool enable)` and self the frames to play with `push_back (frameset frms)`.  
+Set where to `output (window wd, const nana::point &pos)` and `play()`.  Optionaly `pause()`.    
 
 # [nana::frameset :octocat:  ]  (http://qpcr4vir.github.io/nana-docs/nana-doxy/dc/d2f/classnana_1_1frameset.html)
 The class frameset holds the frames and frame builders. This class have reference semantics for efficiency.  
