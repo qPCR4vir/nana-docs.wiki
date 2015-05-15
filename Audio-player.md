@@ -2,7 +2,7 @@
 A class for playing an audio file.  
 `player(const nana::string& audio_file)` or `bool open(const nana::string& audio_file)` set the file, wich can then be `play()` or `close()`.  
   
-Examples: [multithread:octocat:](https://github.com/qPCR4vir/nana-demo/blob/dev_nana_in_examples/Examples/audio_player.cpp)  
+Examples: [multithread or blocks :octocat:](https://github.com/qPCR4vir/nana-demo/blob/dev_nana_in_examples/Examples/audio_player.cpp)  
 ```cpp
 
 #include <nana/gui/wvl.hpp>
