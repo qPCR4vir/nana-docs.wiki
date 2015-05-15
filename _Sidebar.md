@@ -32,7 +32,7 @@
 [Internationalization](https://github.com/qPCR4vir/nana-docs/wiki/Internationalization)  
 [timer :construction: ]()  [:books:](http://nanapro.org/en-us/help/utilities/timer.htm)  
 [Audio player](https://github.com/qPCR4vir/nana-docs/wiki/Audio-player)  
-[animation:construction:](https://github.com/qPCR4vir/nana-docs/wiki/animation-&-frameset)   [:books:](http://nanapro.org/en-us/help/animation/animation.htm)  
+[Animation](https://github.com/qPCR4vir/nana-docs/wiki/animation-&-frameset)  
 [Exceptions:construction:]()
 
 ## [Examples:construction:](https://github.com/qPCR4vir/nana-docs/wiki/Examples)
