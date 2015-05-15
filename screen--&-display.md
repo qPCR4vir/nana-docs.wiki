@@ -1,17 +1,15 @@
 # [nana::screen:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d4/d02/classnana_1_1screen.html)
 <nana/gui/screen.hpp>
-The class `screen` provides some functions to get metrics of monitors. 
+The class `screen` provides some functions to get the metrics of installed monitors. 
 
-`desktop_size()` gets the size in pixels of whole virtual desktop (static function)    
-`primary_monitor_size()` gets the resolution in pixels of the primary monitor (static function). If there is only one monitor installed in the system, the return value is equal to `desktop_size`'s.    
+Two static functions return the resolution (size) in pixels of the `primary_monitor_size()` or of the whole virtual `desktop_size()`. If there is only one monitor installed in the system borh return the same.    
 
-`reload()` Reload has no preconditions, it's safe to call on moved-from  
-`from_point()` gets a reference to the display monitor that contains the specified point  
-`from_window()` gets a reference to the display monitor that contains the specified window  
+`reload()` has no preconditions, it's safe to call on moved-from  
 `count()` gets the number of display monitors installed in the system  
-`get_display(index)` gets a reference to the display monitor with the specified index. If the specified index does not exist, it `throw std::logic_error("no primary monitor found")`   
-`get_primary()` gets a reference to the primary display monitor  
-`for_each(std::function< void(display &)>)` applies a give function to all display monitors
+
+A reference to a monitor can be returned `from_point(const point &in_virtual_desktop)` (gets a reference to the display monitor that contains the specified point `in_virtual_desktop`), `from_window(window w)` gets a reference to the display monitor that contains the specified window `w`, from `get_primary()` which gets a reference to the primary display monitor or from an index: `get_display(index)`. If the specified index does not exist, it `throw std::logic_error("no primary monitor found")`.  
+
+To apply some actionor function to all disply monitors use: `for_each(std::function< void(display &)>)` 
 
 # [nana::display:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d5/d8f/classnana_1_1display.html)   
 <nana/gui/screen.hpp>
