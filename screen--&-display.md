@@ -9,7 +9,7 @@ Two static functions return the resolution (size) in pixels of the `primary_moni
 
 A reference to a monitor can be returned `from_point(const point &in_virtual_desktop)` (gets a reference to the display monitor that contains the specified point `in_virtual_desktop`), `from_window(window w)` gets a reference to the display monitor that contains the specified window `w`, from `get_primary()` which gets a reference to the primary display monitor or from an index: `get_display(index)`. If the specified index does not exist, it `throw std::logic_error("no primary monitor found")`.  
 
-To apply some actionor function to all disply monitors use: `for_each(std::function< void(display &)>)` 
+To apply some action or function to all disply monitors use: `for_each(std::function< void(display &)>)` 
 
 # [nana::display:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d5/d8f/classnana_1_1display.html)   
 <nana/gui/screen.hpp>
