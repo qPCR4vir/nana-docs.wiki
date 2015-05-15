@@ -1,6 +1,6 @@
 # [nana::audio::player :octocat: ](http://qpcr4vir.github.io/nana-docs/nana-doxy/d3/da1/classnana_1_1audio_1_1player.html)  
 A class for playing an audio file.  
-´player(const nana::string& audio_file)´ or `bool open(const nana::string& audio_file)` set the file, wich can then be `play()` or `close()`.  
+`player(const nana::string& audio_file)` or `bool open(const nana::string& audio_file)` set the file, wich can then be `play()` or `close()`.  
   
 Examples: [multithread:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d1/de0/audio_player_8cpp-example.html)  
 ```cpp
