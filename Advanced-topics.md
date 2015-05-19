@@ -1,108 +1,111 @@
-See also:
- + [An application of Clone Method to Nana C++ Library](http://nanaproject.wordpress.com/2011/03/20/clone_method/) (March 20, 2011 )
- + [An introduction to the image processing interfaces from release of 0.2.2](http://nanaproject.wordpress.com/2012/04/17/an-introduction-to-the-image-processing-interfaces-from-release-of-0-2-2/) (April 17, 2012)
- + [Blending Images](http://nanaproject.wordpress.com/2012/02/22/blending-images/) (February 22, 2012)
-  + [Implement a widget](https://github.com/qPCR4vir/nana-docs/wiki/Implement-a-widget)
-  + [Prevent GUI blocking](https://github.com/qPCR4vir/nana-docs/wiki/Prevent-GUI-blocking)
-  + [Enable png](https://github.com/qPCR4vir/nana-docs/wiki/Enable-the-PNG-support)
- + [The tabstop in Nana.GUI](https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics#the-tabstop-in-nanagui)
 
-## Think about the Design  
+## Think about the Design   
 Assuming the design of a framework that generates some data and it requires a module 
-for representing these data in a GUI. In general, we just introduce an interface for outputting these data, for example: 
+for representing these data in a GUI. In general, we just introduce an interface for outputting these data, for example:   
+```cpp
+struct data { std::string url; }; 
 
-	struct data { std::string url; }; 
+class uiface 
+{ public: 
+    virtual ~uiface() = 0; 
+    virtual void create_ui_element(const data&) = 0; 
+}; 
 
-	class uiface 
-	{ public: 
-		virtual ~uiface() = 0; 
-		virtual void create_ui_element(const data&) = 0; 
-	}; 
+uiface::~uiface(){} 
 
-	uiface::~uiface(){} 
+class framework 
+{ 
+    uiface            *uiface_{}; 
+    std::vector<data>  cont_; 
 
-	class framework 
-	{ 
-		uiface *        uiface_{}; 
-		std::vector<data> cont_; 
-      public: 
-		framework() 
-		{ 
-			data dat; 
-			dat.url = "stdex.sf.net"; 
-			cont_.push_back(dat); 
+public: 
+    framework()
+    { 
+        data dat; 
+        dat.url = "http://nanapro.org/"; 
+        cont_.push_back(dat); 
 
-			dat.url = "nanaproject.wordpress.com"; 
-			cont_.push_back(dat); 
-		} 
-		void set(uiface * uif) { uiface_ = uif; } 
-
-		void work() 
-		{ if(uiface_) 
-		    for(auto & ui_el : cont_ ) 
-			  uiface_->create_ui_element(ui_el); 
-		} 
-	}; 
+        dat.url = "nanaproject.wordpress.com"; 
+        cont_.push_back(dat); 
+    } 
+    void set(uiface * uif) { uiface_ = uif; } 
+    void work() 
+    { 
+        if(uiface_) 
+          for(auto & ui_el : cont_ ) 
+              uiface_->create_ui_element(ui_el); 
+    } 
+}; 
+```  
 
 Now we need a GUI that will create some buttons for representing the data. When a button 
 is clicked, it outputs the data that the button represents. Let’s define a GUI for that requirement.
- 
-	namespace ui 
-	{ 
-		using namespace nana; 
-		class bar : public form, public uiface 
-		{ 
-			using btn_pair = std::pair<std::shared_ptr<button>, data> btn_pair; 
-          	place plc_; 
-			std::vector<btn_pair> ui_el_; 
 
-          public: 
-			bar() { plc_.bind(*this); plc_.div("<verical abc gap=3>");} 
+```cpp
+namespace ui 
+{ 
+    using namespace nana; 
 
-		  private: 
-				   //Now we implement the virtual function declared by uiface 
-			void create_ui_element(const data& dat) override
-			{ 
-				btn_pair p(std::shared_ptr<button>(new button(*this)), dat); 
-							  //Make the click event 
-				p.first->events().click(  [&](const arg_mouse& ei){_m_click( ei);} ); 
-				p.first->caption(nana::string(charset(dat.url))); 
-				plc_["abc"]<< *(p.first); 
-                plc_.collocate();
-				ui_el_.push_back(p); 
-			} 
+    class bar : public form, public uiface 
+    { 
+        using btn_pair = std::pair<std::shared_ptr<button>, data> ; 
 
-			void _m_click(const arg_mouse& ei) 
-			{ 
-				//Check which button is clicked 
-				for(btn_pair &bp : ui_el_) 
-				{ if(bp.first->handle() == ei.window) 
-				  { 	//Show data bp.second; 
-					std::cout<<"open "<<bp.second.url<<std::endl; 
-					break; 
- 				  } 
-				} 
-			} 
-		}; 
-	} 
+        place plc_{*this}; 
+        std::vector<btn_pair> ui_el_; 
+     
+     public: 
+        bar() {  plc_.div("<vertical abc gap=3>");} 
 
-The implementing of the GUI is done. Let's make the framework work. 
+      private: 
+               //Now we implement the virtual function declared by uiface 
+        void create_ui_element(const data& dat) override
+        { 
+            btn_pair p{ std::make_shared<button>(*this) , dat} ; 
 
-	#include <nana/gui/wvl.hpp> 
-	#include <nana/gui/widgets/button.hpp> 
-	#include <nana/gui/layout.hpp> 
-	#include <iostream> 
-	include definition of framework... 
-	int main() 
-	{ 
-		ui::bar bar; 
-		bar.show(); 
-		framework fw; 
-		fw.set(&bar); 
-		fw.work(); 
-		nana::exec(); 
-	} 
+                          //Make the click event 
+            p.first->events().click(  [&](const arg_mouse& ei){_m_click( ei);} ); 
+            p.first->caption(nana::string(charset(dat.url))) ; 
+  
+            plc_["abc"]<< *(p.first); 
+            plc_.collocate();
 
+            ui_el_.push_back(p); 
+        } 
+        void _m_click(const arg_mouse& ei) 
+        { 
+            //Check which button is clicked 
+            for(btn_pair &bp : ui_el_) 
+            { if(bp.first->handle() == ei.window_handle) 
+              {     //Show data bp.second; 
+                std::cout<<"open "<<bp.second.url<<std::endl; 
+                break; 
+              } 
+            } 
+        } 
+
+    }; 
+} 
+
+```
+The implementing of the GUI is done. Let's make the framework work.  
+```cpp
+#include <nana/gui/wvl.hpp> 
+#include <nana/gui/widgets/button.hpp> 
+#include <nana/gui/layout.hpp> 
+#include <iostream> 
+	//include definition of framework... 
+int main() 
+{ 
+	ui::bar bar; 
+	bar.show(); 
+	framework fw; 
+	fw.set(&bar); 
+	fw.work(); 
+	nana::exec(); 
+} 
+
+```
+	
 Run the program. Refer to figure 2.2, when we click a button, the program would output the data that is represented by the button. 
 
 ![Figure 2.2 Design of a framework] (https://github.com/qPCR4vir/nana-docs/blob/master/source/framework.jpg)
@@ -173,3 +176,11 @@ Every Nana.GUI window defaultly does not take care about the tabstop, but when i
 
 There are two functions about the tabstop defined in nana::API. tabstop is used for setting a widget owns a tabstop, eat_tabstop is used for setting a widget as eating tabstop. A widget can be set both tabstop and eat_tabstop . For example, for a textbox that has been set both tabstop and eat_tabstop, if the textbox is not focused, a user can press the Tab key to switch the focus on it, and when the user press a Tab key again, a Tab character is inputted into the textbox and the focus is not changed.
 
+See also:
+ + [An application of Clone Method to Nana C++ Library](http://nanaproject.wordpress.com/2011/03/20/clone_method/) (March 20, 2011 )
+ + [An introduction to the image processing interfaces from release of 0.2.2](http://nanaproject.wordpress.com/2012/04/17/an-introduction-to-the-image-processing-interfaces-from-release-of-0-2-2/) (April 17, 2012)
+ + [Blending Images](http://nanaproject.wordpress.com/2012/02/22/blending-images/) (February 22, 2012)
+  + [Implement a widget](https://github.com/qPCR4vir/nana-docs/wiki/Implement-a-widget)
+  + [Prevent GUI blocking](https://github.com/qPCR4vir/nana-docs/wiki/Prevent-GUI-blocking)
+  + [Enable png](https://github.com/qPCR4vir/nana-docs/wiki/Enable-the-PNG-support)
+ + [The tabstop in Nana.GUI](https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics#the-tabstop-in-nanagui)
