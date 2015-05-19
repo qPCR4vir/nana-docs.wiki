@@ -112,54 +112,60 @@ Run the program. Refer to figure 2.2, when we click a button, the program would 
  
 Let's rethink the implementation of the class `bar`. It is a bit complicated, because a check of 
 which button is clicked is needed. In fact, we can reduce the complexity of the previous design 
-by employing function object. Think about the following implementation. 
+by employing function object. Think about the following implementation.  
+```cpp
+    class bar : public form, public uiface 
+    { 
+        struct command 
+        {  data dat; 
+           command(const data& d): dat(d) {} 
+            void operator()() { std::cout<<"open "<<dat.url<<std::endl; } 
+        }; 
 
-	class bar : public form, public uiface 
-	{   struct command 
-		{  data dat; 
-		   command(const data& d): dat(d) {} 
-			void operator()() { std::cout<<"open "<<dat.url<<std::endl; } 
-		}; 
-        place plc_; 
-		std::vector<std::shared_ptr<button> > ui_el_; 
-	  public: 
-		bar() { plc_.bind(*this); plc_.div("<verical abc gap=3>");} 
-	  private: 
-							//Now we implement the virtual function declared by uiface 
-		void create_ui_element(const data& dat) override 
-		{ 
-		  std::shared_ptr<button> p(new button(*this)); 
-										 //Make the click event 
-		  p->event().click( command(dat) ); 
-		  p->caption(nana::string(chartset(dat.url))); 
-		  plc_["abc"]<< *p; 
-          plc_.collocate();
-		  ui_el_.push_back(p); 
-		} 
-	}; 
+        place  plc_{*this}; 
+        std::vector<std::shared_ptr<button>> ui_el_; 
+
+     public: 
+        bar() {  plc_.div("<vertical abc gap=3>");} 
+
+      private: 
+               //Now we implement the virtual function declared by uiface 
+        void create_ui_element(const data& dat) override
+        { 
+            auto p= std::make_shared<button>(*this) ; 
+
+                          //Make the click event 
+            p->events().click(  command(dat) ); 
+            p->caption(nana::string(charset(dat.url))) ; 
+
+            plc_["abc"]<< *p; 
+            plc_.collocate();
+
+            ui_el_.push_back(p); 
+        } 
+    }; 
+```
 
 As you see it, the new implementation is more convenient. The check of which button is clicked 
-and the pair structure are removed. In C++11, the standard library provides a bind function. 
-Generating a function object by using std::bind() instead of giving a explicit definition of 
-a class that used for a function. Let's remove the definition of struct bar::command and reimplement 
-the create_ui_element(). 
+and the pair structure are removed. In C++11, the standard library provides a `bind` function. 
+Generating a function object by using `std::bind()` instead of giving a explicit definition of 
+a class that used for a function. Let's remove the definition of struct `bar::command` and reimplement 
+the `create_ui_element()`.  
+```cpp
+        void create_ui_element(const data& dat) override
+        { 
+            auto p= std::make_shared<button>(*this, nana::string(charset(dat.url)) ) ; 
 
-	void create_ui_element(const data& dat) override 
-	{ 
-		std::shared_ptr<button> p(new button(*this, nana::string(chartset(dat.url)))); 
-		 //Make the click event 
-		using fun = std::function<void()>; 
-		p->event().click( fun (std::bind( &bar::_m_click, this, dat) )); 
-		plc_["abc"]<< *p; 
-        plc_.collocate();
-		ui_el_.push_back(p); 
+		     //Make the click event 
+	    using fun = std::function<void()>; 
+            p->events().click( fun (std::bind( &bar::_m_click, this, dat) )); 
+            plc_["abc"]<< *p; 
+            plc_.collocate(); 
+            ui_el_.push_back(p); 
 	} 
-	void _m_click(const data& dat) 
-	{ 
-	   std::cout<<"open "<<dat.url<<std::endl; 
-	} 
+```
 
-The member function `_m_click()` is very tiny, we can remove it with lambda expression in C++11. 
+The member function `_m_click()` is tiny. We can remove it with a lambda expression. 
 
 The main idea of this section is binding the execution context at some place in code 
 and retaining the context for future use. As the above code shown, we bind the data with a 
