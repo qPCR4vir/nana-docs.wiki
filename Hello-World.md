@@ -77,24 +77,22 @@ Additionally, Nana would make code flexible with `std::bind` in C++11.
 ## Quit  
 This lesson is indented to get you started programming with Nana.GUI. Let's read the simple [HelloWorld code](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/HelloWord-Quit.cpp). 
 ```cpp
+#include<nana/gui/wvl.hpp>
+#include <nana/gui/widgets/button.hpp>
 
+int main()
+{
+    using namespace nana;
+
+    form fm;
+    fm.caption(STR("Hello World"));
+    button btn(fm, nana::rectangle(20, 20, 150, 30));
+    btn.caption(STR("Quit"));
+    btn.events().click(API::exit);
+    fm.show();
+    exec();
+}  
 ```  
-	#include<nana/gui/wvl.hpp>
-	#include <nana/gui/widgets/button.hpp>
-
-	int main()
-	 {
-		 using namespace nana;
-
-		 form fm;
-		 fm.caption(STR("Hello World"));
-		 button btn(fm, nana::rectangle(20, 20, 150, 30));
-		 btn.caption(STR("Quit"));
-		 btn.events().click(API::exit);
-		 fm.show();
-		 exec();
-	 }
-
 ![Screenshot](https://github.com/qPCR4vir/nana-docs/blob/master/source/Quit.jpg)
 
 Walkthrough Line-by-line
@@ -120,13 +118,13 @@ Specify the nominated namespace `nana` can be used in `main` function block scop
 In this example, the names `form`, `button`, `events`, `API` and `exec` are defined in the namespace `nana`.
 With this using-directive, we can use these names directly in the `main` function scope.
 
-	form fm;
+    form fm;
 
 This is the first piece of window-system code. A `form` is created while the variable `fm` is defined.
 The `form` is a window with title bar and a sizable border frame, it's fundamental that you can put 
 some widgets above it. 
 
-	fm.caption(STR("Hello World"));
+    fm.caption(STR("Hello World"));
 
 Set the `form` to display the text "Hello World" in its title bar. 
 
