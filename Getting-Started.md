@@ -57,7 +57,9 @@ we are registering an event handler to respond a user click. Every widget class 
 The `exit()` function is an API of the Nana C++ Library. It closes all windows of the current GUI thread and terminates the event loop. It will get called when the user clicks the button.  
 
 ![Figure 1.2 Event Example](https://github.com/qPCR4vir/nana-docs/blob/master/source/Quit.jpg)  
- -----------------
+ -----------------  
+Next: [Hello-World & Quit](https://github.com/qPCR4vir/nana-docs/wiki/Hello-World)  
+------------------  
 See also:
  
 #### [Creating forms](https://github.com/qPCR4vir/nana-docs/wiki/Creating-forms) | [Widgets](https://github.com/qPCR4vir/nana-docs/wiki/Widgets) | [Events](https://github.com/qPCR4vir/nana-docs/wiki/Event-Handling) | [Message box](https://github.com/qPCR4vir/nana-docs/wiki/Message-box) | [Windows Icon](https://github.com/qPCR4vir/nana-docs/wiki/Window-Icon)
