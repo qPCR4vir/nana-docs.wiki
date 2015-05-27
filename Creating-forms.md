@@ -161,52 +161,51 @@ Line 72 sets the final state.
 In fact, in the lines from 51 to 59, the member function `_m_pick_door()` can be removed by using 
 `std::bind()`, refer to section [Think about the Design](https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics). By using `std::bind()`, we can bind the the index of door to the `_m_play()` and make it as the event handler for the click of button. 
 ```cpp
-74 void _m_remove_door(int exclude) 
-	75 { 
-	76 		std::vector<int> doors; 
-	77 		for(int i = 0; i < 3; ++i) 
-	78 		{ 
-	79 			if(i != exclude) 
-	80 				doors.push_back(i); 
-	} 
-	81 		unsigned ts = (nana::system::timestamp() / 1000) % 2; 
-	82 		if(door_has_car_ == doors[ts]) 
-	83 			ts = (ts ? 0: 1); 
-	84 		door_[doors[ts]].enabled(false); 
-	85 		doors.erase(doors.begin() + ts); 
-	86 		nana::string text = STR("I know what's behind all the doors and") 
-	87 			STR("I remove a door which a goat behind it. \n") 
-	88 			STR("And now, do you want to stick with your decision") 
-	89 			STR(" of Door No.X or do you want to change your choice") 
-	90 			STR(" to Door No.Y?"); 
-	91 		nana::char_t door_char = '1' + exclude; 
-	92 		nana::string::size_type pos = text.find(STR("Door No.X")); 
-	93 		text.replace(pos + 8, 1, 1, door_char); 
-	94 		door_char = '1' + doors[0]; 
-	95 		pos = text.find(STR("Door No.Y")); 
-	96 		text.replace(pos + 8, 1, 1, door_char); 
-	97 		label_.caption(text); 
-	} 
-```  
-Line 74 defines the _m_remove_door() to removes a door which is a goat behind it and 
+74  void _m_remove_door(int exclude) 
+75  { 
+76 	std::vector<int> doors; 
+77 	for(int i = 0; i < 3; ++i) 
+78 	{ 
+79 		if(i != exclude) 
+80 			doors.push_back(i); 
+        } 
+81 	unsigned ts = (nana::system::timestamp() / 1000) % 2; 
+82 	if(door_has_car_ == doors[ts]) 
+83 		ts = (ts ? 0: 1); 
+84 	door_[doors[ts]].enabled(false); 
+85 	doors.erase(doors.begin() + ts); 
+86 	nana::string text = STR("I know what's behind all the doors and") 
+87 		STR("I remove a door which a goat behind it. \n") 
+88 		STR("And now, do you want to stick with your decision") 
+89 		STR(" of Door No.X or do you want to change your choice") 
+90 		STR(" to Door No.Y?"); 
+91 	nana::char_t door_char = '1' + exclude; 
+92 	nana::string::size_type pos = text.find(STR("Door No.X")); 
+93 	text.replace(pos + 8, 1, 1, door_char); 
+94 	door_char = '1' + doors[0]; 
+95 	pos = text.find(STR("Door No.Y")); 
+96 	text.replace(pos + 8, 1, 1, door_char); 
+97 	label_.caption(text); 
+    } 
+```   
+Line 74 defines the `_m_remove_door()` to removes a door which is a goat behind it and 
 is not picked by gamer. The parameter exclude is a door number that picked by gamer. 
 
-Lines 76 to 80 create a std::vector object that contains the index of doors excluding 
+Lines 76 to 80 create a `std::vecto`r object that contains the index of doors excluding 
 the one of gamer picked. So the result of vector only contains two doors. 
 
 Lines 81 to 85 choose a door in the vector randomly, if the door has a car behind it, 
-change the choice to other one, the door which is chosen will be removed. A widget has two methods named enabled(), they are overloading functions void enabled(bool) and 
-bool enabled() const, are used for setting or retrieving the state whether the widget can 
+change the choice to other one, the door which is chosen will be removed. A widget has two methods named `enabled()`, they are overloaded functions `void enabled(bool)` and 
+`bool enabled() const`, used for setting or retrieving the state whether the widget can 
 receive inputs from mouse and keyboard. If the enabled state of a button is set to false, 
-the color of button text becomes gray and the button is not working while clicking on it. 
+the color of button text becomes gray and the button not works while clicking on it. 
 
 Lines 86 to 97 prepare the text that asks gamer whether changes his choice after the first pick.
  
 Now run the program. Verify that the shortcut keys Alt+1, Alt+2 and Alt+3 trigger the correct behavior. 
 Press Tab key to navigate through the buttons with keyboard, the default tabstop order is the order in which the buttons were created. 
 
-
-## Creating An Instance of the Form with form_loader<form>()  
+## Creating An Instance of the Form with `form_loader<form>()`  
 
 
 In the previous chapters we provided examples of defining the form objects. 
