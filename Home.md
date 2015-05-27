@@ -17,7 +17,7 @@ Now, Nana is trying to build an active developer community to give help in using
 
 ## [Installation](https://github.com/qPCR4vir/nana-docs/wiki/Installation) [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm)
 Is very simple. Basically you copy the source code of nana (which is tiny: 0.5 MB in zip) and tell your build system where it is. Follow the [link](https://github.com/qPCR4vir/nana-docs/wiki/Installation) for detailed information. 
-## [Introduction](https://github.com/qPCR4vir/nana-docs/wiki/Introduction)    
+##[Introduction
 Nana is a C++ framework with provides GUI, threads and file system API. It provides many basic classes and functions for cross-platform programming. Although C++ is a powerful and syntax-agile language, in fact, many programmers don't like to do GUI in C++, because it seems to be very difficult. Some existing C++ GUI frameworks define their own rule that forced you write some stiff code that always causes some problems, such as leaving your code in a deep inheritance hierarchy, making maintenance painful. Now, the Nana C++ Library is an alternative, a pure C++ library that will guide you in doing GUI with your immense and extensive C++ knowledge/skill/idioms. It makes a great progress in doing GUI in C++.
 
 See also:  
