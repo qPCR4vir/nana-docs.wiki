@@ -333,35 +333,31 @@ that return a corresponding `nana::appearance` with predefined values.
 ```
 These templates generate appearances. Every template receives the template parameters for specifying the attributes of the appearance. 
 
-__`template nana::appear::decorate`__ is used for creating an appearance of a window with "decoration". 
+__`template nana::appear::decorate`__ is used to create an appearance of a window with "decoration". 
 A window decoration in Windows is called the non-client area, such as title bar.
 
 So, we can create a form without min/max button and sizable border like this:
   
        using nana::appear;
-       nana::form form(x, y, width, height, appear::decorate<appear::taskbar>());
+       nana::form form(nana::rectangle(x, y, width, height), decorate<taskbar>() );
 
-![Decoration appear::decorate<>() - generating an appearance with a border and titlebar] (Decoration.jpg) 
+![Decoration `appear::decorate<>()` - generating an appearance with a border and titlebar] (https://github.com/qPCR4vir/nana-docs/blob/master/source/Decoration.jpg) 
 
-The appearance created by appear::decorate<>() has a titlebar and borders that are draw by the platform- window manager. 
+The appearance created by `appear::decorate<>()` has a titlebar and borders that are draw by the platform- window manager. 
 If a window needs a minimize button, it should be:
-\code
-appear::decorate<appear::minimize, appear::taskbar>()
-\endcode
-__nana::appear::bald__ is used for creating a window without decoration. 
+ 
+       appear::decorate<appear::minimize, appear::taskbar>()
+ 
+__`nana::appear::bald`__ is used to create a window without decoration. 
 
-![No decoration appear::bald<>()](noDecoration.jpg) 
+![No decoration `appear::bald<>()`](https://github.com/qPCR4vir/nana-docs/blob/master/source/noDecoration.jpg) 
 
-The appearance created by nana::appear::bald<>() has no titlebar and no 3D-look borders. 
+The appearance created by `nana::appear::bald<>()` has no titlebar and no 3D-look borders. 
 
 The appearances of these figures were created by templates without specifying the template parameters. 
 Each template provides some parameters, and each template parameter name indicates what attribute is supported
-by the template. For example template nana::appear::decorate receives the parameters nana::appear::minimize, appear::maximize, 
-appear::sizable, appear::floating and appear::no_activate. So, creating an appearance with decoration 
-that has a minimize button and maximize button will be: 
+by the template. For example template `nana::appear::decorate` receives the parameters `nana::appear::minimize`, `appear::maximize`, `appear::sizable`, `appear::floating` and `appear::no_activate`. So, creating an appearance with decoration that has a minimize button and maximize button will be:  
 ```cpp
-
-```
 	#include <nana/gui/wvl.hpp> 
 	int main() 
 	{ 
@@ -371,26 +367,28 @@ that has a minimize button and maximize button will be:
 		fm.show(); 
 		exec(); 
 	} 
-
+```
 ![Decoration with minimize button and maximize button] (minimize.jpg)
 
-__The nana::appear::optional__ is used to create a window with decoration depending on the first non-type template parameter.
+__`The nana::appear::optional`__ is used to create a window with decoration depending on the first non-type template parameter.
 
 There is a feature for these templates: the order of template parameters does not affect 
 the order of explicit specifying template parameters, the name of template parameters just 
 tell you which attribute can affect the appearance. For example: 
 
-nana::appear::decorate<appear::minimize, appear::maximize>() creates an appearance that is the same as the result 
-created by nana::appear::decorate<appear::maximize, appear::minimize>().
+     nana::appear::decorate<appear::minimize, appear::maximize>() 
+
+creates an appearance that is the same as the result created by 
+
+     nana::appear::decorate<appear::maximize, appear::minimize>()
  
-nana::appear::decorate<>() creates an appearance that is the same as nana::appear::decorate<int, int, int, int, int>(), 
-because the type of int is not wanted. 
+`nana::appear::decorate<>()` creates an appearance that is the same as `nana::appear::decorate<int, int, int, int, int>()`,  because the type `int` is not wanted. 
 
-The parameter of class template nana::appear::decorate can be minimize, maximize, sizable, taskbar, floating.
+The parameter of class template `nana::appear::decorate` can be `minimize`, `maximize`, `sizable`, `taskbar` and `floating`.
 
-The parameter of class template nana::appear::bald     can be taskbar, floating.
+The parameter of class template `nana::appear::bald`     can be `taskbar` and `floating`.  
 
-The parameter of class template nana::appear::optional can be true, false, taskbar, floating.
+The parameter of class template `nana::appear::optional` can be `true`, `false`, `taskbar` and `floating`.
 
 
 
