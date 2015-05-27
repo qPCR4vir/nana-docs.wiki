@@ -57,6 +57,32 @@ we are registering an event handler to respond a user click. Every widget class 
 The `exit()` function is an API of the Nana C++ Library. It closes all windows of the current GUI thread and terminates the event loop. It will get called when the user clicks the button.  
 
 ![Figure 1.2 Event Example](https://github.com/qPCR4vir/nana-docs/blob/master/source/Quit.jpg)  
+## Threading  
+Nana is a thread-safe library and accessing a widget between threads is normalized. 
+This is a great feature that makes programmer deliver the event answer to other thread easier.
+```cpp
+#include <nana/gui/wvl.hpp>
+#include <nana/threads/pool.hpp>
+
+void foo()
+{
+   //This function will be "called" in other thread created by thread pool.
+}
+int main()
+{
+    using namespace nana;
+    using namespace nana::threads;
+    pool thrpool;
+    form fm;
+    fm.events().click(pool_push(thrpool, foo));
+    fm.events().click(pool_push(thrpool, []{
+                                              //A lambda is also allowed.
+                                            }));
+     fm.show();
+     exec();
+}
+```  
+
  -----------------  
 Next: [Hello-World & Quit](https://github.com/qPCR4vir/nana-docs/wiki/Hello-World)  
 ------------------  
