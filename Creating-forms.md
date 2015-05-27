@@ -1,4 +1,3 @@
-:construction: 
 This chapter will teach you how to create a window using Nana C++ Library. 
 A window is a visual element in the operation system or window environment. 
 A `form` is a window that like a container can contain other widgets, such as `button`, 
@@ -78,23 +77,23 @@ Let's implement the default constructor and three private member functions.
 35    STR("One door has a new Car behind it and the other two: Goats.\n") 
 36    STR("Now pick a door to win the Car."); 
 37 
-38    label_.create(*this, 0, 0, 400, 100); 
+38    label_.create(*this, nana::size(400, 100)); 
 39    label_.caption(text); 
 40 
 41    nana::string door_name[3] = 
 42                           {STR("Door No.&1"), STR("Door No.&2"), STR("Door No.&3")}; 
 43    for(int i = 0; i < 3; ++i) 
 44    { 
-45      door_[i].create(*this, 50 + 110 * i, 110, 100, 24); 
+45      door_[i].create(*this, nana::rectangle(50 + 110 * i, 110, 100, 24)); 
 46      door_[i].caption(door_name[i]); 
 47      door_[i].events().click(*this, 
 48                                 &monty_hall::_m_pick_door); 
 49    } 
 50 } 
 ```  
-Line 28 and 29 initialize the base class of monty_hall. make_center() is a function that returns 
-a rectangle that specifies an area in the center of screen with size of 400 X 150. The typedef name 
-appear is used for the abstraction of form appearance. The appear::decorate defines the form with caption 
+Line 28 and 29 initialize the base class of `monty_hall`. `make_center()` is a function that returns 
+a `rectangle` that specifies an area in the center of screen with size of `400 X 150`. The typedef name 
+appear is used for the abstraction of form appearance. The `appear::decorate` defines the form with caption 
 bar, border, a close button and displaying in taskbar. 
 
 Line 30 initializes the initial state. 
@@ -109,52 +108,46 @@ Line 41 and 42 define a string array which contains the names of three doors.
 
 Lines 43 to 48 create the buttons in a loop, and set the caption, make a click event for three buttons. 
 ```cpp
-
-```
-	51 void _m_pick_door(const nana::eventinfo& ei) 
-	52 { 
-	53 	int index = 0; 
-	54 	for(; index < 3; ++index) 
-	55 	{ 
-	56 		if(door_[index] == ei.window) 
-	57 		   break; 
-	58 	} 
-	59 	_m_play(index); 
-	   } 
-
-
-On line 51, the member function has a parameter, eventinfo that contains the event 
+51 void _m_pick_door(const nana::arg_mouse& ei) 
+52 { 
+53 	int index = 0; 
+54 	for(; index < 3; ++index) 
+55 	{ 
+56 		if(door_[index] == ei.window_handle) 
+57 		   break; 
+58 	} 
+59 	_m_play(index); 
+   } 
+```  
+On line 51, the member function has a parameter, `arg_mouse` that contains the event 
 information, such as which widget the event is taking place. We need the information to 
 determinate which button is clicked, because the event handler of the three buttons is one 
-and the same. 
-
-Lines 53 to 59 find the index of the button which is clicked. The button which is click is specified by ei.window. _m_play() handles the logic of game. 
+and the same.  
+Lines 53 to 59 find the index of the button which is clicked. The button which is click is specified by `ei.window_handle`. `_m_play()` handles the logic of game.  
 ```cpp
-
-```
-	60 void _m_play(int door) 
-	61 { 
-	62    switch(state_) 
-	63    { 
-	64       case state_begin: 
-	65                      door_has_car_ = (nana::system::timestamp() / 1000) % 3; 
-	66                      _m_remove_door(door); 
-	67                      state_ = state_picked; 
-	68                 break; 
-	69       case state_picked: 
-	70                      label_.caption(door_has_car_ == door ? 
-	71                                        STR("Yes, you win the new Car!!") : STR("Sign, you are lost!")); 
-	72                      state_ = state_over; 
-	73                 break; 
-		  } 
-	   } 
-
-Line 60 defines the _m_play() to handle the logic of this game, it contains a parameter to indicate 
-what the number of door is picked. There are two states we would handle, state_begin indicates the 
-first pick, and now, program should put the car behind a door randomly, use the timestamp() function 
+60 void _m_play(int door) 
+61 { 
+62    switch(state_) 
+63    { 
+64       case state_begin: 
+65                      door_has_car_ = (nana::system::timestamp() / 1000) % 3; 
+66                      _m_remove_door(door); 
+67                      state_ = state_picked; 
+68                 break; 
+69       case state_picked: 
+70                      label_.caption(door_has_car_ == door ? 
+71                                        STR("Yes, you win the new Car!!") : STR("Sign, you are lost!")); 
+72                      state_ = state_over; 
+73                 break; 
+      } 
+   } 
+```  
+Line 60 defines the `_m_play()` to handle the logic of this game, it contains a parameter to indicate 
+the number of the door picked. There are two states we would handle, `state_begin` indicates the 
+first pick, and now, program should put the car behind a door randomly, use the `timestamp()` function 
 to retrieve the number of milliseconds that have elapsed since system was started, we use the number 
 to implement randomization, and find the remainder of division of the number by 3 through the modulus 
-operation, the last result is the door number which is large or equal to 0 and less than 3. _m_remove_door() 
+operation, the last result is the door number which is large or equal to `0` and less than `3`. `_m_remove_door()` 
 is used for removing a door excluding the car behind it and the door that is picked. 
 
 Line 67 is setting the next state. 
@@ -165,13 +158,10 @@ Line 70 and 71 test the number of door whether is the door which the car behind 
 
 Line 72 sets the final state. 
 
-In fact, in the lines from 51 to 59, the member function _m_pick_door() can be removed by using 
-std::bind(), refer to section 2.3 Think about the Design. By using std::bind(), we can bind the 
-the index of door to the _m_play() and make it as the event handler for the click of button. 
+In fact, in the lines from 51 to 59, the member function `_m_pick_door()` can be removed by using 
+`std::bind()`, refer to section [Think about the Design](https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics). By using `std::bind()`, we can bind the the index of door to the `_m_play()` and make it as the event handler for the click of button. 
 ```cpp
-
-```
-	74 void _m_remove_door(int exclude) 
+74 void _m_remove_door(int exclude) 
 	75 { 
 	76 		std::vector<int> doors; 
 	77 		for(int i = 0; i < 3; ++i) 
@@ -197,7 +187,7 @@ the index of door to the _m_play() and make it as the event handler for the clic
 	96 		text.replace(pos + 8, 1, 1, door_char); 
 	97 		label_.caption(text); 
 	} 
-
+```  
 Line 74 defines the _m_remove_door() to removes a door which is a goat behind it and 
 is not picked by gamer. The parameter exclude is a door number that picked by gamer. 
 
