@@ -1,8 +1,6 @@
 ## [Home] (https://github.com/qPCR4vir/nana-docs/wiki) [:books:](http://nanapro.org/en-us/help/index.htm)
 ## [Installation] (https://github.com/qPCR4vir/nana-docs/wiki/Installation) [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm )
 [MinGW - step by step](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)
-## [Introduction] (https://github.com/qPCR4vir/nana-docs/wiki/Introduction)  
-
 
 ## [Getting Started](https://github.com/qPCR4vir/nana-docs/wiki/Getting-Started)  
 [Hello Word & Quit] (https://github.com/qPCR4vir/nana-docs/wiki/Hello-World)  
