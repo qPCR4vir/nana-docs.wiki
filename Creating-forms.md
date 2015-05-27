@@ -207,117 +207,104 @@ Press Tab key to navigate through the buttons with keyboard, the default tabstop
 
 ## Creating An Instance of the Form with `form_loader<form>()`  
 
-
-In the previous chapters we provided examples of defining the form objects. 
+In the previous chapters we provided examples of defining the form objects.  
 They are usually local objects. When the local object goes out of scope, its destructor is called automatically. 
-Sometimes we need to keep the object alive when it goes out of the scope: another way to create an object is to declare 
-a pointer variable to the class of object and call the C++ new operator, which will allocate space for the object 
-and call the constructor. In this case, the pointer variable must be explicitly deallocated with the delete operator. 
-But the question is when shall we delete the pointer variable? In fact, we can create a form object by using form_loader. 
-Nana C++ Library will manage the form objects created by form_loader and destroy the objects when the user closes the form. For example:
+Sometimes we need to keep the object alive when it goes out of the scope: another way to create an object is to declare a pointer variable to the class of object and call the C++ new operator, which will allocate space for the object and call the constructor. In this case, the pointer variable must be explicitly deallocated with the delete operator. But the question is when shall we delete the pointer variable? 
+We may better create the form object by using `form_loader` and Nana C++ Library will manage the `form` objects created by `form_loader` and destroy the objects when the user closes the form. For example:
 ```cpp
-
-```
-	#include <nana/gui/wvl.hpp> 
-	int main() 
-	{ 
-	using namespace nana; 
-	form_loader<form>()().show(); 
-	exec(); 
-	} 
-
-nana::form_loader is a template functor class. It creates an object of the template 
-parameter class. nana::form_loader is useful when you create a form and don't want to 
-take care about the lifetime of the object. Continuing with the next example, we see a form 
+#include <nana/gui/wvl.hpp> 
+int main() 
+{ 
+   using namespace nana; 
+   form_loader<form>()().show(); 
+   exec(); 
+} 
+```  
+`nana::form_loader` is a template functor class. It creates an object of the template 
+parameter class. `nana::form_loader` is useful when you create a `form` and don't want to 
+take care about the lifetime of the object. Continuing with the next example, we see a `form` 
 is created when the button is being clicked. 
 ```cpp
-
+#include <nana/gui/wvl.hpp> 
+#include <nana/gui/widgets/button.hpp> 
+void click() 
+{ 
+	using namespace nana; 
+	form_loader<form>()().show(); 
+} 
+int main() 
+{ 
+	using namespace nana; 
+	form fm; 
+	button btn(fm, 10, 10, 150, 23); 
+	btn.caption(STR("Open a new form")); 
+	btn.events().click(click); 
+	fm.show(); 
+	exec(); 
+} 
 ```
-	#include <nana/gui/wvl.hpp> 
-	#include <nana/gui/widgets/button.hpp> 
-	void click() 
-	{ 
-		using namespace nana; 
-		form_loader<form>()().show(); 
-	} 
-	int main() 
-	{ 
-		using namespace nana; 
-		form fm; 
-		button btn(fm, 10, 10, 150, 23); 
-		btn.caption(STR("Open a new form")); 
-		btn.events().click(click); 
-		fm.show(); 
-		exec(); 
-	} 
-
-In fact, a form_loader object can be passed to make_event because it is a functor. 
-Take a look at above code: form would not be shown immediately after initialization, 
-and the show() method is need to call explicitly after creating the form by form_loader. 
-Therefore, only an invisible form created by the form_loader object we can get, if we pass 
-the form_loader object like above code to the make_event. A way to achieve it is calling the 
-show() method in that constructor of class, but in most instances, we are not enable to modify 
-the code of the classes, and therefore we need a correct solution. The form_loader has two 
-template parameters, the first is used for specifying a type of form, the second is a non-type 
-template parameter and its type is bool named IsMakeVisible, used for determining whether making 
-the form visible. So, we can specify the second template parameter by giving true, like this. 
+In fact, a `form_loader` object can be passed to `click` because it is a functor. 
+Take a look at above code: `form` would not be shown immediately after initialization, 
+and the `show()` method is need to call explicitly after creating the `form` by `form_loader`. 
+Therefore, only an invisible `form` created by the `form_loader` object we can get, if we pass 
+the `form_loader` object like above code to the `click`. A way to achieve it is by calling the 
+`show()` method in that constructor of class, but in most instances, we are not enable to modify 
+the code of the classes, and therefore we need a correct solution. The `form_loader` has two 
+template parameters, the first is used to specify the type of the form and the second is a non-type 
+template parameter with type `bool` named `IsMakeVisible`, used for determining whether making 
+the `form` visible. So, we can specify the second template parameter by giving `true`, like this. 
 
 	btn.events().click(form_loader<form, true>()); 
 
-See also [this discussion](https://nanapro.codeplex.com/discussions/443128).
+See also [this discussion](https://nanapro.codeplex.com/discussions/443128).  
 ### Modal Form  
 Modal form is a modality of forms. It would handle all interactions with the user 
-while the form is active. This is what makes the form modal, the user can not interact 
-with its owner window until the form is closed. Modal form is useful to block the program 
-execution and wait for a user input. For example:
+while the form is active. This is what makes the form modal: the user can not interact 
+with the owner window until the form is closed. A Modal form is used to block the program 
+execution and wait for the user input. For example:
 ```cpp
+#include <nana/gui/wvl.hpp> 
+#include <nana/gui/widgets/button.hpp> 
+#include <iostream> 
 
-```
-	#include <nana/gui/wvl.hpp> 
-	#include <nana/gui/widgets/button.hpp> 
-	#include <iostream> 
-	void foo(const nana::arg_mouse& ei) 
-	{ 
-		using namespace nana::gui; 
-		form fm(ei.window, API::make_center(ei.window, 400, 300)); 
-		fm.caption(STR("I am a modal form")); 
-		std::cout<<"Block execution till modal form is closed"<<std::endl; 
-		API::modal_window(fm); 
-		std::cout<<"modal form is closed"<<std::endl; 
-	} 
-	int main() 
-	{ 
-		using namespace nana; 
-		form fm; 
-		fm.caption(STR("Click me to open a modal form")); 
-		fm.events().click(foo); 
-		fm.show(); 
-		exec(); 
-	} 
-
-Call nana::API::modal_window() to enable modal form. Only if an owner is 
-specified for the form initialization, will the form enable as modal form. The 
-object fm in function foo() is created and specified ei.window as its owner. The 
-ei.window refers to the form that is defined in function main(), and passed by event argument. 
+void foo(const nana::arg_mouse& ei) 
+{ 
+	using namespace nana; 
+	form fm(ei.window, API::make_center(ei.window, 400, 300)); 
+	fm.caption(STR("I am a modal form")); 
+	std::cout<<"Block execution till modal form is closed"<<std::endl; 
+	API::modal_window(fm); 
+	std::cout<<"modal form is closed"<<std::endl; 
+} 
+int main() 
+{ 
+	using namespace nana; 
+	form fm; 
+	fm.caption(STR("Click me to open a modal form")); 
+	fm.events().click(foo); 
+	fm.show(); 
+	exec(); 
+} 
+```  
+Call `nana::API::modal_window()` to enable a modal form. Only if an owner is 
+specified for the `form` initialization, will be the form enabled as modal form. The 
+object `fm` in function `foo()` is created and specified `ei.window_handle` as its owner. The 
+`ei.window_handle` refers to the form that is defined in function `main()`, and passed in the event argument. 
 
 
 ### Appearance of Window 
 A window has an appearance. This appearance can be specified when a window is being created. 
-To determine the appearance of a window there is a structure named nana::appearance with 
-a bool member for each feature with can be included or excluded in the "apereance" of the windows form. 
-But in practical development is hard to describe the style of the appearance using the struct nana::appearance.
+To determine the appearance of a window there is a structure named `nana::appearance` with 
+a `bool` member for each feature with can be included or excluded in the "apereance" of the windows `form`. 
+But in practical development is hard to describe the style of the appearance using the struct `nana::appearance`.
 If a form would to be defined without min/max button and sizable border, then
 
-     nana::form form(x, y, width, height, nana::appearance(false, false, false, true, false));
+     nana::form form(nana::rectangle(x, y, width, height), nana::appearance(false, false, false, true, false));
 
-This piece of code may be confused because of the 5th parameter of constructor from `nana::form`. So the library provides a helper 
-class for making it easy.  
-For better readability and understandability Nana provides three templates classes to generate an appearance object: 
-nana::appear::decorate, nana::appear::bald and nana::appear::optional. Each provide an operator 
-that return a corresponding nana::appearance with predefined values. 
+This piece of code may be confusing because of the five parameter of the constructor of `nana::form`. So the library provides a helper class for making it easer.  For better readability and understandability Nana provides three templates classes to generate an appearance object:  
+`nana::appear::decorate`, `nana::appear::bald` and `nana::appear::optional`. Each provide an operator 
+that return a corresponding `nana::appearance` with predefined values. 
  ```cpp
-
-```
      namespace nana {
 	struct appear 
 	{ 
@@ -343,10 +330,10 @@ that return a corresponding nana::appearance with predefined values.
 					typename Floating = null_type, 
 					typename NoActive = null_type > struct optional; 
 	}; }
-
+```
 These templates generate appearances. Every template receives the template parameters for specifying the attributes of the appearance. 
 
-__template nana::appear::decorate__ is used for creating an appearance of a window with "decoration". 
+__`template nana::appear::decorate`__ is used for creating an appearance of a window with "decoration". 
 A window decoration in Windows is called the non-client area, such as title bar.
 
 So, we can create a form without min/max button and sizable border like this:
