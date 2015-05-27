@@ -163,16 +163,7 @@ Further
 
 	STR("Hello World")
 
-What is `STR`? `STR` is a macro which tells your compiler that the literal string is a  wide-byte string 
-if `NANA_UNICODE` is defined in *config.hpp*, otherwise - multi-byte. With `STR` you can easy switch your program 
-between multi-byte and wide-byte. 
-
-\todo Better explain what STR() is. No run-time cost: just preprocesing, 100%. Clean and simple.
-
-See [Use of std::string with char16_t or char32_t instead nana::string in c++11 version ](https://sourceforge.net/p/nanapro/discussion/general/thread/fc165711/)
-
-See ...
-
+What is `STR`? `STR` is a trivial macro that help you portably select the type of character preferred by your target system. Depending on the current configuration it will do nothing or it will add an 'L' before your literal string or literal char. You could just ignore it and set directly what you need, but them it could need to be adjusted if you decide to build your application for another platform.   
 
 	btn.events().click(nana::API::exit);
 
