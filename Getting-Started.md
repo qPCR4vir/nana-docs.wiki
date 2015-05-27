@@ -23,7 +23,7 @@ Line 6 defines the `nana::label` object to display a text string. The label obje
 
 Line 7 sets the caption of the `label` object. Every widget has a caption, often to display a title. 
  
-In this line, there is a literal string with a macro named `STR`. This is a trivial macro that help you portably select the type of character preferred by your target system. Currently it will do nothing or it will add 'L' before your literal string, depending on the current configuration. You could just ignore it and set directly what you need, but them it could need to be adjusted if you decide to build your application for another platform.
+In this line, there is a literal string with a macro named `STR`. This is a trivial macro that help you portably select the type of character preferred by your target system. Depending on the current configuration it will do nothing or it will add an 'L' before your literal string or literal char. You could just ignore it and set directly what you need, but them it could need to be adjusted if you decide to build your application for another platform.
 
 Line 8 makes the form visible. 
 
