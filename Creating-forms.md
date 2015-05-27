@@ -1,60 +1,59 @@
 :construction: 
 This chapter will teach you how to create a window using Nana C++ Library. 
 A window is a visual element in the operation system or window environment. 
-Form is a window that like a container can contain other widgets, such as button, 
-textbox and listbox. Every GUI program created with the Nana C++ Library need to create one 
-form at least, as in examples of chapter 1. Many forms are created by creating an instance of form. 
+A `form` is a window that like a container can contain other widgets, such as `button`, 
+`textbox` and `listbox`. Every GUI program created with the Nana C++ Library need to create one 
+`form` at least, as in the examples in [Getting Started](https://github.com/qPCR4vir/nana-docs/wiki/Getting-Started). Many forms are created by creating an instance of `form`. 
 This way of creating a form is easy, but it will make your program complicated if you want to create a bit larger program.
  
 ##### Defining a form through Derivation  
-Nana C++ Library is implemented using Object-oriented methods. We can define an own form by deriving from nana::form. 
+Nana C++ Library is implemented using Object-oriented methods. We can define our own form by deriving from `nana::form`. 
 
-Our first example is a Monty Hall Problem. This is a game that tests you whether change your choice after you picked a door to win a new Car. 
+Our first example is a [Monty Hall Problem](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/MontiHall.cpp). This is a game that tests you whether change your choice after you picked a door to win a new Car. 
 
 ![Figure.  The Monty Hall Problem.](https://github.com/qPCR4vir/nana-docs/blob/master/source/MontyHall.jpg) 
 
-Let's start creating this application. First we are going to design architecture for the application. 
-As we saw in figure 3.1, the application needs a form, a label and three buttons. 
-
-	1 #include <nana/gui/wvl.hpp> 
-	2 #include <nana/gui/widgets/label.hpp> 
-	3 #include <nana/gui/widgets/button.hpp> 
-	4 #include <nana/system/platform.hpp> 
-	5 class monty_hall 
-	6       : public nana::form 
-	7 { 
-	8     enum state_t{state_begin, state_picked, state_over}; 
-	9   public: 
-	10    monty_hall(); 
-	11  private: 
-	12    void _m_pick_door  (const nana::eventinfo& ei); 
-	13    void _m_play       (int door); 
-	14    void _m_remove_door(int exclude); 
-	15  private: 
-	16    state_t    state_; 
-	17    int        door_has_car_; 
-	18    nana::label  label_; 
-	19    nana::button door_[3]; 
-	20 }; 
-	21 int main() 
-	22 { 
-	23    monty_hall mh; 
-	24    mh.show(); 
-	25    nana::exec(); 
-	26 } 
-
-
+Let's start creating this application. First we are going to design the architecture of the application. 
+As we saw in figure 3.1, the application needs a `form`, a `label` and three `button`s. 
+```cpp
+1 #include <nana/gui/wvl.hpp> 
+2 #include <nana/gui/widgets/label.hpp> 
+3 #include <nana/gui/widgets/button.hpp> 
+4 #include <nana/system/platform.hpp> 
+5 class monty_hall 
+6       : public nana::form 
+7 { 
+8     enum state_t{state_begin, state_picked, state_over}; 
+9   public: 
+10    monty_hall(); 
+11  private: 
+12    void _m_pick_door  (const nana::eventinfo& ei); 
+13    void _m_play       (int door); 
+14    void _m_remove_door(int exclude); 
+15  private: 
+16    state_t    state_; 
+17    int        door_has_car_; 
+18    nana::label  label_; 
+19    nana::button door_[3]; 
+20 }; 
+21 int main() 
+22 { 
+23    monty_hall mh; 
+24    mh.show(); 
+25    nana::exec(); 
+26 } 
+```  
 Lines 1 to 4 include the headers that are required by this application. 
-The wvl.hpp provides the basis of Nana C++ Library that all GUI program required. label.hpp 
-and button.hpp include the definitions of label and button, and we will specify the door which 
-has the new Car randomly by using ``timestamp()`- platform.hpp provides the `timestamp()` function. 
+The `wvl.hpp` provides the basis of Nana C++ Library that all GUI program required. `label.hpp` 
+and `button.hpp` include the definitions of `label` and `button`, and we will specify the door which 
+has the new Car randomly by using `timestamp()`- `platform.hpp` provides the `timestamp()` function. 
 
-Lines 5 to 20 define the class `monty_hall`. The `monty_hall` is derived from `nana::form`, 
+Lines 5 to 20 define the class `monty_hall`. `monty_hall` is derived from `nana::form`, 
 in another word, class `monty_hall` is defined as a `form` and we will put all handlers in this 
-class scope to keep program clear. 
+class scope to keep the program clear. 
 
-Line 8 defines a state type that contains three states. state_begin is a state that indicates 
-the first pick, state_picked indicates the second pick, and state_over indicates the result. 
+Line 8 defines a state type that contains three states. `state_begin` is a state that indicates 
+the first pick, `state_picked` indicates the second pick, and `state_over` indicates the result. 
 
 Line 10 declares a default constructor. It will initialize the widgets and set the initial state. 
 
@@ -62,37 +61,37 @@ Line 12 declares a private member function to respond the user action on buttons
 
 Line 13 and 14 declare two private member functions which handle the game logic. We will define them later.
  
-Lines 16 to 19 define the data members including label and buttons. The integer member door_has_car_ indicates the number of the door which has a car behind it.
+Lines 16 to 19 define the data members including label and buttons. The integer member `door_has_car_` indicates the number of the door which has a car behind it.
  
-Lines 21 to 26 define the main function; an object of class monty_hall is defined, sets the form visible and enters the event loop.
+Lines 21 to 26 define the `main` function; an object of class `monty_hall` is defined, sets the form visible and enters the event loop.
  
 Let's implement the default constructor and three private member functions. 
-
-	27 monty_hall() 
-	28        : nana::form(nana::API::make_center(400, 150), 
-	29                                                        appear::decorate<appear::taskbar>()) 
-	30         ,state_(state_begin) 
-	31 { 
-	32    this->caption(STR("The Monty Hall Problem")); 
-	33    nana::string text = STR("Hi, I am the host, you are on a Game Show:\n") 
-	34    STR("You are given the choice of one of tree Doors.\n") 
-	35    STR("One door has a new Car behind it and the other two: Goats.\n") 
-	36    STR("Now pick a door to win the Car."); 
-	37 
-	38    label_.create(*this, 0, 0, 400, 100); 
-	39    label_.caption(text); 
-	40 
-	41    nana::string door_name[3] = 
-	42                              {STR("Door No.&1"), STR("Door No.&2"), STR("Door No.&3")}; 
-	43    for(int i = 0; i < 3; ++i) 
-	44    { 
-	45      door_[i].create(*this, 50 + 110 * i, 110, 100, 24); 
-	46      door_[i].caption(door_name[i]); 
-	47      door_[i].events().click(*this, 
-	48                                                          &monty_hall::_m_pick_door); 
-	49    } 
-	50 } 
-
+```cpp  
+27 monty_hall() 
+28        : nana::form( nana::API::make_center(400, 150), 
+29                      appear::decorate<appear::taskbar>() ) 
+30         ,state_(state_begin) 
+31 { 
+32    this->caption(STR("The Monty Hall Problem")); 
+33    nana::string text = STR("Hi, I am the host, you are on a Game Show:\n") 
+34    STR("You are given the choice of one of tree Doors.\n") 
+35    STR("One door has a new Car behind it and the other two: Goats.\n") 
+36    STR("Now pick a door to win the Car."); 
+37 
+38    label_.create(*this, 0, 0, 400, 100); 
+39    label_.caption(text); 
+40 
+41    nana::string door_name[3] = 
+42                           {STR("Door No.&1"), STR("Door No.&2"), STR("Door No.&3")}; 
+43    for(int i = 0; i < 3; ++i) 
+44    { 
+45      door_[i].create(*this, 50 + 110 * i, 110, 100, 24); 
+46      door_[i].caption(door_name[i]); 
+47      door_[i].events().click(*this, 
+48                                 &monty_hall::_m_pick_door); 
+49    } 
+50 } 
+```  
 Line 28 and 29 initialize the base class of monty_hall. make_center() is a function that returns 
 a rectangle that specifies an area in the center of screen with size of 400 X 150. The typedef name 
 appear is used for the abstraction of form appearance. The appear::decorate defines the form with caption 
@@ -109,7 +108,9 @@ Line 38 and 39 create a label widget and set the caption of label. The label wil
 Line 41 and 42 define a string array which contains the names of three doors. 
 
 Lines 43 to 48 create the buttons in a loop, and set the caption, make a click event for three buttons. 
+```cpp
 
+```
 	51 void _m_pick_door(const nana::eventinfo& ei) 
 	52 { 
 	53 	int index = 0; 
@@ -128,7 +129,9 @@ determinate which button is clicked, because the event handler of the three butt
 and the same. 
 
 Lines 53 to 59 find the index of the button which is clicked. The button which is click is specified by ei.window. _m_play() handles the logic of game. 
+```cpp
 
+```
 	60 void _m_play(int door) 
 	61 { 
 	62    switch(state_) 
@@ -165,7 +168,9 @@ Line 72 sets the final state.
 In fact, in the lines from 51 to 59, the member function _m_pick_door() can be removed by using 
 std::bind(), refer to section 2.3 Think about the Design. By using std::bind(), we can bind the 
 the index of door to the _m_play() and make it as the event handler for the click of button. 
+```cpp
 
+```
 	74 void _m_remove_door(int exclude) 
 	75 { 
 	76 		std::vector<int> doors; 
@@ -221,7 +226,9 @@ a pointer variable to the class of object and call the C++ new operator, which w
 and call the constructor. In this case, the pointer variable must be explicitly deallocated with the delete operator. 
 But the question is when shall we delete the pointer variable? In fact, we can create a form object by using form_loader. 
 Nana C++ Library will manage the form objects created by form_loader and destroy the objects when the user closes the form. For example:
+```cpp
 
+```
 	#include <nana/gui/wvl.hpp> 
 	int main() 
 	{ 
@@ -234,7 +241,9 @@ nana::form_loader is a template functor class. It creates an object of the templ
 parameter class. nana::form_loader is useful when you create a form and don't want to 
 take care about the lifetime of the object. Continuing with the next example, we see a form 
 is created when the button is being clicked. 
+```cpp
 
+```
 	#include <nana/gui/wvl.hpp> 
 	#include <nana/gui/widgets/button.hpp> 
 	void click() 
@@ -272,7 +281,9 @@ Modal form is a modality of forms. It would handle all interactions with the use
 while the form is active. This is what makes the form modal, the user can not interact 
 with its owner window until the form is closed. Modal form is useful to block the program 
 execution and wait for a user input. For example:
+```cpp
 
+```
 	#include <nana/gui/wvl.hpp> 
 	#include <nana/gui/widgets/button.hpp> 
 	#include <iostream> 
@@ -315,7 +326,9 @@ class for making it easy.
 For better readability and understandability Nana provides three templates classes to generate an appearance object: 
 nana::appear::decorate, nana::appear::bald and nana::appear::optional. Each provide an operator 
 that return a corresponding nana::appearance with predefined values. 
- 
+ ```cpp
+
+```
      namespace nana {
 	struct appear 
 	{ 
@@ -370,7 +383,9 @@ Each template provides some parameters, and each template parameter name indicat
 by the template. For example template nana::appear::decorate receives the parameters nana::appear::minimize, appear::maximize, 
 appear::sizable, appear::floating and appear::no_activate. So, creating an appearance with decoration 
 that has a minimize button and maximize button will be: 
+```cpp
 
+```
 	#include <nana/gui/wvl.hpp> 
 	int main() 
 	{ 
