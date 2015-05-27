@@ -73,33 +73,8 @@ fm.events().click( [](const arg_mouse& ei){
                    });
 ```  
 Additionally, Nana would make code flexible with `std::bind` in C++11.  
-## Threading Threading  
-Nana is a thread-safe library and accessing a widget between threads is normalized. 
-This is a great feature that makes programmer deliver the event answer to other thread easier.
-```cpp
-#include <nana/gui/wvl.hpp>
-#include <nana/threads/pool.hpp>
 
-void foo()
-{
-   //This function will be "called" in other thread created by thread pool.
-}
-int main()
-{
-    using namespace nana;
-    using namespace nana::threads;
-    pool thrpool;
-    form fm;
-    fm.events().click(pool_push(thrpool, foo));
-    fm.events().click(pool_push(thrpool, []{
-                                              //A lambda is also allowed.
-                                            }));
-     fm.show();
-     exec();
-}
-```  
-
-
+## Quit  
 This lesson is indented to get you started programming with Nana.GUI. Let's read the simple [HelloWorld code](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/HelloWord-Quit.cpp). 
 ```cpp
 
