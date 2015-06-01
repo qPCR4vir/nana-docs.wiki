@@ -1,4 +1,6 @@
+# [listbox :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d1/dda/classnana_1_1listbox.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/listbox.htm)  
 :construction:  
+
 A rectangle containing a list of strings from which the user can select. This widget contain a list of **categories**, with in turn contain a list of **items**. A category is a text with can be **selected**, *checked* and **expanded** to show the items. An item is formed by **column-fields**, each corresponding to one of the **headers**. An item can be **selected** and **checked**. The user can **drag** the header to **resize** it or to **reorganize** its. By clicking on a header the item of the list get **reordered**, first up, and then down alternatively.
 
 1. The resolver is used to resolute an object of the specified type for a listbox item.
