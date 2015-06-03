@@ -11,7 +11,7 @@ Name | Picture
 [textbox](https://github.com/qPCR4vir/nana-docs/wiki/textbox)| ![](https://raw.githubusercontent.com/qPCR4vir/nana-docs/master/source/textbox.png)
 [treebox:books:](http://nanapro.org/en-us/help/widgets/treebox.htm) Displays a hierarchical list of items, such as the files and directories on a disk. The nodes can be (events) expanded, checked, selected and hovered. Data of any type can be atached to each node using [item_proxy:books:](http://nanapro.org/en-us/help/widgets/treebox-item_proxy.htm)   |   ![](https://raw.githubusercontent.com/qPCR4vir/nana-docs/master/source/treebox_60p.png)
 [spinbox](https://github.com/qPCR4vir/nana-docs/wiki/Spinbox). Choose a value in the specified range. Supports groups of integers, doubles or texts.| ![]()
-[toolbar](https://github.com/qPCR4vir/nana-docs/wiki/Widget-toolbar) [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/dc/d3d/classnana_1_1toolbar.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/toolbar.htm)|  | ![]()  
+[toolbar](https://github.com/qPCR4vir/nana-docs/wiki/Widget-toolbar) [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/dc/d3d/classnana_1_1toolbar.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/toolbar.htm) a control bar that contains buttons  | ![]()  
 [toolbar]() [ :octocat: ](),  [ :books:  ]()|  | ![]()  
 [toolbar]() [ :octocat: ](),  [ :books:  ]()|  | ![]()  
 anothers| ![]()
