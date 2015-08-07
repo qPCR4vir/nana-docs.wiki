@@ -2,23 +2,23 @@
 
 ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/listbox_sec_60p.jpg)
 
-A rectangle containing a list of strings from which the user can select. This widget can contain a list of **categories**, with in turn contain a list of **items**. A category is a text with can be **selected**, *checked* and **expanded** to show the items. An item is formed by **column-fields**, each corresponding to one of the **headers**. An item can be **selected** and **checked**. The user can **drag** the header to **resize** it or to **reorganize** its. By clicking on a header the item of the list get **reordered**, first up, and then down alternatively.
+A rectangle containing a list of strings from which the user can select. This widget can contain a list of **categories**, with in turn contain a list of **items**. A category is a text with can be **selected**, *checked* and **expanded** to show the items. An item is formed by **column-fields**, each corresponding to one of the **headers**. Each item-column-field is drawn in a "**cell**", which offers some possibilities of individual formatting, for example in correspondence to the cell content. It can also contains [inline widgets](https://github.com/cnjinhao/nana/wiki/Creating-Inline-Widgets-for-Listbox). An item can be **selected** and **checked** (both features are optional and controllable programmatically). The user can **drag** the header to **resize** it or to **reorganize** its. By clicking on a header the item of the list get **reordered**, first up, and then down alternatively.
 
 A `resolver` can be used to resolute an object of an specified type into a `listbox` item.
 
 `nana::listbox` creates the category 0 by default. This is an special category, which staid hidden, not showing any text, only the associated items. The member functions without the `categ` parameter operate the items that belong to this default category. This way, if you are not interested in classifying the items in categories, you can ignore categories and work always with the default and hidden category 0.
 Any "user" defined category will have an index 1 or higher.
 
-3. The final user can sort the list: click the header of the column to sort the list. Click again and it will be sorted in the other direction. Like in file explorer in windows. Programmatically use the listbox function ```sort_col(col_index, reverse)```. This by default sort as normal text. For more control on the sorting we need to set first our own function. Set that function with: ```set_sort_compare(col_index, your_function)```; after that it will get called when need.
+The final user can sort the list: click the header of the column to sort the list. Click again and it will be sorted in the other direction. Like in file explorer in windows. Programmatically use the listbox function ```sort_col(col_index, reverse)```. This by default sort as normal text. For more control on the sorting we need to set first our own function. Set that function with: ```set_sort_compare(col_index, your_function)```; after that it will get called when need.
 A sort compare is used for sorting the items. It is a strict weak ordering comparer that must meet the requirement:
 
 		Irreflexivity (comp(x, x) returns false) 
 
-	and 
+and 
 
 		antisymmetry(comp(a, b) != comp(b, a) returns true)
 
-	A simple example.
+A simple example.
 
 		bool sort_compare( const nana::string& s1, nana::any*, 
 				  const nana::string& s2, nana::any*, bool reverse)
@@ -28,8 +28,7 @@ A sort compare is used for sorting the items. It is a strict weak ordering compa
 
 		listbox.set_sort_compare(0, sort_compare);
 
-	The listbox supports attaching a customer's object for each item, therefore the items can be 
-	sorted by comparing these customer's object.
+The listbox supports attaching a customer's object for each item, therefore the items can be sorted by comparing these customer's object.
 
 		bool sort_compare( const nana::string&, nana::any* o1, 
 			           const nana::string&, nana::any* o2, bool reverse)
