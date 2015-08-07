@@ -1,11 +1,13 @@
-# [listbox :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d1/dda/classnana_1_1listbox.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/listbox.htm)  
-:construction:  
+# [listbox :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d1/dda/classnana_1_1listbox.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/listbox.htm)  :construction:  
 
-A rectangle containing a list of strings from which the user can select. This widget contain a list of **categories**, with in turn contain a list of **items**. A category is a text with can be **selected**, *checked* and **expanded** to show the items. An item is formed by **column-fields**, each corresponding to one of the **headers**. An item can be **selected** and **checked**. The user can **drag** the header to **resize** it or to **reorganize** its. By clicking on a header the item of the list get **reordered**, first up, and then down alternatively.
+![](https://github.com/qPCR4vir/nana-docs/blob/master/source/listbox_sec_60p.jpg)
 
-1. The resolver is used to resolute an object of the specified type for a listbox item.
+A rectangle containing a list of strings from which the user can select. This widget can contain a list of **categories**, with in turn contain a list of **items**. A category is a text with can be **selected**, *checked* and **expanded** to show the items. An item is formed by **column-fields**, each corresponding to one of the **headers**. An item can be **selected** and **checked**. The user can **drag** the header to **resize** it or to **reorganize** its. By clicking on a header the item of the list get **reordered**, first up, and then down alternatively.
 
-2. nana::listbox creates the category 0 by default. The member functions without the categ parameter operate the items that belong to category 0.
+A `resolver` can be used to resolute an object of an specified type into a `listbox` item.
+
+`nana::listbox` creates the category 0 by default. This is an special category, which staid hidden, not showing any text, only the associated items. The member functions without the `categ` parameter operate the items that belong to this default category. This way, if you are not interested in classifying the items in categories, you can ignore categories and work always with the default and hidden category 0.
+Any "user" defined category will have an index 1 or higher.
 
 3. The final user can sort the list: click the header of the column to sort the list. Click again and it will be sorted in the other direction. Like in file explorer in windows. Programmatically use the listbox function ```sort_col(col_index, reverse)```. This by default sort as normal text. For more control on the sorting we need to set first our own function. Set that function with: ```set_sort_compare(col_index, your_function)```; after that it will get called when need.
 A sort compare is used for sorting the items. It is a strict weak ordering comparer that must meet the requirement:
