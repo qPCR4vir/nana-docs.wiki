@@ -10,7 +10,7 @@ Make sure you have the following already installed:
 2. go to the folder you want nana inserted to
 3. type "git clone https://github.com/cnjinhao/nana.git"
 4. go into nana's new folder ("cd nana")
-5. download the hotfix branch via "git checkout -t origin/hotfixes-1.0.2"
+5. download the hotfix branch via "git checkout -t origin/hotfixes-1.1.3"
 6. start cmake (gui version)
 7. chose where the source code is (its the new created nana folder, git created it for you)
 8. chose a folder where you want the compilat at (button "browse build")
@@ -73,9 +73,9 @@ This part is written without a special ide/code editor in mind, as it should be 
 1. create a new project
 2. make sure you set the compiler is at least in c++11 mode (compiler option `-std=c++11`)
 3. add "nana/include" to your include-paths
-4. set the following preprocessor directives `NANA_UNICODE`, `NANA_MINGW` and `STD_THREAD_NOT_SUPPORTED` (usually separated with a ';')
+4. set the following preprocessor directives `NANA_UNICODE` and `NANA_MINGW` (usually separated with a ';')
 5. add the the path where you have built nana to to the library path
-6. add the following libraries to used libraries: `libnana.a` `libboost_system.a` `libgdi32.a` `libcomdlg32.a` and `libz.a`
+6. add the following libraries to used libraries: `libnana.a` `libgdi32.a` `libcomdlg32.a` and `libz.a`
 7. write a little nice programm
 8. compile
 
