@@ -2,7 +2,7 @@
 Make sure you have the following already installed:
 * git (http://git-scm.com/downloads)
 * cmake (http://www.cmake.org/download/)
-* mingw (i'm using this distro: http://nuwen.net/)
+* mingw (i'm using this distro: http://tdm-gcc.tdragon.net/)
 * an IDE or code editor of your choice
 
 ###compiling nana step by stept - gui version###
