@@ -2,7 +2,7 @@ There are many variant of configuration to build a project or solution in VS - V
 
 - Compiler version or tool chain: VC2013, VC2015, VC2015-XP, and many others.
 - Runtime C++ library linking: MTr (static, release), MTd (static, debug), MDr (dynamic, release), MDd (dinamyc, debug)
-- Release/Debug or any other costume configuration variant.
+- Release/Debug or any other custom configuration variant.
 - Platform: Win32, x64, etc.
 
 All of them can be separately set for each of your projects, which them need to be build together. If you are using some variant of make you will program how to deal with all this variant using that tool, which is probably the best way - not completely trivially thought. And what if you are using the IDE to manage your projects? 
