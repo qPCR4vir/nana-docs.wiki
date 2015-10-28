@@ -1,5 +1,5 @@
 Basically, you copy the source code of nana (which is a tiny - 0.5 MB - .zip file) and tell your build system where it is. 
-### Quick instructions:
+### Quick instructions: :construction: 
 + [MS VC++ 2013 update 4 and the branch `hotfixes-1.0.1`:](https://github.com/qPCR4vir/nana-docs/wiki/Installation#instructions-for--ms-vc-2013-update-4)  
 + [Instructions for MinGW](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)  
 
