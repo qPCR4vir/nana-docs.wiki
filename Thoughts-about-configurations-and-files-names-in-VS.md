@@ -16,7 +16,7 @@ I find convenient to have the resulting output files, from any build system toge
 
 `<OutDir>../bin/</OutDir>`
 
-Of course, now we need a way to ovoid overwriting the different variants and to make it human-readable. I use:
+Of course, now we need a way to avoid overwriting the different variants and to make it human-readable. I use:
 
 `<TargetName>$(ProjectName)_$(PlatformToolset)_$(Configuration)_$(PlatformShortName)</TargetName>`
 
