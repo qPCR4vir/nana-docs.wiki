@@ -22,3 +22,4 @@ Of course, now we need a way to ovoid overwriting the different variants and to 
 
 which will produce something like this:
 
+`..\nana\build\bin\nana_v140_Debug_x86.lib`
