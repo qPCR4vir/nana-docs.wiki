@@ -3,7 +3,7 @@
 + [MS VC++ 2013 update 4 and the branch `hotfixes-1.0.1`:](https://github.com/qPCR4vir/nana-docs/wiki/Instructions-for--MS-VC---2013-update-4)  
 
 
-# Alternativelly:   
+### Alternativelly:   
 [This page can be outdated. Please visit the original :books:](http://nanapro.org/en-us/help/instl_lib_doc.htm).
 
 1. Set directories   
