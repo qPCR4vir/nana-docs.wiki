@@ -1,6 +1,6 @@
-There are many variant of configuration to build a project or solution in VS - VC++, and dependencies get even more complicated. One may want to just pick the desired configuration from the toolbar in the IDE, to said: debug for win32 or release for x64, and expect all will be compiled with the corresponding libraries. This will be no t the reality if some effort is not undertaken. Lets see the possibilities:
+There are many variant of configuration to build a project or solution in VS - VC++, and dependencies get even more complicated. One may want to just pick the desired configuration from the toolbar in the IDE, to said: debug for win32 or release for x64, and expect all will be compiled with the corresponding libraries. This will be no the reality if some effort is not undertaken. Lets see the possibilities:
 
-- Compiler version or tool chain: VC2013, VC2015, VC2015-XP, and many others.
+- Compiler version or tool set: VC2013, VC2015, VC2015-XP, and many others.
 - Runtime C++ library linking: MTr (static, release), MTd (static, debug), MDr (dynamic, release), MDd (dinamyc, debug)
 - Release/Debug or any other custom configuration variant.
 - Platform: Win32, x64, etc.
@@ -20,6 +20,16 @@ Of course, now we need a way to ovoid overwriting the different variants and to 
 
 `<TargetName>$(ProjectName)_$(PlatformToolset)_$(Configuration)_$(PlatformShortName)</TargetName>`
 
-which will produce something like this:
+which for the nana library will produce something like this:
 
 `..\nana\build\bin\nana_v140_Debug_x86.lib`
+
+and which can be "consumed" if you include in your project:
+
+    <IncludePath>..\..\nana\include\;$(IncludePath)</IncludePath>
+    <LibraryPath>..\..\nana\build\bin;$(LibraryPath)</LibraryPath>
+    <AdditionalDependencies>nana_$(PlatformToolset)_$(Configuration)_$(PlatformShortName).lib;%(AdditionalDependencies)</AdditionalDependencies>
+
+now you can safely select your desired configuration from the IDE whitout worries about compatibility or unnecessary recompilations most of the time...  improves to come.
+
+All of this is included in the example projects [nana-demo](https://github.com/qPCR4vir/nana-demo) which you can quickly copy and adapt, and in the main [nana](https://github.com/cnjinhao/nana) VS projects.
