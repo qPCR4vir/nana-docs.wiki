@@ -1,9 +1,9 @@
 There are many variant of configuration to build a project or solution in VS - VC++, and dependencies get even more complicated. One may want to just pick the desired configuration from the toolbar in the IDE, to said: debug for win32 or release for x64, and expect all will be compiled with the corresponding libraries. This will not be the reality if some effort is not undertaken. Lets see the possibilities:
 
-- Compiler version or tool set: VC2013, VC2015, VC2015-XP, and many others.
-- Runtime C++ library linking: MTr (static, release), MTd (static, debug), MDr (dynamic, release), MDd (dinamyc, debug)
 - Release/Debug or any other custom configuration variant.
 - Platform: Win32, x64, etc.
+- Compiler version or tool set: VC2013, VC2015, VC2015-XP, and many others.
+- Runtime C++ library linking: MTr (static, release), MTd (static, debug), MDr (dynamic, release), MDd (dinamyc, debug)
 
 All of them can be separately set for each of your projects, which them need to be build together. If you are using some variant of make you will program how to deal with all this variant using that tool, which is probably the best way - not completely trivially thought. And what if you are using the IDE to manage your projects? 
 Any way you will need to care about the possibilities of incompatibilities, with hard to decipher errors from the linker. And even if there are no errors you may be recompiling a lot more than need.
