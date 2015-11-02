@@ -1,4 +1,4 @@
-There are many variant of configuration to build a project or solution in VS - VC++, and dependencies get even more complicated. One may want to just pick the desired configuration from the toolbar in the IDE, to said: debug for win32 or release for x64, and expect all will be compiled with the corresponding libraries. This will be no the reality if some effort is not undertaken. Lets see the possibilities:
+There are many variant of configuration to build a project or solution in VS - VC++, and dependencies get even more complicated. One may want to just pick the desired configuration from the toolbar in the IDE, to said: debug for win32 or release for x64, and expect all will be compiled with the corresponding libraries. This will not be the reality if some effort is not undertaken. Lets see the possibilities:
 
 - Compiler version or tool set: VC2013, VC2015, VC2015-XP, and many others.
 - Runtime C++ library linking: MTr (static, release), MTd (static, debug), MDr (dynamic, release), MDd (dinamyc, debug)
