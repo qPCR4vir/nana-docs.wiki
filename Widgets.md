@@ -8,18 +8,18 @@ Name | ..........................Picture............................
 |
 [categorize :books: ](http://www.nanapro.org/en-us/help/widgets/categorize.htm)[ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d5/d30/classnana_1_1categorize.html) Represent an architecture of categories and what category is chosen. The categorize widget can be used for representing a path of a directory or the order of a hierarchy. | ![](http://www.nanapro.org/en-us/help/widgets/images/categorize.png)
 |
-[combox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-combox)[ :octocat: at: ](http://qpcr4vir.github.io/nana-doxy/html/de/d10/classnana_1_1combox.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/combox.htm)   | ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/combox.png)
+[combox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-combox)[ :octocat: at: ](http://qpcr4vir.github.io/nana-doxy/html/de/d10/classnana_1_1combox.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/combox.htm) This widget is a combo box which consists of a list box combined with a textbox. The list box should drop down when the user selects the drop-down arrow next to the control. The text can be editable.  | ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/combox.png)
 |
 [label ](https://github.com/qPCR4vir/nana-docs/wiki/Widget-listbox), [:books:](http://nanapro.org/en-us/help/widgets/label.htm) It can be a very simple static text, or a sofisticated formated, aligned and responsible to commands (enter, leave and click) dynamic text label including imagenes. You can get the precalculated exact size. Examples: [1](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/label_listener.cpp)    |   ![Label with image](https://github.com/qPCR4vir/nana-docs/blob/master/source/label_image_60p.png)
 |
 [listbox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-listbox) [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d1/dda/classnana_1_1listbox.html), [:books:](http://nanapro.org/en-us/help/widgets/listbox.htm) list of categories with in turn contain items. A category is a text that can be expanded to show the items. Cotegories and items can be selected and checked. An item is formed by columns (fields) corresponding to the headers. Drag the header to reisize or reorganize it. Click on a header reorder the list up and down alternatively | ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/listbox_sec_60p.jpg)
 |
-[textbox](https://github.com/qPCR4vir/nana-docs/wiki/textbox)| ![](https://raw.githubusercontent.com/qPCR4vir/nana-docs/master/source/textbox.png)
+[textbox](https://github.com/qPCR4vir/nana-docs/wiki/textbox) Provides a widget that is used to input and display text. It supports three modes: single line, multiple lines and line wrap.| ![](https://raw.githubusercontent.com/qPCR4vir/nana-docs/master/source/textbox.png)
 |
 [treebox:books:](http://nanapro.org/en-us/help/widgets/treebox.htm) Displays a hierarchical list of items, such as the files and directories on a disk. The nodes can be (events) expanded, checked, selected and hovered. Data of any type can be atached to each node using [item_proxy:books:](http://nanapro.org/en-us/help/widgets/treebox-item_proxy.htm)   |   ![](https://raw.githubusercontent.com/qPCR4vir/nana-docs/master/source/treebox_60p.png)
 [spinbox](https://github.com/qPCR4vir/nana-docs/wiki/Spinbox). Choose a value in the specified range. Supports groups of integers, doubles or texts.| ![]()
 [toolbar](https://github.com/qPCR4vir/nana-docs/wiki/Widget-toolbar) [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/dc/d3d/classnana_1_1toolbar.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/toolbar.htm) a control bar that contains buttons  | ![]()  
-[toolbar]() [ :octocat: ](),  [ :books:  ]()|  | ![]()  
+[checkbox]() [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/db/dff/classnana_1_1checkbox.html),  [ :books:  ](http://www.nanapro.org/en-us/help/widgets/checkbox.htm)  With the radio mode, users make a choice among a set of mutually exclusive, related options. Users can choose one and only one option.|  | ![]()  
 [toolbar]() [ :octocat: ](),  [ :books:  ]()|  | ![]()  
 anothers| ![]()
 
