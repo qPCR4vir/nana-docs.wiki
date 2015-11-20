@@ -1,5 +1,5 @@
 ### Widget abstract base
-# Widgets :construction:
+# Widgets  
 [button](https://github.com/qPCR4vir/nana-docs/wiki/Widget-button), [combox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-combox), [label](http://nanapro.org/en-us/help/widgets/label.htm), [listbox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-listbox), [treebox](http://nanapro.org/en-us/help/widgets/treebox.htm), [categorize](http://www.nanapro.org/en-us/help/widgets/categorize.htm), checkbox, date_chooser, group, form, nested_form, frame, menu, menubar, panel, picture, progress, radio_group, scroll, slider, [spinbox](https://github.com/qPCR4vir/nana-docs/wiki/Spinbox), tabbar, [textbox](https://github.com/qPCR4vir/nana-docs/wiki/textbox), [toolbar](https://github.com/qPCR4vir/nana-docs/wiki/Widget-toolbar)
 
 ![demo win](https://github.com/qPCR4vir/nana-docs/blob/master/source/widget_demo_win.jpg)![demo linux](https://github.com/qPCR4vir/nana-docs/blob/master/source/widget_demo_linux.jpg)
