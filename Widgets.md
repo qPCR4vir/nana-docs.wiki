@@ -18,7 +18,7 @@ Name | ..........................Picture............................
 |
 [form]() [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d6/d57/classnana_1_1form.html),  [ :books:  ](http://www.nanapro.org/en-us/help/widgets/form.htm) Represents a popup window. Overall it is a root widget(see [Overview of widgets](http://www.nanapro.org/en-us/help/widgets/overview.htm)) which attaches the OS/Windowing system native window. | ![]()  
 |
-[group]() [ :octocat: ](),  [ :books:  ](http://www.nanapro.org/en-us/help/widgets/group.htm)  |  ![](http://www.nanapro.org/en-us/help/widgets/images/group_checkbox.png)  see also spinbox image
+[group]() [ :octocat: ](),  [ :books:  ](http://www.nanapro.org/en-us/help/widgets/group.htm) A group box provides a frame, a title, and displays various other widgets inside itself. It automatically lays out the child widgets if these child widgets are inserted into the group internal place field.  |  ![](http://www.nanapro.org/en-us/help/widgets/images/group_checkbox.png)  see also spinbox image
 |
 [label ](https://github.com/qPCR4vir/nana-docs/wiki/Widget-listbox), [:books:](http://nanapro.org/en-us/help/widgets/label.htm) It can be a very simple static text, or a sofisticated formated, aligned and responsible to commands (enter, leave and click) dynamic text label including imagenes. You can get the precalculated exact size. Examples: [1](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/label_listener.cpp)    |   ![Label with image](https://github.com/qPCR4vir/nana-docs/blob/master/source/label_image_60p.png)
 |
