@@ -1,6 +1,8 @@
 ### Widget abstract base
 # Widgets :construction:
 [button](https://github.com/qPCR4vir/nana-docs/wiki/Widget-button), [combox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-combox), [label](http://nanapro.org/en-us/help/widgets/label.htm), [listbox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-listbox), [treebox](http://nanapro.org/en-us/help/widgets/treebox.htm), [categorize](http://www.nanapro.org/en-us/help/widgets/categorize.htm), checkbox, date_chooser, group, form, nested_form, frame, menu, menubar, panel, picture, progress, radio_group, scroll, slider, [spinbox](https://github.com/qPCR4vir/nana-docs/wiki/Spinbox), tabbar, [textbox](https://github.com/qPCR4vir/nana-docs/wiki/textbox), [toolbar](https://github.com/qPCR4vir/nana-docs/wiki/Widget-toolbar)
+
+![demo win](https://github.com/qPCR4vir/nana-docs/blob/master/source/widget_demo_win.jpg)![demo linux](https://github.com/qPCR4vir/nana-docs/blob/master/source/widget_demo_linux.jpg)
  
 Name | ..........................Picture............................
 ---|----------------------
@@ -12,19 +14,31 @@ Name | ..........................Picture............................
 |
 [combox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-combox)[ :octocat: at: ](http://qpcr4vir.github.io/nana-doxy/html/de/d10/classnana_1_1combox.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/combox.htm) This widget is a combo box which consists of a list box combined with a textbox. The list box should drop down when the user selects the drop-down arrow next to the control. The text can be editable.  | ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/combox.png)
 |
+[date_chooser]() [ :octocat: ](),  [ :books:  ](http://www.nanapro.org/en-us/help/widgets/date_chooser.htm) A graphical user interface for choosing a date. | ![]()  
+|
+[form]() [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d6/d57/classnana_1_1form.html),  [ :books:  ](http://www.nanapro.org/en-us/help/widgets/form.htm) Represents a popup window. Overall it is a root widget(see [Overview of widgets](http://www.nanapro.org/en-us/help/widgets/overview.htm)) which attaches the OS/Windowing system native window. | ![]()  
+|
 [group]() [ :octocat: ](),  [ :books:  ](http://www.nanapro.org/en-us/help/widgets/group.htm)  |  ![](http://www.nanapro.org/en-us/help/widgets/images/group_checkbox.png)  see also spinbox image
 |
 [label ](https://github.com/qPCR4vir/nana-docs/wiki/Widget-listbox), [:books:](http://nanapro.org/en-us/help/widgets/label.htm) It can be a very simple static text, or a sofisticated formated, aligned and responsible to commands (enter, leave and click) dynamic text label including imagenes. You can get the precalculated exact size. Examples: [1](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/label_listener.cpp)    |   ![Label with image](https://github.com/qPCR4vir/nana-docs/blob/master/source/label_image_60p.png)
 |
 [listbox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-listbox) [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d1/dda/classnana_1_1listbox.html), [:books:](http://nanapro.org/en-us/help/widgets/listbox.htm) list of categories with in turn contain items. A category is a text that can be expanded to show the items. Cotegories and items can be selected and checked. An item is formed by columns (fields) corresponding to the headers. Drag the header to reisize or reorganize it. Click on a header reorder the list up and down alternatively | ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/listbox_sec_60p.jpg)
 |
+[menu]() [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d2/d1a/classnana_1_1menu.html),  [ :books:  ](http://www.nanapro.org/en-us/help/widgets/menu.htm) A list of items that specify options or group of options for an application. | ![](http://qpcr4vir.github.io/nana-doxy/html/gap_of_menu.png)  
+|
+[menubar]() [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d3/dc0/classnana_1_1menubar.html),  [ :books:  ](http://www.nanapro.org/en-us/help/widgets/menubar.htm) Is a toolbar at the top of window for popuping menus. | ![]()  
+|
 [textbox](https://github.com/qPCR4vir/nana-docs/wiki/textbox) Provides a widget that is used to input and display text. It supports three modes: single line, multiple lines and line wrap.| ![](https://raw.githubusercontent.com/qPCR4vir/nana-docs/master/source/textbox.png)
 |
 [treebox:books:](http://nanapro.org/en-us/help/widgets/treebox.htm) Displays a hierarchical list of items, such as the files and directories on a disk. The nodes can be (events) expanded, checked, selected and hovered. Data of any type can be atached to each node using [item_proxy:books:](http://nanapro.org/en-us/help/widgets/treebox-item_proxy.htm)   |   ![](https://raw.githubusercontent.com/qPCR4vir/nana-docs/master/source/treebox_60p.png)
 [spinbox](https://github.com/qPCR4vir/nana-docs/wiki/Spinbox). Choose a value in the specified range. Supports groups of integers, doubles or texts.| ![](http://www.nanapro.org/en-us/help/widgets/images/group_widgets.png)
-[toolbar](https://github.com/qPCR4vir/nana-docs/wiki/Widget-toolbar) [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/dc/d3d/classnana_1_1toolbar.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/toolbar.htm) a control bar that contains buttons  | ![]()  
-[toolbar]() [ :octocat: ](),  [ :books:  ]()|  | ![]()  
-anothers| ![]()
+[toolbar](https://github.com/qPCR4vir/nana-docs/wiki/Widget-toolbar) [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/dc/d3d/classnana_1_1toolbar.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/toolbar.htm) a control bar that contains buttons  | ![]() 
+|
+[]() [ :octocat: ](),  [ :books:  ]()  | ![]()  
+|
+
+
+ 
 
 
  
