@@ -28,15 +28,26 @@ Name | ..........................Picture............................
 |
 [menubar]() [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d3/dc0/classnana_1_1menubar.html),  [ :books:  ](http://www.nanapro.org/en-us/help/widgets/menubar.htm) Is a toolbar at the top of window for popuping menus. | ![]()  
 |
-[textbox](https://github.com/qPCR4vir/nana-docs/wiki/textbox) Provides a widget that is used to input and display text. It supports three modes: single line, multiple lines and line wrap.| ![](https://raw.githubusercontent.com/qPCR4vir/nana-docs/master/source/textbox.png)
-|
 [nested_form]() [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/dd/d8b/classnana_1_1nested__form.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/nested_form.htm) Represents a native window to be a child of other form. Overall it is a root widget(see Overview of widgets) which attaches the OS/Windowing system native window. It represents a form as a child of other form, using this feature, you can dock other native windows to the nested form, such as a web browser ActiveX control. | ![]()  
 |
-[panel]() [ :octocat: ](),  [ :books:  ](http://nanapro.org/en-us/help/widgets/panel.htm)  | ![]()  
+[panel]() [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d1/d87/classnana_1_1panel.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/panel.htm) For placing other widgets | ![]()  
 |
-[treebox:books:](http://nanapro.org/en-us/help/widgets/treebox.htm) Displays a hierarchical list of items, such as the files and directories on a disk. The nodes can be (events) expanded, checked, selected and hovered. Data of any type can be atached to each node using [item_proxy:books:](http://nanapro.org/en-us/help/widgets/treebox-item_proxy.htm)   |   ![](https://raw.githubusercontent.com/qPCR4vir/nana-docs/master/source/treebox_60p.png)
+[picture]() [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d2/d9f/classnana_1_1picture.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/picture.htm) Rectangle area for displaying an image.  | ![]()  
+|
+[progress]() [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d2/d93/classnana_1_1progress.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/progress.htm) A progress bar with two possible styles: known amount, and unknown amount value (goal). In unknown style the amount is ignored and the bar is scrolled when value change. | ![]()  
+|
+[scroll]() [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d6/da3/classnana_1_1scroll.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/scroll.htm) Provides a way to display an object which is larger than the window's client area. | ![]()  
+|
+[slider]() [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d8/d54/classnana_1_1slider.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/slider.htm) A slider widget wich the user can drag for tracking. | ![]()  
+|
 [spinbox](https://github.com/qPCR4vir/nana-docs/wiki/Spinbox). Choose a value in the specified range. Supports groups of integers, doubles or texts.| ![](http://www.nanapro.org/en-us/help/widgets/images/group_widgets.png)
 [toolbar](https://github.com/qPCR4vir/nana-docs/wiki/Widget-toolbar) [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/dc/d3d/classnana_1_1toolbar.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/toolbar.htm) a control bar that contains buttons  | ![]() 
+|
+[tabbar]() [ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d6/d10/classnana_1_1tabbar.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/tabbar.htm) Analogous to dividers in a notebook or the labels in a file cabinet. | ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/tabbar.png)  
+|
+[textbox](https://github.com/qPCR4vir/nana-docs/wiki/textbox) Provides a widget that is used to input and display text. It supports three modes: single line, multiple lines and line wrap.| ![](https://raw.githubusercontent.com/qPCR4vir/nana-docs/master/source/textbox.png)
+|
+[treebox:books:](http://nanapro.org/en-us/help/widgets/treebox.htm) Displays a hierarchical list of items, such as the files and directories on a disk. The nodes can be (events) expanded, checked, selected and hovered. Data of any type can be atached to each node using [item_proxy:books:](http://nanapro.org/en-us/help/widgets/treebox-item_proxy.htm)   |   ![](https://raw.githubusercontent.com/qPCR4vir/nana-docs/master/source/treebox_60p.png)
 |
 []() [ :octocat: ](),  [ :books:  ]()  | ![]()  
 |
