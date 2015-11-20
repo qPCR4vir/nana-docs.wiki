@@ -6,7 +6,7 @@ Name | ..........................Picture............................
 ---|----------------------
 [button ](https://github.com/qPCR4vir/nana-docs/wiki/Widget-button)[ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d7/dc0/classnana_1_1button.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/button.htm)| ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/Quit.jpg)
 |
-[categorize :books: ](http://www.nanapro.org/en-us/help/widgets/categorize.htm)[ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d5/d30/classnana_1_1categorize.html)|![](http://www.nanapro.org/en-us/help/widgets/images/categorize.png)
+[categorize :books: ](http://www.nanapro.org/en-us/help/widgets/categorize.htm)[ :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d5/d30/classnana_1_1categorize.html) Represent an architecture of categories and what category is chosen. The categorize widget can be used for representing a path of a directory or the order of a hierarchy. | ![](http://www.nanapro.org/en-us/help/widgets/images/categorize.png)
 |
 [combox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-combox)[ :octocat: at: ](http://qpcr4vir.github.io/nana-doxy/html/de/d10/classnana_1_1combox.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/combox.htm)   | ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/combox.png)
 |
