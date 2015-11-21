@@ -25,7 +25,7 @@
 + [`drawing`](https://github.com/qPCR4vir/nana-docs/wiki/Drawing)[:books:](http://nanapro.org/en-us/help/utilities/drawing.htm)
 + [`gadget`:construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/d0c/namespacenana_1_1paint_1_1gadget.html)
 + [fonts :construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d4/d3c/classnana_1_1paint_1_1font.html)
-+ [Image :construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/de1/classnana_1_1paint_1_1image.html) 
++ [Image: PNG & JPG](https://github.com/cnjinhao/nana/wiki/Configuration-of-Third-Party-Libraries-for-Nana) [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/de1/classnana_1_1paint_1_1image.html) 
  
 [`API`](https://github.com/qPCR4vir/nana-docs/wiki/API) :construction:  [:books:](http://nanapro.org/en-us/help/utilities/drawing.htm)  
 [Internationalization](https://github.com/qPCR4vir/nana-docs/wiki/Internationalization)  
