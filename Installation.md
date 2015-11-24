@@ -63,6 +63,10 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
 What is [biicode?](http://docs.biicode.com/c++.html) 
 What is [Travis?](https://docs.travis-ci.com/user/languages/cpp)
 What is [AppVeyor?](http://www.appveyor.com/docs)
+What is [Make?](https://www.gnu.org/software/make/)
+What is [CMake?](https://cmake.org/)
+What is [Bakefile?](http://bakefile.org/)
+
 
 ## by compilers:
 + CLang:  [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
