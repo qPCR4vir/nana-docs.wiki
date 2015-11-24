@@ -35,7 +35,7 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
 + [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code::Blocks)
 + [biicode (outdated)](https://www.biicode.com/qiangwu/nana)
 + [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
-
++ [bakefile](https://github.com/cnjinhao/nana/tree/master/build/bakefile)
 ### - Linux
 + [gcc](https://github.com/cnjinhao/nana/blob/master/build/makefile/makefile)
 + [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code::Blocks)
@@ -63,8 +63,8 @@ What is [AppVeyor?](http://www.appveyor.com/docs)
 
 ## by compilers:
 + CLang:  [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
-+ [MinGW](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)  
-+ [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VC2015, VC2013
++ [MinGW](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step), [bakefile](https://github.com/cnjinhao/nana/tree/master/build/bakefile)
++ [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VC2015, VC2013, [bakefile](https://github.com/cnjinhao/nana/tree/master/build/bakefile)
 + [gcc](https://github.com/cnjinhao/nana/blob/master/build/makefile/makefile)
 
 ## by IDE:
