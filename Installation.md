@@ -64,8 +64,8 @@ What is [biicode?](http://docs.biicode.com/c++.html)
 What is [Travis?](https://docs.travis-ci.com/user/languages/cpp)
 What is [AppVeyor?](http://www.appveyor.com/docs)
 What is [Make?](https://www.gnu.org/software/make/)
-What is [CMake?](https://cmake.org/)
-What is [Bakefile?](http://docs.bakefile.org/en/latest/intro.html) {Bakefile [is a Python program](https://github.com/vslavik/bakefile)}
+What is [CMake?](https://cmake.org/){CMake [is a C++ program :octocat:  ](https://github.com/Kitware/CMake)}
+What is [Bakefile?](http://docs.bakefile.org/en/latest/intro.html) {Bakefile [is a Python program :octocat:  ](https://github.com/vslavik/bakefile)}
 See also: [CMake vs Make](http://prateekvjoshi.com/2014/02/01/cmake-vs-make/)
 
 
