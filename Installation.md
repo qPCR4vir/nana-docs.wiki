@@ -28,7 +28,9 @@ Then compile the solution and you will get a static linkage file *NanaStatic* in
 Write a program and use Nana to create a GUI, and compile it with the *NanaStatic* file linked. 
 Make sure that enable the compiler for supports of RTTI, MultiThreading and exception.
 # Specific instructions: :construction: 
+
 ## by OS:
+
 ### - Windows
 + [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VS2015, VS2013
 + [MinGW](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)  
@@ -36,6 +38,7 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
 + [biicode (outdated)](https://www.biicode.com/qiangwu/nana)
 + [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 + [bakefile](https://github.com/cnjinhao/nana/tree/master/build/bakefile)
+
 ### - Linux
 + [gcc](https://github.com/cnjinhao/nana/blob/master/build/makefile/makefile)
 + [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code::Blocks)
