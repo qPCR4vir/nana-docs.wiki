@@ -65,7 +65,7 @@ What is [Travis?](https://docs.travis-ci.com/user/languages/cpp)
 What is [AppVeyor?](http://www.appveyor.com/docs)
 What is [Make?](https://www.gnu.org/software/make/)
 What is [CMake?](https://cmake.org/)
-What is [Bakefile?](http://bakefile.org/)
+What is [Bakefile?](http://docs.bakefile.org/en/latest/intro.html)
 See also: [CMake vs Make](http://prateekvjoshi.com/2014/02/01/cmake-vs-make/)
 
 
