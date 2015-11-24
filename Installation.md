@@ -60,12 +60,18 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
     * [AppVeyor:![Build status](https://ci.appveyor.com/api/projects/status/r774gc09f2devgsc?svg=true)](https://ci.appveyor.com/project/qqiangwu/nana-example)
     * [biicode:![Build Status](https://webapi.biicode.com/v1/badges/qiangwu/qiangwu/nana-example/master)](https://www.biicode.com/qiangwu/nana-example) 
 
-What is [biicode?](http://docs.biicode.com/c++.html) 
-What is [Travis?](https://docs.travis-ci.com/user/languages/cpp)
+What is [biicode?](http://docs.biicode.com/c++.html) {biicode [is a Python program :octocat:  ](https://github.com/biicode/biicode)}
+
+What is [Travis?](https://docs.travis-ci.com/user/languages/cpp), First [time?](https://travis-ci.org/getting_started)
+
 What is [AppVeyor?](http://www.appveyor.com/docs)
+
 What is [Make?](https://www.gnu.org/software/make/)
+
 What is [CMake?](https://cmake.org/){CMake [is a C++ program :octocat:  ](https://github.com/Kitware/CMake), here the [VARIABLES](https://cmake.org/Wiki/CMake_Useful_Variables)}
+
 What is [Bakefile?](http://docs.bakefile.org/en/latest/intro.html) {Bakefile [is a Python program :octocat:  ](https://github.com/vslavik/bakefile)}
+
 See also: [CMake vs Make](http://prateekvjoshi.com/2014/02/01/cmake-vs-make/)
 
 
