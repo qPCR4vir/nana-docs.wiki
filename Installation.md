@@ -1,10 +1,10 @@
 Basically, you copy the source code of nana (which is a tiny - 0.5 MB - .zip file) and tell your build system where it is. 
 # General instructions: :construction: 
-## Download
-+ [Download from Sourceforge](https://sourceforge.net/projects/nanapro/)
-+ [GitHub repository: download, clone or fork :octocat:](https://github.com/cnjinhao/nana)  
+## Get Nana
++ [Sourceforge:  download ](https://sourceforge.net/projects/nanapro/) and unzip:
++ [GitHub: download  and unzip, clone or fork :octocat:](https://github.com/cnjinhao/nana)  
 
-When you extract the library from its zip files, you have to install the library and configure it before using. 
+You have to install the library (configure and build to generate the binary libs) before you can link it to your projects. This can be made with tool for build automation or from an IDE.
 These are the general steps to install the library:
 ## Installing
 
@@ -33,26 +33,33 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
 + [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VS2015, VS2013
 + [MinGW](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)  
 + [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code::Blocks)
++ [biicode (outdated)](https://www.biicode.com/qiangwu/nana)
++ [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 
 ### - Linux
++ [gcc](https://github.com/cnjinhao/nana/blob/master/build/makefile/makefile)
 + [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code::Blocks)
++ [biicode (outdated)](https://www.biicode.com/qiangwu/nana)
++ [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 
 ### - MacOS
 + [MacOS based on X11 through XQuartz](http://nanapro.org/en-us/thread.php?id=6e10a7cb5c7e9242b55ec1d00d02f458&stmp=1446048703913) and [pull #81](https://github.com/cnjinhao/nana/pull/81)
++ [biicode (outdated)](https://www.biicode.com/qiangwu/nana)
++ [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 
 ## by build tools:
 + [make :construction:](https://github.com/cnjinhao/nana/tree/master/build/makefile)
-+ [cmake]()
++ [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 + [bakefile :construction:](https://github.com/cnjinhao/nana/tree/master/build/bakefile)
-+ [biicode](https://www.biicode.com/qiangwu/nana)
++ [biicode (outdated)](https://www.biicode.com/qiangwu/nana), biicode [CMakeLists.txt](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt), biicode [config] (https://github.com/cnjinhao/nana/blob/master/biicode.conf), biicode [nana-example](https://www.biicode.com/qiangwu/nana-example), What is [biicode?](http://docs.biicode.com/c++.html)
 
 ## by compilers:
-+ CLang
++ CLang:  [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 + [MinGW](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)  
-+ [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VS2015, VS2013
++ [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VC2015, VC2013
 + [gcc](https://github.com/cnjinhao/nana/blob/master/build/makefile/makefile)
 
 ## by IDE:
 + [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code::Blocks)
-+ [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VS2015, VS2013
++ [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VS2015, VS2013, [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 + Eclipse
