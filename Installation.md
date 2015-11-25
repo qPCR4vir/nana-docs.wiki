@@ -63,7 +63,7 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
         - What is [biicode?](http://docs.biicode.com/c++.html) {biicode [is a Python program :octocat:  ](https://github.com/biicode/biicode)}
         - What is [Travis?](https://docs.travis-ci.com/user/languages/cpp), First [time?](https://travis-ci.org/getting_started)
         - What is [AppVeyor?](http://www.appveyor.com/docs)
-        - What is [Make?](https://www.gnu.org/software/make/)
+        - What is [Make?](https://www.gnu.org/software/make/){GNU Make [is a c program ](http://git.savannah.gnu.org/cgit/make.git/tree/), here the [Makefile Conventions](https://www.gnu.org/prep/standards/html_node/Makefile-Conventions.html#Makefile-Conventions)}
         - What is [CMake?](https://cmake.org/){CMake [is a C++ program :octocat:  ](https://github.com/Kitware/CMake), here the [VARIABLES](https://cmake.org/Wiki/CMake_Useful_Variables)}
         - What is [Bakefile?](http://docs.bakefile.org/en/latest/intro.html) {Bakefile [is a Python program :octocat:  ](https://github.com/vslavik/bakefile)}
         - See also: [CMake vs Make](http://prateekvjoshi.com/2014/02/01/cmake-vs-make/)
@@ -78,4 +78,4 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
 ## by IDE:
 + [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code::Blocks)
 + [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VS2015, VS2013, [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
-+ Eclipse
++ [Eclipse](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)
