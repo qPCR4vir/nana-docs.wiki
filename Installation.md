@@ -27,7 +27,9 @@ Then compile the solution and you will get a static linkage file *NanaStatic* in
 #### Step Three:
 Write a program and use Nana to create a GUI, and compile it with the *NanaStatic* file linked. 
 Make sure that enable the compiler for supports of RTTI, MultiThreading and exception.
-# Specific instructions: :construction: 
+
+
+# Specific instructions: 
 
 ## by OS:
 
@@ -67,7 +69,6 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
         - What is [CMake?](https://cmake.org/){CMake [is a C++ program :octocat:  ](https://github.com/Kitware/CMake), here the [VARIABLES](https://cmake.org/Wiki/CMake_Useful_Variables)}
         - What is [Bakefile?](http://docs.bakefile.org/en/latest/intro.html) {Bakefile [is a Python program :octocat:  ](https://github.com/vslavik/bakefile)}
         - See also: [CMake vs Make](http://prateekvjoshi.com/2014/02/01/cmake-vs-make/)
-
 
 ## by compilers:
 + CLang:  [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
