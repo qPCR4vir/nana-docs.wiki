@@ -10,13 +10,13 @@ Make sure you have the following already installed:
 2. go to the folder you want nana inserted to
 3. type "git clone https://github.com/cnjinhao/nana.git"
 4. go into nana's new folder ("cd nana")
-5. download the hotfix branch via "git checkout -t origin/hotfixes-1.1.3"
+5. download the hotfix branch via "git checkout -t origin/hotfixes-1.2.2"
 6. start cmake (gui version)
 7. chose where the source code is (its the new created nana folder, git created it for you)
 8. chose a folder where you want the compilat at (button "browse build")
 9. click "generate"
 10. as of now, on my machines I need to reload the cache files, do this via "Menu-->File-->Reload Cache"
-11. In the Main Area, go to the NANA entry and uncheck "NANA_ENABLE_PNG" and "NANA_LIBPNG"
+11. In the Main Area, go to the NANA entry and uncheck "NANA_ENABLE_PNG" and "NANA_LIBPNG" as needed
 12. click generate
 13. close cmake
 14. in the terminal window (opened with step 1) go to the folder you have chosen for the build folder
@@ -25,7 +25,7 @@ Make sure you have the following already installed:
 after ~2mins of compilation you should have gotten a debug build of nana without errors.
 
 if you want to have a release build (e.g. for shorter linking times when building your own programms) opene cmake-gui again and goto "CMAKE-->CMAKE_BUILD_TYPE" and set it to "Release".
-after this build again (maybe change the build dir aswell so the old debug build won't get overwritten)
+after this, build again (maybe change the build dir aswell so the old debug build won't get overwritten)
 
 ###compiling nana step by stept - non-gui version###
 Surpisingly, this was very easy done.
