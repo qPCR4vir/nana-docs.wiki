@@ -34,7 +34,7 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
 ## by OS:
 
 ### - Windows
-+ [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VS2015, VS2013
++ [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VS2015, VS2013, XP
 + [MinGW](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)  
 + [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code::Blocks)
 + [biicode (outdated)](https://www.biicode.com/qiangwu/nana)
@@ -79,7 +79,7 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
 + [gcc](https://github.com/cnjinhao/nana/blob/master/build/makefile/makefile)
 
 ## by IDE:
-+ [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VS2015, VS2013, [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
-+ [CLion](https://www.jetbrains.com/clion/) [QuickStart](https://www.jetbrains.com/clion/quickstart/)(with CMake and GCC/G++ or Clang on OS X and Linux, MinGW 3.*, MinGW-w64 3.* - 4.* or Cygwin 1.7.32 - 2.* on Windows)
++ [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VS2015, VS2013, XP, CLang [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
++ [CLion](https://www.jetbrains.com/clion/), [QuickStart](https://www.jetbrains.com/clion/quickstart/), [FAQ](http://blog.jetbrains.com/clion/2014/09/clion-answers-frequently-asked-questions/), (with CMake and GCC/G++ or Clang on OS X and Linux, MinGW 3.*, MinGW-w64 3.* - 4.* or Cygwin 1.7.32 - 2.* on Windows)
 + [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code::Blocks)
 + [Eclipse](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)
