@@ -69,7 +69,7 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
         - What is [Make?](https://www.gnu.org/software/make/){GNU Make [is a c program ](http://git.savannah.gnu.org/cgit/make.git/tree/), here the [Makefile Conventions](https://www.gnu.org/prep/standards/html_node/Makefile-Conventions.html#Makefile-Conventions)}
         - What is [CMake?](https://cmake.org/){CMake [is a C++ program :octocat:  ](https://github.com/Kitware/CMake), here the [VARIABLES](https://cmake.org/Wiki/CMake_Useful_Variables)}
         - What is [Bakefile?](http://docs.bakefile.org/en/latest/intro.html) {Bakefile [is a Python program :octocat:  ](https://github.com/vslavik/bakefile)}
-        - What is [TeamCity](https://www.jetbrains.com/teamcity/)?
+        - What is :bulb:  [TeamCity](https://www.jetbrains.com/teamcity/)?
         - See also: [CMake vs Make](http://prateekvjoshi.com/2014/02/01/cmake-vs-make/)
 
 ## by compilers:
