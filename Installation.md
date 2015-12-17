@@ -70,6 +70,7 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
         - What is [CMake?](https://cmake.org/){CMake [is a C++ program :octocat:  ](https://github.com/Kitware/CMake), here the [VARIABLES](https://cmake.org/Wiki/CMake_Useful_Variables)}
         - What is [Bakefile?](http://docs.bakefile.org/en/latest/intro.html) {Bakefile [is a Python program :octocat:  ](https://github.com/vslavik/bakefile)}
         - What is :bulb:  [TeamCity](https://www.jetbrains.com/teamcity/)?
+        - What is :bulb:  [Coverity Scan](https://scan.coverity.com/)? Find and fix defects in your open source project.  [Example (doxygen)](https://scan.coverity.com/projects/2860)
         - See also: [CMake vs Make](http://prateekvjoshi.com/2014/02/01/cmake-vs-make/)
 
 ## by compilers:
