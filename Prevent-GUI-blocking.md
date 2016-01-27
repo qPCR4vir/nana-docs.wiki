@@ -1,3 +1,10 @@
+#An old example
+This example come from: 
+https://nanaproject.wordpress.com/2011/06/11/a-method-to-prevent-ui-from-blocking-while-busy/
+and use a very old version of nana: 0.1.12.
+It is here until someone take the time to update it.
+
+
 ## A Method to prevent UI from blocking while busy  
 The GUI of Nana C++ Library (0.1.12 or later) is designed to save developers from the difficulties of threading, however, no UI framework will ever be able to provide a single-threaded solution for every sort of problem.
 
