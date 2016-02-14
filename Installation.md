@@ -10,7 +10,7 @@ These are the general steps to install the library:
 
 #### Some terms for this instruction:
 + *NanaPath*: The path where Nana's files are located.
-+ *IDEName*: The name of a certain Integrated Development Environments. Such as vc2013.
++ *IDEName*: The name of a certain Integrated Development Environments. Such as vc2015.
 + *NanaStatic*: The generated Nana static linkage file. Ex: a `*.lib` or a `*.a` file.
 + *BoostPath*: The path where Boost C++ Libraries are located.
 
@@ -20,8 +20,8 @@ Start the IDE you use, set C++ include path and library path.
 + Library Path: [*NanaPath*/extrlib (Configuration of Third Party Libraries for Nana)](https://github.com/cnjinhao/nana/wiki/Configuration-of-Third-Party-Libraries-for-Nana) , *NanaPath*/build/bin/IDEName (to save the nana lib).
 
 #### Step Two:
-Create a static linkage library solution within a IDE which you use, and add all the files 
-which are placed in *NanaPath*/source and in all its sub directories to the solution. 
+Create a static linkage library solution within a IDE/build system you use, and add all the files 
+which are placed in *NanaPath*/source and in all its sub directories to the project. 
 Then compile the solution and you will get a static linkage file *NanaStatic* in the path *NanaPath*/build/bin/IDEName.
 
 #### Step Three:
@@ -61,9 +61,9 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
         
     - See also: [CMake vs Make](http://prateekvjoshi.com/2014/02/01/cmake-vs-make/)
 
-+ Basic support for build test: 
-    * [Travis:![Build Status](https://travis-ci.org/qqiangwu/nana-example.svg?branch=master)](https://travis-ci.org/qqiangwu/nana-example)
-    * [AppVeyor:![Build status](https://ci.appveyor.com/api/projects/status/r774gc09f2devgsc?svg=true)](https://ci.appveyor.com/project/qqiangwu/nana-example)
++ Support for CI build test: 
+    * [Linux on Travis: (including all demos compilation) ![TravisCI build status](https://travis-ci.org/qPCR4vir/nana.svg)](https://travis-ci.org/qPCR4vir/nana) 
+    * [Windows on AppVeyor![AppVeyor uild status](https://ci.appveyor.com/api/projects/status/5j79p9fi887usv7h?svg=true)](https://ci.appveyor.com/project/qPCR4vir/nana) 
     * [biicode:![Build Status](https://webapi.biicode.com/v1/badges/qiangwu/qiangwu/nana-example/master)](https://www.biicode.com/qiangwu/nana-example) 
 
         - What is [biicode?](http://docs.biicode.com/c++.html) {biicode [is a Python program :octocat:  ](https://github.com/biicode/biicode)}
