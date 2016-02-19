@@ -9,7 +9,7 @@ Let's start with a [simple program](https://github.com/qPCR4vir/nana-demo/blob/m
 	4 { 
 	5 	nana::form form; 
 	6 	nana::label label(form, nana::rectangle(0, 0, 100, 20)); 
-	7 	label.caption(STR("Hello Nana")); 
+	7 	label.caption("Hello Nana"); 
 	8 	form.show(); 
 	9 	nana::exec(); 
 	10 } 
@@ -23,8 +23,6 @@ Line 6 defines the `nana::label` object to display a text string. The label obje
 
 Line 7 sets the caption of the `label` object. Every widget has a caption, often to display a title. 
  
-In this line, there is a literal string with a macro named `STR`. This is a trivial macro that help you portably select the type of character preferred by your target system. Depending on the current configuration it will do nothing or it will add an 'L' before your literal string or literal char. You could just ignore it and set directly what you need, but them it could need to be adjusted if you decide to build your application for another platform.
-
 Line 8 makes the form visible. 
 
 Line 9 passes the control of the application to Nana. At this point, the program enters the event loop for waiting for, and receiving a user action, such as mouse move, mouse click and keyboard press. The function `nana::exec` blocks till `form` is destroyed. This example demonstrates that the program exits when a user closes the window. 
@@ -46,7 +44,7 @@ handler of the corresponding event. The example application consists of a window
 		using namespace nana; 
 		form fm; 
 		button btn(fm, nana::rectangle(0, 0, 100, 20)); 
-		btn.caption(STR("Quit")); 
+		btn.caption("Quit"); 
 		btn.events().click(API::exit); 
 		fm.show(); 
 		exec(); 
