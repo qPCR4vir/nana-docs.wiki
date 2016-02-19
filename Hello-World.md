@@ -10,7 +10,7 @@ int main()
   using namespace nana;
   form    fm;
   label   lb(fm, fm.size());
-  lb.caption(STR("Hello, World"));
+  lb.caption("Hello, World");
   fm.show(); 
   exec();
 }
@@ -85,9 +85,9 @@ int main()
     using namespace nana;
 
     form fm;
-    fm.caption(STR("Hello World"));
+    fm.caption("Hello World");
     button btn(fm, nana::rectangle(20, 20, 150, 30));
-    btn.caption(STR("Quit"));
+    btn.caption("Quit");
     btn.events().click(API::exit);
     fm.show();
     exec();
@@ -124,7 +124,7 @@ This is the first piece of window-system code. A `form` is created while the var
 The `form` is a window with title bar and a sizable border frame, it's fundamental that you can put 
 some widgets above it. 
 
-    fm.caption(STR("Hello World"));
+    fm.caption("Hello World");
 
 Set the `form` to display the text "Hello World" in its title bar. 
 
@@ -133,7 +133,7 @@ Set the `form` to display the text "Hello World" in its title bar.
 After the `form`, a button is created. In its constructor arg-list, the first argument tells 
 the `btn` who the parent window is, and the following arguments describe the position and size of `btn`. 
 
-	btn.caption(STR("Quit"));
+	btn.caption("Quit");
 
 Set the `btn` to display the text "Quit". 
 
@@ -154,14 +154,6 @@ application exists. In exec(), Nana.GUI processes the message loop and passes ev
 on to the appropriate widgets. 
 
 	}
-
-You should now save and compile the program.
-
-Further
-
-	STR("Hello World")
-
-What is `STR`? `STR` is a trivial macro that help you portably select the type of character preferred by your target system. Depending on the current configuration it will do nothing or it will add an 'L' before your literal string or literal char. You could just ignore it and set directly what you need, but them it could need to be adjusted if you decide to build your application for another platform.   
 
 	btn.events().click(nana::API::exit);
 
