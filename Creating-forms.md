@@ -71,17 +71,17 @@ Let's implement the default constructor and three private member functions.
 29                      appear::decorate<appear::taskbar>() ) 
 30         ,state_(state_begin) 
 31 { 
-32    this->caption(STR("The Monty Hall Problem")); 
-33    nana::string text = STR("Hi, I am the host, you are on a Game Show:\n") 
-34    STR("You are given the choice of one of tree Doors.\n") 
-35    STR("One door has a new Car behind it and the other two: Goats.\n") 
-36    STR("Now pick a door to win the Car."); 
+32    this->caption("The Monty Hall Problem"); 
+33    std::string text = "Hi, I am the host, you are on a Game Show:\n"
+34                        "You are given the choice of one of tree Doors.\n"
+35                        "One door has a new Car behind it and the other two: Goats.\n" 
+36                        "Now pick a door to win the Car."; 
 37 
 38    label_.create(*this, nana::size(400, 100)); 
 39    label_.caption(text); 
 40 
-41    nana::string door_name[3] = 
-42                           {STR("Door No.&1"), STR("Door No.&2"), STR("Door No.&3")}; 
+41    std::string door_name[3] = 
+42                           {"Door No.&1", "Door No.&2", "Door No.&3"}; 
 43    for(int i = 0; i < 3; ++i) 
 44    { 
 45      door_[i].create(*this, nana::rectangle(50 + 110 * i, 110, 100, 24)); 
@@ -108,7 +108,7 @@ Line 41 and 42 define a string array which contains the names of three doors.
 
 Lines 43 to 48 create the buttons in a loop, and set the caption, make a click event for three buttons. 
 ```cpp
-51 void _m_pick_door(const nana::arg_mouse& ei) 
+51 void _m_pick_door(const nana::arg_click & ei) 
 52 { 
 53 	int index = 0; 
 54 	for(; index < 3; ++index) 
@@ -119,7 +119,7 @@ Lines 43 to 48 create the buttons in a loop, and set the caption, make a click e
 59 	_m_play(index); 
    } 
 ```  
-On line 51, the member function has a parameter, `arg_mouse` that contains the event 
+On line 51, the member function has a parameter, `arg_click` that contains the event 
 information, such as which widget the event is taking place. We need the information to 
 determinate which button is clicked, because the event handler of the three buttons is one 
 and the same.  
@@ -136,7 +136,7 @@ Lines 53 to 59 find the index of the button which is clicked. The button which i
 68                 break; 
 69       case state_picked: 
 70                      label_.caption(door_has_car_ == door ? 
-71                                        STR("Yes, you win the new Car!!") : STR("Sign, you are lost!")); 
+71                                        "Yes, you win the new Car!!" : "Sign, you are lost!"); 
 72                      state_ = state_over; 
 73                 break; 
       } 
@@ -174,16 +174,16 @@ In fact, in the lines from 51 to 59, the member function `_m_pick_door()` can be
 83 		ts = (ts ? 0: 1); 
 84 	door_[doors[ts]].enabled(false); 
 85 	doors.erase(doors.begin() + ts); 
-86 	nana::string text = STR("I know what's behind all the doors and") 
-87 		STR("I remove a door which a goat behind it. \n") 
-88 		STR("And now, do you want to stick with your decision") 
-89 		STR(" of Door No.X or do you want to change your choice") 
-90 		STR(" to Door No.Y?"); 
-91 	nana::char_t door_char = '1' + exclude; 
-92 	nana::string::size_type pos = text.find(STR("Door No.X")); 
+86 	std::string text  = "I know what's behind all the doors and"
+87 		            "I remove a door which a goat behind it. \n"
+88 		            "And now, do you want to stick with your decision"
+89 		            " of Door No.X or do you want to change your choice"
+90 		            " to Door No.Y?"; 
+91 	char door_char = '1' + exclude; 
+92 	std::string::size_type pos = text.find("Door No.X"); 
 93 	text.replace(pos + 8, 1, 1, door_char); 
 94 	door_char = '1' + doors[0]; 
-95 	pos = text.find(STR("Door No.Y")); 
+95 	pos = text.find("Door No.Y"); 
 96 	text.replace(pos + 8, 1, 1, door_char); 
 97 	label_.caption(text); 
     } 
@@ -191,7 +191,7 @@ In fact, in the lines from 51 to 59, the member function `_m_pick_door()` can be
 Line 74 defines the `_m_remove_door()` to removes a door which is a goat behind it and 
 is not picked by gamer. The parameter exclude is a door number that picked by gamer. 
 
-Lines 76 to 80 create a `std::vecto`r object that contains the index of doors excluding 
+Lines 76 to 80 create a `std::vector` object that contains the index of doors excluding 
 the one of gamer picked. So the result of vector only contains two doors. 
 
 Lines 81 to 85 choose a door in the vector randomly, if the door has a car behind it, 
