@@ -23,7 +23,7 @@ For example, answering an event.
 #include <nana/gui/wvl.hpp>
 #include <nana/gui/widgets/button.hpp>
 
-void clicked(const nana::arg_mouse&)
+void clicked(const nana::arg_click &)
 {
      //When the window  fm  is clicked, this function will be "called".
 }
@@ -66,7 +66,7 @@ fm.events().click( []{	//When the form is clicked, the object
 ```  
 or
 ```cpp  
-fm.events().click( [](const arg_mouse& ei){ 
+fm.events().click( [](const arg_click & ei){ 
                                 //When the form is clicked, the object created
                                 //by this lambda will be "called", and I can
                                 //read the parameter.
@@ -164,7 +164,7 @@ function or a functor with a  `const nana::arg_mouse&` parameter or not.
 
 Is it right to invoke exit() in an event callback? 
 
-It is right because Nana.GUI guarantees a program correctnets even when an invalid GUI objects handle is accesses .
+It is right because Nana.GUI guarantees a program correctness even when an invalid GUI objects handle is accesses .
 
 
 
