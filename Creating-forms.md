@@ -271,7 +271,7 @@ void foo(const nana::arg_mouse& ei)
 { 
 	using namespace nana; 
 	form fm(ei.window, API::make_center(ei.window, 400, 300)); 
-	fm.caption(STR("I am a modal form")); 
+	fm.caption("I am a modal form");
 	std::cout<<"Block execution till modal form is closed"<<std::endl; 
 	API::modal_window(fm); 
 	std::cout<<"modal form is closed"<<std::endl; 
@@ -280,7 +280,7 @@ int main()
 { 
 	using namespace nana; 
 	form fm; 
-	fm.caption(STR("Click me to open a modal form")); 
+	fm.caption("Click me to open a modal form"); 
 	fm.events().click(foo); 
 	fm.show(); 
 	exec(); 
@@ -389,8 +389,3 @@ The parameter of class template `nana::appear::decorate` can be `minimize`, `max
 The parameter of class template `nana::appear::bald`     can be `taskbar` and `floating`.  
 
 The parameter of class template `nana::appear::optional` can be `true`, `false`, `taskbar` and `floating`.
-
-
-
-
-
