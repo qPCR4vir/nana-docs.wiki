@@ -36,7 +36,7 @@ After configuration, rebuild the Nana C++ Library, and create an application for
 		picture pic(fm);
 		gird gd(fm);
 		gd.push(pic, 0, 0);
-		pic.load(STR("a_png_file.png"));
+		pic.load("a_png_file.png");
 		fm.show();
 		exec();
 	}
