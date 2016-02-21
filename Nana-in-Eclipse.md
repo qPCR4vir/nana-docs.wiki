@@ -17,4 +17,13 @@ I recommend using TDM-GCC instead of MinGW because TDM-GCC has the later version
  7. click configure
  8. ** optionally you can change some options. Pun intended :laughing: 
  9. click Generate
- 10. In cmd (I used git bash though): cd to the **build folder** and run mingw32-make (or make if the former doesn't work).
+ 10. In cmd (I used git bash though): cd to the **build folder** and run mingw32-make (or make if the former doesn't work). <br>
+ - **Using the library in eclipse <br>**
+    1. when you create a new C++ nana project in eclipse make sure you are using the TDM-GCC tool-chain previously installed.
+    2. create a new C++ project
+    3. right click on the new project and click properties
+    4. go to C/C++ General > Paths and Symbols > Includes > GNU C++ > add a new entry: the path to the nana include folder (ie C:/libs/nana/include)
+    5. go to C/C++ General > Paths and Symbols > Symbols > GNU C++ > add 2 entries: NANA_MINGW and NANA_UNICODE
+    6. go to C/C++ General > Paths and Symbols > Libraries > add 3 entries: nana , gdi32 and comdlg32
+    7. go to C/C++ General > Paths and Symbols > Library Paths > add a new entry: the path to the build folder (ie C:\libs\nana\build\bin\eclipse\)
+
