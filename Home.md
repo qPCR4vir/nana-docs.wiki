@@ -1,4 +1,4 @@
-# Nana C++ library.                
+# Nana C++ GUI library.                
 #### [nanapro.org:books:](http://nanapro.org/) | [GitHub](https://github.com/cnjinhao/nana):octocat: | [Sourceforge](https://sourceforge.net/projects/nanapro/), [Blog](http://sourceforge.net/p/nanapro/blog/) | [Manual:books: ](http://nanapro.org/en-us/help/index.htm)
 :books: Link to documentation provided by [Jin Hao:octocat:](https://github.com/cnjinhao)  
 :octocat: alternative link that point to some other GitHub page.  
