@@ -10,7 +10,7 @@ Make sure you have the following already installed:
 2. go to the folder you want nana inserted to
 3. type "git clone https://github.com/cnjinhao/nana.git"
 4. go into nana's new folder ("cd nana")
-5. download the hotfix branch via "git checkout -t origin/hotfixes-1.2.2"
+5. download the hotfix branch via "git checkout -t origin/hotfix-1.3" (optional step)
 6. start cmake (gui version)
 7. chose where the source code is (its the new created nana folder, git created it for you)
 8. chose a folder where you want the compilat at (button "browse build")
