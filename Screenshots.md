@@ -7,6 +7,10 @@
 
 ![Example: drawing](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/drawing.png)
 
-####
+
+#### .
 ![](https://cloud.githubusercontent.com/assets/1911982/14069235/a43809e2-f497-11e5-8aa6-b84ab1a94841.png)
 
+
+#### [Examples: file_explorer](https://github.com/qPCR4vir/nana-demo/blob/master/file_explorer.cpp)
+![Examples: file_explorer](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/file_explorer.png)
