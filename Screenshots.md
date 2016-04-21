@@ -1,2 +1,8 @@
 [Example: group_nested](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/group.cpp)
 ![Example: group_nested](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/group_nested.png)
+
+[Example: drawing](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/draw.cpp)
+![Example: drawing](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/drawing.png)
+
+![](https://cloud.githubusercontent.com/assets/1911982/14069235/a43809e2-f497-11e5-8aa6-b84ab1a94841.png)
+
