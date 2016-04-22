@@ -1,4 +1,4 @@
-The `class nana::msgbox` is used for displaying a modal dialog box to prompt a brief message. A brief example.
+The `class nana::msgbox` is used to display a modal dialog box with a message. A brief example:
 
 	nana::msgbox m("msgbox example");
 	m << "This is a msgbox example.";
