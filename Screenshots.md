@@ -20,3 +20,5 @@
 
 #### [Examples: file_explorer](https://github.com/qPCR4vir/nana-demo/blob/master/file_explorer.cpp)
 ![Examples: file_explorer](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/file_explorer.png)
+
+[Nana creator:](http://www.nanapro.org/en-us/thread.php?id=8c9af4ab245ec3763756805d46f3d87d&stmp=1461458572417)
