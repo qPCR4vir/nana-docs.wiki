@@ -1,4 +1,5 @@
-# see [Configuration of Third Party Libraries for Nana](https://github.com/cnjinhao/nana/wiki/Configuration-of-Third-Party-Libraries-for-Nana)
+
+# :deprecated: see [Configuration of Third Party Libraries for Nana](https://github.com/cnjinhao/nana/wiki/Configuration-of-Third-Party-Libraries-for-Nana)
 In the release of 0.2, Nana provides the support for PNG, but by defaul Nana disables the feature 
 of PNG for easy and fast configuration.
 The support for PNG is introduced to Nana C++ Library by employing [libpng](http://www.libpng.org), there are two strategies for the support:
