@@ -1,3 +1,13 @@
+### ThDyHybrid: a scientific application for DNA primer/probes calculations
+##### The project setup
+![setup](https://github.com/qPCR4vir/nana-docs/blob/master/screenshots/thdy_setup.png)
+##### The sequence explorer
+![expl](https://github.com/qPCR4vir/nana-docs/blob/master/screenshots/thdy_seq_expl.png)
+##### The find probes page
+![find](https://github.com/qPCR4vir/nana-docs/blob/master/screenshots/thdy_find_probes.png)
+##### Editing the layout of the Tm calculator
+![calc](https://github.com/qPCR4vir/nana-docs/blob/master/screenshots/thdy_edit_lay_tm_calc.png)
+
 #### See [Widgets](https://github.com/qPCR4vir/nana-docs/wiki/Widgets)
 
 #### [Example: group_nested](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/group.cpp)
