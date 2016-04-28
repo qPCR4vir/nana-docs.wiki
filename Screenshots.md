@@ -1,4 +1,4 @@
-### ThDyHybrid: a scientific application for DNA primer/probes calculations
+### [ThDyHybrid: a scientific application for DNA primer/probes calculations](https://github.com/qPCR4vir/ThDySec)
 ##### The project setup
 ![setup](https://github.com/qPCR4vir/nana-docs/blob/master/screenshots/thdy_setup.png)
 ##### The sequence explorer
