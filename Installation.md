@@ -36,35 +36,30 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
 ### - Windows
 + [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VS2015, VS2013, XP
 + [MinGW](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)  
-+ [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code::Blocks)
-+ [biicode (outdated)](https://www.biicode.com/qiangwu/nana)
++ [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code-Blocks)
 + [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 + [bakefile](https://github.com/cnjinhao/nana/tree/master/build/bakefile)
 + [CLion](https://www.jetbrains.com/clion/) [QuickStart](https://www.jetbrains.com/clion/quickstart/)(with CMake and MinGW or Cygwin)
 
 ### - Linux
 + [gcc](https://github.com/cnjinhao/nana/blob/master/build/makefile/makefile)
-+ [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code::Blocks)
-+ [biicode (outdated)](https://www.biicode.com/qiangwu/nana)
++ [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code-Blocks)
 + [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 
 ### - MacOS
 + [MacOS based on X11 through XQuartz](http://nanapro.org/en-us/thread.php?id=6e10a7cb5c7e9242b55ec1d00d02f458&stmp=1446048703913) and [pull #81](https://github.com/cnjinhao/nana/pull/81)
-+ [biicode (outdated)](https://www.biicode.com/qiangwu/nana)
 + [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 
 ## by build tools:
 + [make :construction:](https://github.com/cnjinhao/nana/tree/master/build/makefile)
 + [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt) - possible project file for CLion.
 + [bakefile :construction:](https://github.com/cnjinhao/nana/tree/master/build/bakefile)
-+ [biicode (outdated)![Build Status](https://webapi.biicode.com/v1/badges/qiangwu/qiangwu/nana/master)](https://www.biicode.com/qiangwu/nana) or [biicode (outdated)![Build Status](https://webapi.biicode.com/v1/badges/uwydoc/uwydoc/nana/master)](https://www.biicode.com/uwydoc/nana), biicode [CMakeLists.txt](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt), biicode [config] (https://github.com/cnjinhao/nana/blob/master/biicode.conf), biicode [nana-example](https://www.biicode.com/qiangwu/nana-example).
         
     - See also: [CMake vs Make](http://prateekvjoshi.com/2014/02/01/cmake-vs-make/)
 
 + Support for CI build test: 
     * [Linux on Travis: (including all demos compilation) ![TravisCI build status](https://travis-ci.org/qPCR4vir/nana.svg)](https://travis-ci.org/qPCR4vir/nana) 
     * [Windows on AppVeyor![AppVeyor uild status](https://ci.appveyor.com/api/projects/status/5j79p9fi887usv7h?svg=true)](https://ci.appveyor.com/project/qPCR4vir/nana) 
-    * [biicode:![Build Status](https://webapi.biicode.com/v1/badges/qiangwu/qiangwu/nana-example/master)](https://www.biicode.com/qiangwu/nana-example) 
 
         - What is [biicode?](http://docs.biicode.com/c++.html) {biicode [is a Python program :octocat:  ](https://github.com/biicode/biicode)}
         - What is [Travis?](https://docs.travis-ci.com/user/languages/cpp), First [time?](https://travis-ci.org/getting_started)
@@ -85,5 +80,5 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
 ## by IDE:
 + [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VS2015, VS2013, XP, [CLang](http://blogs.msdn.com/b/vcblog/archive/2015/12/04/introducing-clang-with-microsoft-codegen-in-vs-2015-update-1.aspx) [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 + [CLion](https://www.jetbrains.com/clion/), [QuickStart](https://www.jetbrains.com/clion/quickstart/), [FAQ](http://blog.jetbrains.com/clion/2014/09/clion-answers-frequently-asked-questions/), (with CMake and GCC/G++ or Clang on OS X and Linux, MinGW 3.*, [MinGW-w64 3.* - 4.*](https://dev.my-gate.net/2014/09/15/how-to-use-mingw-w64-with-clion/) or Cygwin 1.7.32 - 2.* on Windows)
-+ [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code::Blocks)
++ [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code-Blocks)
 + [Eclipse](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)
