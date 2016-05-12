@@ -1,3 +1,5 @@
+### See: [An Introduction to Nana C++ Library, by Jinhao](http://nanapro.org/en-us/blog/2016/05/an-introduction-to-nana-c-library/)
+
 #### Hello Nana  
 This chapter shows how to create an small graphical user interface (GUI) application using the Nana C++ Library. 
 
