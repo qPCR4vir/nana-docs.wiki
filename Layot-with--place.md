@@ -153,8 +153,8 @@ The field is divided a 3 X 2 grid. For 3x3:
     std::vector<std::shared_ptr<button>> btns;
     for(auto i = 0; i < 9; ++i) {
        btns.emplace_back(new button(fm));
-       btns.back()->caption(L"Button");
-       plc.field("abc")<<btns.back()->handle();
+       btns.back()->caption("Button");
+       plc["abc"]<<btns.back()->handle();
     }
 ```
 ![Place Grid](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_grid.png)  
@@ -290,11 +290,11 @@ Let's start programming: [:octocat:](https://github.com/qPCR4vir/nana-demo/blob/
         form fm;
         textbox usr  {fm},   
                 pswd {fm};
-        button  login {fm, STR("Login")}, 
-                cancel{fm, STR("Cancel")};
+        button  login {fm, "Login"}, 
+                cancel{fm, "Cancel"};
 
-        usr .tip_string(STR("User:")    ).multi_lines(false);
-        pswd.tip_string(STR("Password:")).multi_lines(false).mask('*');
+        usr .tip_string("User:"    ).multi_lines(false);
+        pswd.tip_string("Password:").multi_lines(false).mask('*');
 
                 // Define a place for the form.
         place plc {fm};
@@ -307,7 +307,7 @@ Let's start programming: [:octocat:](https://github.com/qPCR4vir/nana-demo/blob/
         //The field textboxs is vertical, it automatically adjusts the widgets' top and height. 
         plc.field("textboxs")<< usr  << pswd ;
 
-        plc.field("buttons") <<login << cancel;
+        plc["buttons"] <<login << cancel;
 
         //Finially, the widgets should be collocated.
         //Do not miss this line, otherwise the widgets are not collocated
