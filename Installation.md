@@ -1,8 +1,8 @@
 Basically, you copy the source code of nana (which is a tiny - 0.6 MB - .zip file) and tell your build system where it is. 
 # General instructions:  [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm )
 ## Get Nana
-+ [Sourceforge:  download ](https://sourceforge.net/projects/nanapro/) and unzip:
 + [GitHub: download  and unzip, clone or fork :octocat:](https://github.com/cnjinhao/nana)  
++ [Sourceforge:  download ](https://sourceforge.net/projects/nanapro/) and unzip:
 
 You have to compile the library (configure and build to generate the binary libs) before you can link it to your projects. This can be made with tool for build automation or from an IDE.
 These are the general steps to install the library:
