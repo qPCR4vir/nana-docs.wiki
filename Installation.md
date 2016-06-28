@@ -4,7 +4,7 @@ Basically, you copy the source code of nana (which is a tiny - 0.6 MB - .zip fil
 + [Sourceforge:  download ](https://sourceforge.net/projects/nanapro/) and unzip:
 + [GitHub: download  and unzip, clone or fork :octocat:](https://github.com/cnjinhao/nana)  
 
-You have to install the library (configure and build to generate the binary libs) before you can link it to your projects. This can be made with tool for build automation or from an IDE.
+You have to compile the library (configure and build to generate the binary libs) before you can link it to your projects. This can be made with tool for build automation or from an IDE.
 These are the general steps to install the library:
 ## Installing
 
@@ -12,7 +12,6 @@ These are the general steps to install the library:
 + *NanaPath*: The path where Nana's files are located.
 + *IDEName*: The name of a certain Integrated Development Environments. Such as vc2015.
 + *NanaStatic*: The generated Nana static linkage file. Ex: a `*.lib` or a `*.a` file.
-+ *BoostPath*: The path where Boost C++ Libraries are located.
 
 #### Step One:
 Start the IDE you use, set C++ include path and library path.
@@ -22,11 +21,11 @@ Start the IDE you use, set C++ include path and library path.
 #### Step Two:
 Create a static linkage library solution within a IDE/build system you use, and add all the files 
 which are placed in *NanaPath*/source and in all its sub directories to the project. 
-Then compile the solution and you will get a static linkage file *NanaStatic* in the path *NanaPath*/build/bin/IDEName.
+Then compile the solution and you will get a static linkage file *NanaStatic* in a path similar to *NanaPath*/build/bin/IDEName.
 
 #### Step Three:
-Write a program and use Nana to create a GUI, and compile it with the *NanaStatic* file linked. 
-Make sure that enable the compiler for supports of RTTI, MultiThreading and exception.
+Write a program that use Nana to create a GUI, and compile it with the *NanaStatic* file linked. 
+Make sure to enable the compiler supports for RTTI, MultiThreading and exception.
 
 
 # Specific instructions: 
@@ -35,24 +34,24 @@ Make sure that enable the compiler for supports of RTTI, MultiThreading and exce
 
 ### - Windows
 + [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VS2015, VS2013, XP
++ [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 + [MinGW](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)  
 + [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code-Blocks)
-+ [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 + [bakefile](https://github.com/cnjinhao/nana/tree/master/build/bakefile)
 + [CLion](https://www.jetbrains.com/clion/) [QuickStart](https://www.jetbrains.com/clion/quickstart/)(with CMake and MinGW or Cygwin)
 
 ### - Linux
++ [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 + [gcc](https://github.com/cnjinhao/nana/blob/master/build/makefile/makefile)
 + [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code-Blocks)
-+ [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 
 ### - MacOS
 + [MacOS based on X11 through XQuartz](http://nanapro.org/en-us/thread.php?id=6e10a7cb5c7e9242b55ec1d00d02f458&stmp=1446048703913) and [pull #81](https://github.com/cnjinhao/nana/pull/81)
 + [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 
 ## by build tools:
-+ [make :construction:](https://github.com/cnjinhao/nana/tree/master/build/makefile)
 + [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt) - possible project file for CLion.
++ [make :construction:](https://github.com/cnjinhao/nana/tree/master/build/makefile)
 + [bakefile :construction:](https://github.com/cnjinhao/nana/tree/master/build/bakefile)
         
     - See also: [CMake vs Make](http://prateekvjoshi.com/2014/02/01/cmake-vs-make/)
