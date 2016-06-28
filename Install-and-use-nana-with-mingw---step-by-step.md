@@ -6,21 +6,22 @@ Make sure you have the following already installed:
 * an IDE or code editor of your choice
 
 ###compiling nana step by stept - gui version###
-1. go to your mingw folder and start "open_distro_window.bat". A Terminal window should occure.
+1. go to your mingw folder and start "`open_distro_window.bat`". A Terminal window should occure.
 2. go to the folder you want nana inserted to
 3. type "git clone https://github.com/cnjinhao/nana.git"
 4. go into nana's new folder ("cd nana")
-5. download the hotfix branch via "git checkout -t origin/hotfix-1.3" (optional step)
+5. download the current hotfix branch via "`git checkout -t origin/hotfix-1.3`" (optional step)
 6. start cmake (gui version)
-7. chose where the source code is (its the new created nana folder, git created it for you)
+7. chose where the source code is (its the newly created `nana `folder: git created it for you)
 8. chose a folder where you want the compilat at (button "browse build")
 9. click "generate"
 10. as of now, on my machines I need to reload the cache files, do this via "Menu-->File-->Reload Cache"
-11. In the Main Area, go to the NANA entry and uncheck "NANA_ENABLE_PNG" and "NANA_LIBPNG" as needed
+11. In the Main Area, go to the NANA entry and uncheck "NANA_ENABLE_PNG" and "NANA_LIBPNG" as needed. Select where you want nana to be installed.
 12. click generate
 13. close cmake
 14. in the terminal window (opened with step 1) go to the folder you have chosen for the build folder
-15. type "make" to create the library
+15. type `"make"` to create the library
+16. type `"make install"` to create in the directory you selected to install nana (by default `CMAKE_INSTALL_PREFIX`) two directories: `lib `with the compiled library, and `include `with a copy of the nana headers
 
 after ~2mins of compilation you should have gotten a debug build of nana without errors.
 
@@ -34,10 +35,17 @@ just download nana like in the gui version step 1 - 5.
 - type "cmake <your nana location> -G "MinGW Makefiles" (on my pc its `cmake m:\nana -G "MinGW Makefiles"`) from that directory
 - cmake will now create your makefiles for you
 - type "make", to start the compilation
+- type "make install" to make a clean copy of the compiled nana.
 
 again, after ~2 mins the compilation should be finnished.
 
 if cmake complains, that "CMAKE_MAKE_PROGRAM is not set.", pls make sure, your mingw/bin folder is set in the path environment variable. If it is and cmake still complains, make a copy of your "make.exe" in its folder and rename this file to "mingw32-make.exe" (reference: http://stackoverflow.com/questions/6141608/cmake-make-program-not-found).
+(or just drop there a file `make.ba`t: 
+
+      the/path/to/mingw32-make.exe 
+      the/path/to/mingw32-make.exe install
+ 
+)
 
 If you want to set build options, you can do so as follows:
 
@@ -78,5 +86,7 @@ This part is written without a special ide/code editor in mind, as it should be 
 6. add the following libraries to used libraries: `libnana.a` `libgdi32.a` `libcomdlg32.a` and `libz.a`
 7. write a little nice programm
 8. compile
+
+If you are using `cmake `for your own programs you can reuse the [CMakeLists.txt from nana-demo](https://github.com/qPCR4vir/nana-demo/blob/dev_nana_fs/CMakeLists.txt) and follow the instruction from here or from our [.tarvis.yml](https://github.com/qPCR4vir/nana-demo/blob/dev_nana_fs/.travis.yml). You can see an example of the whole process ["live" in travis](https://travis-ci.org/qPCR4vir/nana-demo/jobs/140856342)
 
 have fun with nana
