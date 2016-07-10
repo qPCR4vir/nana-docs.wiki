@@ -5,56 +5,53 @@ Most respondence to user interactions in events are finished immediately, and do
 
 Consider the following example:
 
-#include <nana/gui/wvl.hpp>
-#include <nana/system/platform.hpp>
-#include <nana/gui/widgets/button.hpp>
-#include <nana/gui/widgets/progress.hpp>
-
-class example : public nana::form
-{
-public:
-    example()
+	#include <nana/gui/wvl.hpp>
+	#include <nana/gui/widgets/button.hpp>
+	#include <nana/system/platform.hpp>
+	#include <nana/gui/widgets/progress.hpp>
+    
+    class example : public nana::form
     {
-        btn_start_.create(this->handle(), nana::rectangle(10, 10, 100, 20));
-        btn_start_.caption("Start");
-        btn_start_.events().click([this]() {_m_start(); });
-        //btn_start_.events().click([this](const nana::arg_click& ei) {_m_start(ei); });
-        //    btn_start_.events().click(&example::_m_start);
-        btn_cancel_.create(this->handle(), nana::rectangle(120, 10, 100, 20));
-        btn_cancel_.caption("Cancel");
-        
-        btn_cancel_.events().click([this]() { _m_cancel(); });
-       // btn_cancel_.events().click(*this, &example::_m_cancel);
-        prog_.create(this->handle(), nana::rectangle(10, 40, 280, 20));
-    }
-private:
-    void _m_start()
-    {
-        working_ = true;
-        btn_start_.enabled(false);
-        prog_.amount(100);
-        for (int i = 0; i < 100 && working_; ++i)
+    public:
+        example()
         {
-            nana::system::sleep(1000); //a long-running simulation
-            prog_.value(i + 1);
+            btn_start_.create(this->handle(), nana::rectangle(10, 10, 100, 20));
+            btn_start_.caption("Start");
+            btn_start_.events().click([this]() {_m_start(); });
+            btn_cancel_.create(this->handle(), nana::rectangle(120, 10, 100, 20));
+            btn_cancel_.caption("Cancel");
+        
+            btn_cancel_.events().click([this]() { _m_cancel(); });
+            prog_.create(this->handle(), nana::rectangle(10, 40, 280, 20));
         }
-        btn_start_.enabled(true);
+    private:
+        void _m_start()
+        {
+            working_ = true;
+            btn_start_.enabled(false);
+            prog_.amount(100);
+            for (int i = 0; i < 100 && working_; ++i)
+            {
+                nana::system::sleep(1000); //a long-running simulation
+                prog_.value(i + 1);
+            }
+            btn_start_.enabled(true);
+        }
+        void _m_cancel() { working_ = false; }
+    
+        bool            working_;
+        nana::button    btn_start_;
+        nana::button    btn_cancel_;
+        nana::progress  prog_;
+    };
+    
+    int main()
+    {
+        example ex;
+        ex.show();
+        nana::exec();
+        return 0;
     }
-    void _m_cancel() { working_ = false; }
-
-    bool            working_;
-    nana::button    btn_start_;
-    nana::button    btn_cancel_;
-    nana::progress  prog_;
-};
-
-int main()
-{
-    example ex;
-    ex.show();
-    nana::exec();
-    return 0;
-}
 
 This simple application simulates a long-running operation, and designed a button for start 
 and a button for cancel the work. However, it is not difficult to imagine, `_m_start()` spends 
@@ -63,11 +60,12 @@ The "Cancel" button does not work until the work is finish, only thing you can d
 
 ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/long-running.jpg)
 
-Usually, the answer to handle the long-running operation in a separate thread, leaving the UI thread free to respond to user interface. When the long-running opertion is complete, it can report its result back to the UI thread for display.
+Usually, the answer to handle the long-running operation in a separate thread, leaving the UI thread free to respond to user interface. When the long-running operation is complete, it can report its result back to the UI thread for display.
 
 Consider the following solution:
 
-	#include <nana/gui/wvl.hpp>
+	#include <nana/system/platform.hpp>
+        #include <nana/gui/wvl.hpp>
 	#include <nana/gui/widgets/button.hpp>
 	#include <nana/gui/widgets/progressbar.hpp>
 	#include <nana/threads/pool.hpp>
@@ -76,14 +74,14 @@ Consider the following solution:
 	 public:
 		example()
 		{
-			btn_start_.create(*this, 10, 10, 100, 20);
-			btn_start_.caption(STR("Start"));
+			btn_start_.create(this->handle(), nana::rectangle(10, 10, 100, 20));
+			btn_start_.caption("Start");
 			btn_start_.events().click(nana::threads::pool_push(pool_, *this, &example::_m_start));
-			btn_cancel_.create(*this, 120, 10, 100, 20);
+			btn_cancel_.create(this->handle(), nana::rectangle(120, 10, 100, 20));
 			btn_cancel_.caption(STR("Cancel"));
-			btn_cancel_.events().click(*this, &example::_m_cancel);
-			prog_.create(*this, 10, 40, 280, 20);
-			this->make_event<nana::events::unload>(*this, &example::_m_cancel);
+			btn_cancel_.events().click([this]() { _m_cancel(); });
+			prog_.create(this->handle(), nana::rectangle(10, 40, 280, 20));
+			this->events().unload([this]() { _m_cancel(); });
 		}
 	 private:
 		void _m_start()
@@ -106,7 +104,7 @@ Consider the following solution:
 		volatile bool working_;
 		nana::button btn_start_;
 		nana::button btn_cancel_;
-		nana::progressbar prog_;
+		nana::progress prog_;
 		nana::threads::pool pool_;
 	};
 
