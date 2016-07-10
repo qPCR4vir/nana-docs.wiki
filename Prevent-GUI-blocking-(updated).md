@@ -118,17 +118,18 @@ Consider the following solution:
 
 ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/long-running2.jpg)
 
-The Nana C++ Library provides a threadpool class. To solute this problem, threadpool can help developer to get rid of thread managment, such as, how to create thread? how to wait for a thread finish? and so on. Compare these tow pieces of code, they are very close, but the most important difference between these tow pieces of code is `_m_start()` is dispatched to the threadpool and execute in a background thread, the UI thread is not blocking and free to accept new events.
+The Nana C++ Library provides a threadpool class. To solute this problem, threadpool can help developer to get rid of thread management, such as, how to create thread? how to wait for a thread finish? and so on. Compare these tow pieces of code, they are very close, but the most important difference between these tow pieces of code is `_m_start()` is dispatched to the threadpool and execute in a background thread, the UI thread is not blocking and free to accept new events.
 
 There is a function named pool_push, it creates a pool_pusher function object to push the `_m_start()` into threadpool. Registering the pool_pusher function object as a button event, the pool_pusher function object will be called to push the `_m_start()` as a task into threadpool while clicking on the button.
 
-In this version, the form makes an unload event also calling `_m_cancel()`, when closes the form, the application drops the rest of operations. But there is one question need to be answered, when the long-running operation is working, closing the form will closes the buttons and progressbar, and at the same time, the long-running operation is not finish synchronous, will crash the application when long-running operation calls methods of button and progressbar after closing the form? The anwser is YES, but the code above avoid the destruction of button and progressbar before the finish of `_m_start()`, the threadpool is defined following buttons and progressbar, this means the threadpool is destructed before the button and the progressbar, when destruct the threadpool, it waits until all worker thread is finish.
+In this version, the form makes an unload event also calling `_m_cancel()`, when closes the form, the application drops the rest of operations. But there is one question need to be answered, when the long-running operation is working, closing the form will closes the buttons and progress bar, and at the same time, the long-running operation is not finish synchronous, will crash the application when long-running operation calls methods of button and progress bar after closing the form? The answer is YES, but the code above avoid the destruction of button and progress bar before the finish of `_m_start()`, the threadpool is defined following buttons and progress bar, this means the threadpool is destructed before the button and the progress bar, when destruct the threadpool, it waits until all worker thread is finish.
 
 Handling a blocking operation with a background thread.
 
 A long time blocking operation is usually uncancellable and not able to get the progress of process. In this situation, application usually updates UI to indicate it is working.
 
-	#include <nana/gui/wvl.hpp>
+	#include <nana/system/platform.hpp>
+        #include <nana/gui/wvl.hpp>
 	#include <nana/gui/widgets/button.hpp>
 	#include <nana/gui/widgets/progressbar.hpp>
 	#include <nana/threads/pool.hpp>
@@ -138,13 +139,13 @@ A long time blocking operation is usually uncancellable and not able to get the 
 	 public:
 		example()
 		{
-			btn_start_.create(*this, 10, 10, 100, 20);
-			btn_start_.caption(STR("Start"));
+			btn_start_.create(this->handle(), nana::rectangle(10, 10, 100, 20));
+			btn_start_.caption("Start");
 			btn_start_.events().click(nana::threads::pool_push(pool_, *this, &example::_m_start));
 			btn_start_.events().click(nana::threads::pool_push(pool_, *this, &example::_m_ui_update));
-			prog_.create(*this, 10, 40, 280, 20);
-			prog_.style(false);
-		this->make_event<nana::events::unload>(*this, &example::_m_cancel);
+			prog_.create(this->handle(), nana::rectangle(10, 40, 280, 20));
+			//prog_.style(false); // FIX: I can't find the new way to do this.
+		        this->events().unload([this](const nana::arg_unload& ei) { _m_cancel(ei); });
 		}
 	 private:
 		void _m_start()
@@ -161,14 +162,14 @@ A long time blocking operation is usually uncancellable and not able to get the 
 				nana::system::sleep(100);
 			}
 		}
-		void _m_cancel(const nana::eventinfo& ei)
+		void _m_cancel(const nana::arg_unload& ei)
 		{
 			if(false == btn_start_.enabled())
-			ei.unload.cancel = true;
+			ei.cancel = true;
 		}
 	 private:
 		nana::button btn_start_;
-		nana::progressbar prog_;
+		nana::progress prog_;
 		nana::threads::pool pool_;
 	};
 
@@ -183,6 +184,6 @@ A long time blocking operation is usually uncancellable and not able to get the 
 ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/long-running3.jpg)
 
 
-When click on the start button, application pushs `_m_start()` and `_m_ui_update()` into threadpool. It is very easy!
+When click on the start button, application pushes `_m_start()` and `_m_ui_update()` into threadpool. It is very easy!
 
 	
