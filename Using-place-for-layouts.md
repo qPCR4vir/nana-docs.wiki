@@ -17,20 +17,20 @@ Splitter   | A splitter bar is used for adjusting the size of fields on both sid
 
 ## Div syntax
 ### Symbols and keywords
-[`<` and `>`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#-define-a-field), 
-[`|`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#splitter-bar), 
-[`%`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#splitter-bar),
-[`[` and `]`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#array), 
-[`arrange`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#arrange), 
-[`collapse`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#collapse), 
-[`gap`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#gap), 
-[`grid`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#grid-x-y), 
-[`margin`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#margin) 
-[`min` or `max`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#min-or-max), 
-[`repeated`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#repeated), 
-[`variable`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#variable), 
-[`vertical` or `vert`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#vertical-or-vert), 
-[`weight`](https://github.com/qPCR4vir/nana-docs/wiki/Layot-with--place#weight), 
+[`<` and `>`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#define-a-field), 
+[`|`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#splitter-bar), 
+[`%`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#splitter-bar),
+[`[` and `]`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#arrays), 
+[`arrange`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#arrangement), 
+[`collapse`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#collapses), 
+[`gap`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#gaps), 
+[`grid`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#grid-x-y), 
+[`margin`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#margin) 
+[`min` or `max`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#minimum-or-maximum), 
+[`repeated`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#repeated-elements), 
+[`variable`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#variables), 
+[`vertical` or `vert`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#vertical-layout), 
+[`weight`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#weight), 
 
 The div-text is used to divide a widget into various fields in order to position and resize its child widgets.
 #### Define a field
@@ -256,7 +256,7 @@ First of all, we should divide the form into fields. For the desired result, it 
 
 The div text of the red (outer) rectangle should be:
 ```
-    <><weight=80% vertical children_fields_of_red_rectangle><>
+    <><weight=80% vertical child_fields_of_red_rectangle><>
 ```
 The root field is horizontal by default, so these 3 fields are laid out horizontally. 
 The red rectangle in the middle takes 80% of the space, since we specified its weight of 80%.
@@ -264,7 +264,7 @@ As you can see, the children of the red rectangle are laid out vertically, becau
 
 The div text of the orange (middle) rectangle should be:
 ```
-    <><weight=70% vertical children_fields_of_orange_rectangle><>
+    <><weight=70% vertical child_fields_of_orange_rectangle><>
 ```
 The orange rectangle is laid out in the middle, consuming 70% of the space, and it is also vertical.
 
