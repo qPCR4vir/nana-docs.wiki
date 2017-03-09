@@ -22,4 +22,4 @@ Nana is a C++ framework with provides GUI, threads and file system API. It provi
 
 See also:  
 ## [Getting Started](https://github.com/qPCR4vir/nana-docs/wiki/Getting-Started) | [Advanced-topics](https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics) | [Documenting nana](https://github.com/qPCR4vir/nana-docs/wiki/Documenting-nana)  
- [Threading] (https://github.com/qPCR4vir/nana-docs/wiki/Threading) | [RAII](https://github.com/qPCR4vir/nana-docs/wiki/RAII) | [Cross-Platform Programming] (https://github.com/qPCR4vir/nana-docs/wiki/Cross-Platform-Programming) | [Hello World](https://github.com/qPCR4vir/nana-docs/wiki/Hello-World)  
+[Using place for layouts] (https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts) | [Threading] (https://github.com/qPCR4vir/nana-docs/wiki/Threading) | [RAII](https://github.com/qPCR4vir/nana-docs/wiki/RAII) | [Cross-Platform Programming] (https://github.com/qPCR4vir/nana-docs/wiki/Cross-Platform-Programming) | [Hello World](https://github.com/qPCR4vir/nana-docs/wiki/Hello-World)  
