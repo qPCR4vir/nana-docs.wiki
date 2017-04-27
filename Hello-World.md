@@ -1,6 +1,6 @@
 [(Original site)](https://sourceforge.net/p/nanapro/blog/2012/11/preliminary-study-of-nana-c-library/)  
 ## Hello World  
-How easy is to create a Hello World program with Nana?
+How easy is to create a Hello World program with Nana? (Please, see [current tested version](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/HelloWord.cpp) in our [nana-demo repository](https://github.com/qPCR4vir/nana-demo))
 ```cpp
 #include <nana/gui/wvl.hpp>
 #include <nana/gui/widgets/label.hpp>
@@ -9,7 +9,7 @@ int main()
 {
   using namespace nana;
   form    fm;
-  label   lb(fm, fm.size());
+  label   lb(fm, rectangle(fm.size()));
   lb.caption("Hello, World");
   fm.show(); 
   exec();
