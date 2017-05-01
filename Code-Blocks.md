@@ -7,42 +7,20 @@
    - And then, switch to the "Linker" and add "NanaPath/build/codeblocks".
 
 ### 2. Compile Nana C++ Library
-**MinGW:** The Boost C++ Library is required due to `<thread>`, `<mutex>` and `<condition_variable>` being not supported by MinGW **4.7.x**. Configure the Boost C++ Library: 
-
-1. Insert the Boost include directory to the "Settings->Compiler...->Search directories->Compiler".
-2. Append the MinGW path(e.g "C:\Program Files\CodeBlocks\MinGW\bin") to the "Path" which is one of Global Environment Variables.
-3. Open the "BoostPath/boost/thread/detail/config.hpp" header file and find the following lines:
-    ```
-   # if defined(BOOST_THREAD_PATH_WIN32) 
-   #      if defined(BOOST_MSVC) || defined(BOOST_INTEL_WIN)
-
-     and modify
-
-   # if defined(BOOST_THREAD_PATH_WIN32)
-   #      if defined(BOOST_MSVC) || defined(BOOST_INTEL_WIN) || defined(__MINGW32__) || defined(MINGW32) ||   defined(BOOST_MINGW32)
-    ```
-
-4. Compile the Boost.Thread
     
-	bjam toolset=gcc --build-type=complete --with-thread
-5. Add the Boost C++ Libraries to the Code::Blocks.
-		
-  `Settings->Compiler...->Linker Settings` add libraries in the following order.
-    ```			
-	libboost_system-mgwXX-mt-s-XXX.a
-	libboost_thread-mgwXX-mt-s-XXX.a
-	libboost_chrono-mgwXX-mt-s-XXX.a
-    ```		
-  (Wrong order may cause "undefined reference" linker errors)
+* Open the "NanaPath/build/codeblocks/nana.cbp" 
 
-6. Start to compile.
-    
-#### Open the "NanaPath/build/codeblocks/nana.cbp" and build it. 
-Don't forget 
-	
-		"-std=c++0x" or "-std=c++11" 
-	
-  when building the Nana.C++11.
+* Open "Project->Build options...->Compiler settings->Compiler flags", and enable "-std=c++11"
+
+* Add the following defines
+
+`STD_MAKE_UNIQUE_NOT_SUPPORTED`
+`_WIN32_WINNT=0x0501`
+`_WIN32_WINNT_WINXP=0x0501`
+`_WIN32_WINNT_VISTA=0x0600`
+`_WIN32_WINNT_WIN7=0x0601`
+
+ * Buid.  The library will be "NanaPath/build/codeblocks/libnana.a"
 
 ### 3. Programming with Nana C++ Library
 Create a project, then open "Project->Build options...->Compiler settings->Compiler flags", and enable "-std=c++11".
