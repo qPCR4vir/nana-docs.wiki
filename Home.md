@@ -1,8 +1,10 @@
 # Nana C++ GUI library.                
 #### [nanapro.org:books:](http://nanapro.org/) | [GitHub](https://github.com/cnjinhao/nana):octocat: | [Sourceforge](https://sourceforge.net/projects/nanapro/), [Blog](http://sourceforge.net/p/nanapro/blog/) | [Manual:books: ](http://nanapro.org/en-us/help/index.htm)
+
 :books: Link to documentation provided by [Jin Hao:octocat:](https://github.com/cnjinhao)  
 :octocat: alternative link that point to some other GitHub page.  
 :construction: Under construction
+
 ## What is Nana C++ Library [:octocat:](https://github.com/cnjinhao/nana) ? 
 
 The Nana project is aimed at providing a software framework for cross-platform GUI programming in standard and modern C++, with components, such as graphics user interface and threads, written with Object Oriented and Generic programing.  
@@ -16,10 +18,18 @@ Nana is a free/open-source library distributed under Boost Software License, whi
 Now, Nana is trying to build an active developer community to give help in using this library.
 
 ## [Installation](https://github.com/qPCR4vir/nana-docs/wiki/Installation) [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm)
+
 Is very simple. Basically you copy the source code of nana (which is tiny: 0.5 MB in zip) and tell your build system where it is. Follow the [link](https://github.com/qPCR4vir/nana-docs/wiki/Installation) for detailed information. 
+
 ## Introduction
+
 Nana is a C++ framework with provides GUI, threads and file system API. It provides many basic classes and functions for cross-platform programming. Although C++ is a powerful and syntax-agile language, in fact, many programmers don't like to do GUI in C++, because it seems to be very difficult. Some existing C++ GUI frameworks define their own rule that forced you write some stiff code that always causes some problems, such as leaving your code in a deep inheritance hierarchy, making maintenance painful. Now, the Nana C++ Library is an alternative, a pure C++ library that will guide you in doing GUI with your immense and extensive C++ knowledge/skill/idioms. It makes a great progress in doing GUI in C++.
 
 See also:  
 ## [Getting Started](https://github.com/qPCR4vir/nana-docs/wiki/Getting-Started) | [Advanced-topics](https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics) | [Documenting nana](https://github.com/qPCR4vir/nana-docs/wiki/Documenting-nana)  
-[Using place for layouts] (https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts) | [Threading] (https://github.com/qPCR4vir/nana-docs/wiki/Threading) | [RAII](https://github.com/qPCR4vir/nana-docs/wiki/RAII) | [Cross-Platform Programming] (https://github.com/qPCR4vir/nana-docs/wiki/Cross-Platform-Programming) | [Hello World](https://github.com/qPCR4vir/nana-docs/wiki/Hello-World)  
+
+[Using place for layouts](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts) | 
+[Threading](https://github.com/qPCR4vir/nana-docs/wiki/Threading) | 
+[RAII](https://github.com/qPCR4vir/nana-docs/wiki/RAII) | 
+[Cross-Platform Programming](https://github.com/qPCR4vir/nana-docs/wiki/Cross-Platform-Programming) | 
+[Hello World](https://github.com/qPCR4vir/nana-docs/wiki/Hello-World)  
