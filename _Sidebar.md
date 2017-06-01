@@ -1,10 +1,12 @@
-## [Home] (https://github.com/qPCR4vir/nana-docs/wiki) [:books:](http://nanapro.org/en-us/help/index.htm)
+## [Home](https://github.com/qPCR4vir/nana-docs/wiki) [:books:](http://nanapro.org/en-us/help/index.htm)
+
 ## [Screenshots](https://github.com/qPCR4vir/nana-docs/wiki/Screenshots)
-## [Installation] (https://github.com/qPCR4vir/nana-docs/wiki/Installation) [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm )
+
+## [Installation](https://github.com/qPCR4vir/nana-docs/wiki/Installation) [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm )
 [MinGW / cmake - step by step](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)
 
 ## [Getting Started](https://github.com/qPCR4vir/nana-docs/wiki/Getting-Started)  
-[Hello Word & Quit] (https://github.com/qPCR4vir/nana-docs/wiki/Hello-World)  
+[Hello Word & Quit](https://github.com/qPCR4vir/nana-docs/wiki/Hello-World)  
 [Creating forms](https://github.com/qPCR4vir/nana-docs/wiki/Creating-forms)  
 [Widgets](https://github.com/qPCR4vir/nana-docs/wiki/Widgets) [:books:](http://nanapro.org/en-us/help/widgets/overview.htm)   
 [Colors & schemes :construction:](https://github.com/qPCR4vir/nana-docs/wiki/Colors-and-schemes) [:books:](http://sourceforge.net/p/nanapro/blog/2015/01/tour-of-nana-10/)  
@@ -13,7 +15,7 @@
 [`msgbox`:construction:](https://github.com/qPCR4vir/nana-docs/wiki/Message-box) [:books:](http://nanapro.org/en-us/help/utilities/msgbox.htm), [`filebox`]() [:books:](http://nanapro.org/en-us/help/utilities/filebox.htm)  
 [`charset` :construction: ]() [:books:](http://nanapro.org/en-us/help/utilities/charset.htm)
 
-## [Advanced topics] (https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics)  
+## [Advanced topics](https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics)  
 [`Inputbox`:construction:](https://github.com/qPCR4vir/nana-docs/wiki/inputbox) [:books:](http://nanapro.org/en-us/help/utilities/inputbox.htm)  
 [Implement a widget](https://github.com/qPCR4vir/nana-docs/wiki/Implement-a-widget)  
 [`dragger` :construction: ]()  [:books:](http://nanapro.org/en-us/help/utilities/dragger.htm)  
