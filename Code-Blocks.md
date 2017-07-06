@@ -1,4 +1,4 @@
-( :no_entry:  ,  sorry, this is a very old version. It need to be updated. Please, if you have a successful experience, update this page)
+( Tested with v1.5.3 using codeblocks v16.01 )
 
 ### 1. Set directories
    - Click menu Settings->Compiler... to open Global compiler settings dialog. Then, select Search directories->Compiler tab.
@@ -14,11 +14,13 @@
 
 * Add the following defines
 
-`STD_MAKE_UNIQUE_NOT_SUPPORTED`
-`_WIN32_WINNT=0x0501`
-`_WIN32_WINNT_WINXP=0x0501`
-`_WIN32_WINNT_VISTA=0x0600`
-`_WIN32_WINNT_WIN7=0x0601`
+<pre>
+_enable_std_make_unique
+_WIN32_WINNT=0x0501
+_WIN32_WINNT_WINXP=0x0501
+_WIN32_WINNT_VISTA=0x0600
+_WIN32_WINNT_WIN7=0x0601
+</pre>
 
  * Buid.  The library will be "NanaPath/build/codeblocks/libnana.a"
 
