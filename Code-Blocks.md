@@ -12,6 +12,8 @@
 
 * Open "Project->Build options...->Compiler settings->Compiler flags", and enable "-std=c++11"
 
+* Open "Project->Build options...->Serch Directories->Compiler", and add $(#nana) and $(#boost)
+
 * Add the following defines
 
 <pre>
