@@ -1,22 +1,30 @@
 # [listbox :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d1/dda/classnana_1_1listbox.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/listbox.htm)  :construction:  
 
-![](https://github.com/qPCR4vir/nana-docs/blob/master/source/listbox_sec_60p.jpg)
-
+### **listbox**: 
 A rectangle with **headers** at he top and containing a list of strings from which the user can select. This widget can contain a list of **categories**, with in turn contain a list of **items**. 
 
+![](https://github.com/qPCR4vir/nana-docs/blob/master/source/listbox_sec_60p.jpg)
+
+
+
+### **category**: 
 A category is a text with can be **selected**, *checked* and **expanded** to show the items of that category. `nana::listbox` creates the category 0 by default. This is an special category, which stays hidden, not showing any text, only the associated items. The member functions without the `categ` parameter operate the items that belong to this default category. This way, if you are not interested in classifying the items in categories, you can ignore categories and work always with the default and hidden category 0.
 Any "user" defined category will have an index 1 or higher. A proxy to a category can be acces by a simple index.
 
+### **item**: 
 An item is formed by **column-fields**, each corresponding to one of the **headers**. An item can be **selected** and **checked** (both features are optional and controllable programmatically). Optionaly, each item can have attached an object of any type. This attached object is called the "value" of that item. A proxy to an item can be acces by a duplex  index. 
 
+### **cell**: 
 Each item-column-field is drawn in a "**cell**", which offers some possibilities of individual formatting, for example in correspondence to the cell content. It can also contains [inline widgets](https://github.com/cnjinhao/nana/wiki/Creating-Inline-Widgets-for-Listbox). 
 
+### **header**: 
 The user can **drag** the header to **resize** it or to **reorganize** its. By clicking on a header the item of the list get **reordered**, first up, and then down, alternatively.
 
+### **resolver**: 
 A `resolver` can be used to resolute some object of an specified type into a `listbox` item.
 
 
-
+### **sort**:
 The final user can sort the list: click the header of the column to sort the list. Click again and it will be sorted in the other direction. Like in file explorer in windows. Programmatically use the listbox function ```sort_col(col_index, reverse)```. This by default sort as normal text. For more control on the sorting we need to set first our own function. Set that function with: ```set_sort_compare(col_index, your_function)```; after that it will get called when need.
 A sort compare is used for sorting the items. It is a strict weak ordering comparer that must meet the requirement:
 
