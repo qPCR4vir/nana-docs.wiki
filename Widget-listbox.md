@@ -44,7 +44,7 @@ In a simple example we use directly the string printed in that column. This is t
 
 		listbox.set_sort_compare(0, sort_compare);
 
-The listbox supports attaching a customer's object for each item, therefore the items can be sorted by comparing these customer's object. Lets assume that most items have an object of type int attached to it:
+The `listbox `supports attaching a customer's object to each item. The items can then be sorted by comparing these customer's object. Lets assume that most items have an object of type `int` attached to it:
 
 		bool sort_compare( const nana::string&, nana::any* o1, 
 			           const nana::string&, nana::any* o2, bool reverse)
@@ -54,10 +54,11 @@ The listbox supports attaching a customer's object for each item, therefore the 
 				int * i1 = o1->get<int>();
 				int * i2 = o2->get<int>();
 				return (i1 && i2 && (reverse ? *i1 > *i2 : *i1 < *i2));
- 							;//some types may not be int.
+ 							; //some types may not be int.
 			}
 			return false;
 		}
+In this simple example you will get an exception if the type of the object attached to one of the items is not `int`. 
 
 ### color and geometrical [scheme](http://nanapro.org/en-us/documentation/page.php?u=/widgets/listbox)
 Define [many characteristics](http://qpcr4vir.github.io/nana-doxy/html/dc/d9d/structnana_1_1drawerbase_1_1listbox_1_1scheme.html) of the listbox and its components. You can acces and modify this characteristics using the function `scheme()` which `listbox `inherit from [widget](http://nanapro.org/en-us/documentation/widgets/widget_object_widget_tag.htm#).
