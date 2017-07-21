@@ -8,8 +8,8 @@ A rectangle with **headers** at he top and containing a list of strings from whi
 
 
 ### **category**: 
-A category is a text with can be **selected**, *checked* and **expanded** to show the items of that category. `nana::listbox` creates the category 0 by default. This is an special category, which stays hidden, not showing any text, only the associated items. The member functions without the `categ` parameter operate the items that belong to this default category. This way, if you are not interested in classifying the items in categories, you can ignore categories and work always with the default and hidden category 0.
-Any "user" defined category will have an index 1 or higher. A proxy to a category can be acces by a simple index.
+A category is a text which can be **selected**, *checked* and **expanded** to show the items of that category. `nana::listbox` creates the category 0 by default. This is an special category, which stays hidden, not showing any text, only the associated items. The member functions without the `categ` parameter operate the items that belong to this default category. This way, if you are not interested in classifying the items in categories, you can ignore categories and work always with the default and hidden category 0.
+Any "user" defined category will have an index 1 or higher. A proxy to a category can be acces by a simple index. The [`listbox::assoc()`](https://github.com/cnjinhao/nana/wiki/Listbox-Associative-Category) function is used to access a category through specified key,
 
 ### **item**: 
 An item is formed by **column-fields**, each corresponding to one of the **headers**. An item can be **selected** and **checked** (both features are optional and controllable programmatically). Optionaly, each item can have attached an object of any type. This attached object is called the "value" of that item. A proxy to an item can be acces by a duplex  index. 
@@ -58,6 +58,12 @@ The listbox supports attaching a customer's object for each item, therefore the 
 			}
 			return false;
 		}
+
+### color and geometrical [scheme](http://nanapro.org/en-us/documentation/page.php?u=/widgets/listbox)
+Define [many characteristics](http://qpcr4vir.github.io/nana-doxy/html/dc/d9d/structnana_1_1drawerbase_1_1listbox_1_1scheme.html) of the listbox and its components. 
+### [inline widgets](https://github.com/cnjinhao/nana/wiki/Creating-Inline-Widgets-for-Listbox)
+### [Using STL container](https://sourceforge.net/p/nanapro/blog/2016/04/preview-of-listbox-model/)
+### [Listbox associative category](https://github.com/cnjinhao/nana/wiki/Listbox-Associative-Category) 
 
 \todo doc: actualize this example listbox.at(0)...
 
