@@ -9,19 +9,21 @@ A rectangle with **headers** at he top and containing a list of strings from whi
 
 ### **category**: 
 A category is a text which can be **selected**, *checked* and **expanded** to show the items of that category. `nana::listbox` creates the category 0 by default. This is an special category, which stays hidden, not showing any text, only the associated items. The member functions without the `categ` parameter operate the items that belong to this default category. This way, if you are not interested in classifying the items in categories, you can ignore categories and work always with the default and hidden category 0.
-Any "user" defined category will have an index 1 or higher. A proxy to a category can be acces by a simple index. The [`listbox::assoc()`](https://github.com/cnjinhao/nana/wiki/Listbox-Associative-Category) function is used to access a category through specified key,
+Any "user" defined category will have an index 1 or higher. A proxy to a category ([cat_proxy](http://nanapro.org/en-us/documentation/page.php?u=/widgets/listbox-cat_proxy) [ :books:  ](http://nanapro.org/en-us/documentation/page.php?u=/widgets/listbox-cat_proxy)) can be acces by a simple index. 
+
+The [`listbox::assoc()`](https://github.com/cnjinhao/nana/wiki/Listbox-Associative-Category) function is used to access a category through specified key.
 
 ### **item**: 
-An item is formed by **column-fields**, each corresponding to one of the **headers**. An item can be **selected** and **checked** (both features are optional and controllable programmatically). Optionaly, each item can have attached an object of any type. This attached object is called the "value" of that item. A proxy to an item can be acces by a duplex  index. 
+An item is formed by **column-fields**, each corresponding to one of the **headers**. An item can be **selected** and **checked** (both features are optional and controllable programmatically). Optionaly, each item can have attached an object of any type. This attached object is called the "value" of that item. A proxy to an item ([item_proxy](http://nanapro.org/en-us/documentation/page.php?u=/widgets/listbox-item_proxy)) can be acces by a duplex index ([index_pair](http://qpcr4vir.github.io/nana-doxy/html/de/d8a/structnana_1_1drawerbase_1_1listbox_1_1index__pair.html)). 
 
 ### **cell**: 
-Each item-column-field is drawn in a "**cell**", which offers some possibilities of individual formatting, for example in correspondence to the cell content. It can also contains [inline widgets](https://github.com/cnjinhao/nana/wiki/Creating-Inline-Widgets-for-Listbox). 
+Each item-column-field is drawn in a "[**cell**](http://qpcr4vir.github.io/nana-doxy/html/d3/d01/structnana_1_1drawerbase_1_1listbox_1_1cell.html)", which offers some possibilities of individual [formatting](http://qpcr4vir.github.io/nana-doxy/html/d3/d59/structnana_1_1drawerbase_1_1listbox_1_1cell_1_1format.html), for example in correspondence to the cell content. It can also contains [inline widgets](https://github.com/cnjinhao/nana/wiki/Creating-Inline-Widgets-for-Listbox). 
 
 ### **header**: 
 The user can **drag** the header to **resize** it or to **reorganize** its. By clicking on a header the item of the list get **reordered**, first up, and then down, alternatively.
 
 ### **resolver**: 
-A `resolver` can be used to resolute some object of an specified type into a `listbox` item.
+A `resolver` can be used to resolute some object of an specified type into a `listbox` item and back.
 
 
 ### **sort**:
@@ -65,6 +67,7 @@ Define [many characteristics](http://qpcr4vir.github.io/nana-doxy/html/dc/d9d/st
 ### [inline widgets](https://github.com/cnjinhao/nana/wiki/Creating-Inline-Widgets-for-Listbox)
 ### [Using STL container](https://sourceforge.net/p/nanapro/blog/2016/04/preview-of-listbox-model/)
 ### [Listbox associative category](https://github.com/cnjinhao/nana/wiki/Listbox-Associative-Category) 
+An STL container can be attached to a category using the [template function](http://nanapro.org/en-us/documentation/page.php?u=/widgets/listbox-cat_proxy) `template<typename T> void nana::listbox::cat_proxy::append_model(const T& value);` to automaticaly ganerate the items.
 
 \todo doc: actualize this example listbox.at(0)...
 
