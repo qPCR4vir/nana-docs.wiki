@@ -68,7 +68,13 @@ Define [many characteristics](http://qpcr4vir.github.io/nana-doxy/html/dc/d9d/st
 
 
 ### [inline widgets](https://github.com/cnjinhao/nana/wiki/Creating-Inline-Widgets-for-Listbox)
+We can "attach" inline widgets to each item in the list, but we do not do that directly.
+Instead, the list itself generates a limited number of widgets and in each moment "inlines" one of those widgets to each and only to each of the visible items. In order to do that the list need to know how to create the widgets and how to "update" it for each item, as well as how the widget responds to the different possibles events, and how to update back the corresponding item. 
 
+This is achieved by attaching to one column of one of the categories of the list a "factory" of objects that implement the virtual interface [`listbox::inline_notifier_interface`](http://qpcr4vir.github.io/nana-doxy/html/d5/d56/classnana_1_1detail_1_1inline__widget__notifier__interface.html). This is where you use the [function of the listbox category](http://nanapro.org/en-us/documentation/page.php?u=/widgets/listbox-cat_proxy):
+
+    void nana::listbox::cat_proxy::inline_factory (size_type column,                    
+               pat::cloneable<pat::abstract_factory<inline_notifier_interface>> factory);
 
 ### [Using STL container](https://sourceforge.net/p/nanapro/blog/2016/04/preview-of-listbox-model/)
 
@@ -76,10 +82,11 @@ An STL container can be attached to a category using the [template function](htt
 
 ### [Listbox associative category](https://github.com/cnjinhao/nana/wiki/Listbox-Associative-Category) 
 
+### **export**:
+
+Items can be exported. In particular, the final user can select some items and export it: for example, by selecting items and then copy them to the clipboard. By pasting them to a document it will result in a tab-separated text table containing the headers and each of the selected items in the same order as visualized at the moment of copying.
+
 
 \todo doc: actualize this example listbox.at(0)...
-
-\see nana::drawerbase::listbox::cat_proxy
-\see nana::drawerbase::listbox::item_proxy
 
 \example listbox_Resolver.cpp
