@@ -1,5 +1,7 @@
 Please fill in your tested envairoment:
 
-Nana version  | branch | build |complier  | compiler version | OS | OS version | CPU  | link
---------------|--------|-----------|------------------|----|-----------|-------|----
+Nana version  | branch | build |complier  | compiler version | OS | OS version | CPU  | project
+--------------|--------|-------|----------|------------------|----|-----------|-------|----
 1.4.1        | develop| MSVS |VC++  |  2015 (v14)      | Windows | 7 pro 64  |  i5   | [nana-demo](https://github.com/qPCR4vir/nana-demo)
+1.4.1        | master| cmake|gcc |  5.2      | Windows | 7 pro 64  |  i5   | nana-demo
+1.5.3        | develop| MSVS |VC++  |  2017 (v15)      | Windows | 7 pro 64  |  i5   | [nana-demo](https://github.com/qPCR4vir/nana-demo)
