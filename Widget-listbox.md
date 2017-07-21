@@ -63,11 +63,19 @@ The `listbox `supports attaching a customer's object to each item. The items can
 In this simple example you will get an exception if the type of the object attached to one of the items is not `int`. 
 
 ### color and geometrical [scheme](http://nanapro.org/en-us/documentation/page.php?u=/widgets/listbox)
+
 Define [many characteristics](http://qpcr4vir.github.io/nana-doxy/html/dc/d9d/structnana_1_1drawerbase_1_1listbox_1_1scheme.html) of the listbox and its components. You can acces and modify this characteristics using the function `scheme()` which `listbox `inherit from [widget](http://nanapro.org/en-us/documentation/widgets/widget_object_widget_tag.htm#).
+
+
 ### [inline widgets](https://github.com/cnjinhao/nana/wiki/Creating-Inline-Widgets-for-Listbox)
+
+
 ### [Using STL container](https://sourceforge.net/p/nanapro/blog/2016/04/preview-of-listbox-model/)
+
+An STL container can be attached to a category using the [template function](http://nanapro.org/en-us/documentation/page.php?u=/widgets/listbox-cat_proxy) `template<typename T> void nana::listbox::cat_proxy::append_model(const T& value);` to automatically generate the items.
+
 ### [Listbox associative category](https://github.com/cnjinhao/nana/wiki/Listbox-Associative-Category) 
-An STL container can be attached to a category using the [template function](http://nanapro.org/en-us/documentation/page.php?u=/widgets/listbox-cat_proxy) `template<typename T> void nana::listbox::cat_proxy::append_model(const T& value);` to automaticaly ganerate the items.
+
 
 \todo doc: actualize this example listbox.at(0)...
 
