@@ -34,7 +34,7 @@ and
 
 		antisymmetry(comp(a, b) != comp(b, a) returns true)
 
-A simple example.
+In a simple example we use directly the string printed in that column. This is the default behavior.
 
 		bool sort_compare( const nana::string& s1, nana::any*, 
 				  const nana::string& s2, nana::any*, bool reverse)
@@ -44,7 +44,7 @@ A simple example.
 
 		listbox.set_sort_compare(0, sort_compare);
 
-The listbox supports attaching a customer's object for each item, therefore the items can be sorted by comparing these customer's object.
+The listbox supports attaching a customer's object for each item, therefore the items can be sorted by comparing these customer's object. Lets assume that most items have an object of type int attached to it:
 
 		bool sort_compare( const nana::string&, nana::any* o1, 
 			           const nana::string&, nana::any* o2, bool reverse)
@@ -60,7 +60,7 @@ The listbox supports attaching a customer's object for each item, therefore the 
 		}
 
 ### color and geometrical [scheme](http://nanapro.org/en-us/documentation/page.php?u=/widgets/listbox)
-Define [many characteristics](http://qpcr4vir.github.io/nana-doxy/html/dc/d9d/structnana_1_1drawerbase_1_1listbox_1_1scheme.html) of the listbox and its components. 
+Define [many characteristics](http://qpcr4vir.github.io/nana-doxy/html/dc/d9d/structnana_1_1drawerbase_1_1listbox_1_1scheme.html) of the listbox and its components. You can acces and modify this characteristics using the function `scheme()` which `listbox `inherit from [widget](http://nanapro.org/en-us/documentation/widgets/widget_object_widget_tag.htm#).
 ### [inline widgets](https://github.com/cnjinhao/nana/wiki/Creating-Inline-Widgets-for-Listbox)
 ### [Using STL container](https://sourceforge.net/p/nanapro/blog/2016/04/preview-of-listbox-model/)
 ### [Listbox associative category](https://github.com/cnjinhao/nana/wiki/Listbox-Associative-Category) 
