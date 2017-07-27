@@ -43,7 +43,7 @@ Make sure to enable the compiler supports for RTTI, MultiThreading and exception
 ### - Linux
 + [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 + [gcc](https://github.com/cnjinhao/nana/blob/master/build/makefile/makefile)
-+ [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code-Blocks)
++ [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code-Blocks-Linux)
 
 ### - MacOS
 + [MacOS based on X11 through XQuartz](http://nanapro.org/en-us/thread.php?id=6e10a7cb5c7e9242b55ec1d00d02f458&stmp=1446048703913) and [pull #81](https://github.com/cnjinhao/nana/pull/81)
