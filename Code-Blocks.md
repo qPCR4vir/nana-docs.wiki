@@ -16,11 +16,11 @@
  * Buid.  The library will be "NanaPath/build/codeblocks/libnana.a"
 
 ### 3. Programming with Nana C++ Library
-Create a project, then open "Project->Build options...->Compiler settings->Compiler flags", and enable "-std=c++11".
-Switch the tab to "Linker settings" in "Project build options", and link these static libraries in "Other linker options".
-##### Windows:
-	- lnana -lgdi32 -lcomdlg32
-##### Linux:
-	-nana -lX11 -lpthread -lrt -lXft
-	-lpng (if the support of PNG is enabled)
-	-lasound (if nana::audio::player is called)
+
+ - Create a project, then open "Project->Build options...->Compiler settings->Compiler flags", and enable "-std=c++11".
+ - Switch the tab to "Linker settings" in "Project build options", and add these libraries 
+<pre>
+	nana
+        gdi32
+        comdlg32
+</pre>
