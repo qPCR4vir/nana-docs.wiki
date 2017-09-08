@@ -11,7 +11,7 @@
 
 * Open "Project->Build options...->Compiler settings->Compiler flags", and enable "-std=c++11"
 
-* Open "Project->Build options...->Serch Directories->Compiler", and add $(#nana) and $(#boost)
+* Open "Project->Build options...->Serch Directories->Compiler", and add $(#nana) and $(#boost).  These are called global variables - the first time they are needed you will be prompted to enter the installation folders for nana and boost.
 
  * Buid.  The library will be "NanaPath/build/codeblocks/libnana.a"
 
