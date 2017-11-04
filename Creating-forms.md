@@ -26,7 +26,7 @@ As we saw in figure 3.1, the application needs a `form`, a `label` and three `bu
 9   public: 
 10    monty_hall(); 
 11  private: 
-12    void _m_pick_door  (const nana::eventinfo& ei); 
+12    void _m_pick_door  (const nana::arg_click& ei); 
 13    void _m_play       (int door); 
 14    void _m_remove_door(int exclude); 
 15  private: 
@@ -77,7 +77,7 @@ Let's implement the default constructor and three private member functions.
 35                        "One door has a new Car behind it and the other two: Goats.\n" 
 36                        "Now pick a door to win the Car."; 
 37 
-38    label_.create(*this, nana::size(400, 100)); 
+38    label_.create(*this, nana::rectangle(0,0,400, 100)); 
 39    label_.caption(text); 
 40 
 41    std::string door_name[3] = 
@@ -86,8 +86,7 @@ Let's implement the default constructor and three private member functions.
 44    { 
 45      door_[i].create(*this, nana::rectangle(50 + 110 * i, 110, 100, 24)); 
 46      door_[i].caption(door_name[i]); 
-47      door_[i].events().click(*this, 
-48                                 &monty_hall::_m_pick_door); 
+47      door_[i].events().click([this](const nana::arg_click& ei){this->_m_pick_door(ei);}); 
 49    } 
 50 } 
 ```  
@@ -236,8 +235,8 @@ int main()
 { 
 	using namespace nana; 
 	form fm; 
-	button btn(fm, 10, 10, 150, 23); 
-	btn.caption(STR("Open a new form")); 
+	button btn(fm, nana::rectangle{10, 10, 150, 23}); 
+	btn.caption("Open a new form"); 
 	btn.events().click(click); 
 	fm.show(); 
 	exec(); 
@@ -267,10 +266,10 @@ execution and wait for the user input. For example:
 #include <nana/gui/widgets/button.hpp> 
 #include <iostream> 
 
-void foo(const nana::arg_mouse& ei) 
+void foo(const nana::arg_click& ei) 
 { 
 	using namespace nana; 
-	form fm(ei.window, API::make_center(ei.window, 400, 300)); 
+	form fm(ei.window_handle, API::make_center(ei.window_handle, 400, 300)); 
 	fm.caption("I am a modal form");
 	std::cout<<"Block execution till modal form is closed"<<std::endl; 
 	API::modal_window(fm); 
@@ -284,7 +283,7 @@ int main()
 	fm.events().click(foo); 
 	fm.show(); 
 	exec(); 
-} 
+}
 ```  
 Call `nana::API::modal_window()` to enable a modal form. Only if an owner is 
 specified for the `form` initialization, will be the form enabled as modal form. The 
@@ -299,7 +298,7 @@ a `bool` member for each feature with can be included or excluded in the "aperea
 But in practical development is hard to describe the style of the appearance using the struct `nana::appearance`.
 If a form would to be defined without min/max button and sizable border, then
 
-     nana::form form(nana::rectangle(x, y, width, height), nana::appearance(false, false, false, true, false));
+     nana::form form(nana::rectangle(x, y, width, height), nana::appearance(true, true, true, true, false, false, false));
 
 This piece of code may be confusing because of the five parameter of the constructor of `nana::form`. So the library provides a helper class for making it easer.  For better readability and understandability Nana provides three templates classes to generate an appearance object:  
 `nana::appear::decorate`, `nana::appear::bald` and `nana::appear::optional`. Each provide an operator 
@@ -341,7 +340,7 @@ So, we can create a form without min/max button and sizable border like this:
        using nana::appear;
        nana::form form(nana::rectangle(x, y, width, height), decorate<taskbar>() );
 
-![Decoration `appear::decorate<>()` - generating an appearance with a border and titlebar] (https://github.com/qPCR4vir/nana-docs/blob/master/source/Decoration.jpg) 
+![Decoration `appear::decorate<>()` - generating an appearance with a border and titlebar](https://github.com/qPCR4vir/nana-docs/blob/master/source/Decoration.jpg) 
 
 The appearance created by `appear::decorate<>()` has a titlebar and borders that are draw by the platform- window manager. 
 If a window needs a minimize button, it should be:
@@ -368,7 +367,7 @@ by the template. For example template `nana::appear::decorate` receives the para
 		exec(); 
 	} 
 ```
-![Decoration with minimize button and maximize button] (minimize.jpg)
+![Decoration with minimize button and maximize button] (https://github.com/qPCR4vir/nana-docs/blob/master/source/minimize.jpg)
 
 __`The nana::appear::optional`__ is used to create a window with decoration depending on the first non-type template parameter.
 
