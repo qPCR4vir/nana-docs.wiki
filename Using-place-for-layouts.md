@@ -169,6 +169,9 @@ The field is divided into 3 X 2 grid. For 3x3:
 ```
     <grid=[3,2] collapse(0,1,3,1)>
 ```
+collapse( column index, row index, column count to merge, row count to merge). 
+The above collapse merges 3 columns and 1 row beginning from column 0 and row 1. 
+
 ![Place Grid](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_collapse.png)
 
 More than one collapse can be utilized, but overlapping collapses will be ignored:
