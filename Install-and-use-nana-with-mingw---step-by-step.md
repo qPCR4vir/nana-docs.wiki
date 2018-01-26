@@ -1,11 +1,15 @@
-###Prerequisites###
+* With [tdm-gcc.tdragon](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step/_edit#with-tdm-gcctdragon)
+* With [mingw-w64 (gcc 7.2)](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step/_edit#with-mingw-w64)
+
+## With [tdm-gcc.tdragon](http://tdm-gcc.tdragon.net/)
+### Prerequisites
 Make sure you have the following already installed:
 * git (http://git-scm.com/downloads)
 * cmake (http://www.cmake.org/download/)
 * mingw (i'm using this distro: http://tdm-gcc.tdragon.net/)
 * an IDE or code editor of your choice
 
-###compiling nana step by stept - gui version###
+### compiling nana step by stept - gui version
 1. go to your mingw folder and start "`open_distro_window.bat`". A Terminal window should occure.
 2. go to the folder you want nana inserted to
 3. type "git clone https://github.com/cnjinhao/nana.git"
@@ -28,7 +32,7 @@ after ~2mins of compilation you should have gotten a debug build of nana without
 if you want to have a release build (e.g. for shorter linking times when building your own programms) opene cmake-gui again and goto "CMAKE-->CMAKE_BUILD_TYPE" and set it to "Release".
 after this, build again (maybe change the build dir aswell so the old debug build won't get overwritten)
 
-###compiling nana step by stept - non-gui version###
+### compiling nana step by stept - non-gui version
 Surpisingly, this was very easy done.
 just download nana like in the gui version step 1 - 5.
 - create a new dir, where you want the library (as we are makeing an "out of source build") placed.
@@ -75,7 +79,7 @@ e.g. with my preference to not have PNG Support, the full commandline looks like
 
 
 
-###compiling your own application with nana step by step###
+### compiling your own application with nana step by step
 This part is written without a special ide/code editor in mind, as it should be very similar with most.
 
 1. create a new project
@@ -90,3 +94,10 @@ This part is written without a special ide/code editor in mind, as it should be 
 If you are using `cmake `for your own programs you can reuse the [CMakeLists.txt from nana-demo](https://github.com/qPCR4vir/nana-demo/blob/dev_nana_fs/CMakeLists.txt) and follow the instruction from here or from our [.tarvis.yml](https://github.com/qPCR4vir/nana-demo/blob/dev_nana_fs/.travis.yml). You can see an example of the whole process ["live" in travis](https://travis-ci.org/qPCR4vir/nana-demo/jobs/140856342)
 
 have fun with nana
+
+## With [mingw-w64](https://sourceforge.net/projects/mingw-w64/files/mingw-w64/)
+### Prerequisites
+In the previous use [mingw-w64-install.exe](https://sf.net/p/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe/download) instead of tdm-gcc.tdragon. You will probably have a more recent version of gcc. 
+
+[This](https://computingabdn.com/softech/compile-opencv-in-windows-using-mingw/) may help.
+
