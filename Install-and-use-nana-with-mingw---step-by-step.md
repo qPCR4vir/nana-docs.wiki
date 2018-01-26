@@ -99,5 +99,5 @@ have fun with nana
 ### Prerequisites
 In the previous use [MinGW-W64 Online Installer](https://sourceforge.net/projects/mingw-w64/files/mingw-w64/) instead of tdm-gcc.tdragon. You will probably have a more recent version of gcc. 
 
-[This](https://computingabdn.com/softech/compile-opencv-in-windows-using-mingw/) may help.
+[This](https://computingabdn.com/softech/compile-opencv-in-windows-using-mingw/) and [this](https://www.eclipse.org/4diac/documentation/html/installation/minGW.html) may help.
 
