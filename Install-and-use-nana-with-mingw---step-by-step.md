@@ -1,5 +1,5 @@
 * With [tdm-gcc.tdragon](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step#with-tdm-gcctdragon)
-* With [mingw-w64 (gcc 7.2)](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step/_edit#with-mingw-w64)
+* With [mingw-w64 (gcc 7.2)](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step#with-mingw-w64)
 
 ## With [tdm-gcc.tdragon](http://tdm-gcc.tdragon.net/)
 ### Prerequisites
