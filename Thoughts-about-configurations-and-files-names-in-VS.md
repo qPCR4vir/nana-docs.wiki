@@ -32,4 +32,4 @@ and which can be "consumed" if you include in your project:
 
 now you can safely select your desired configuration from the IDE whitout worries about compatibility or unnecessary recompilations most of the time...  improves to come.
 
-All of this is already included in the main [nana](https://github.com/cnjinhao/nana) VS projects , and in the example projects [nana-demo](https://github.com/qPCR4vir/nana-demo) which you can quickly copy and adapt to your onw project needs.
+All of this is already included in the main [nana](https://github.com/cnjinhao/nana) VS projects , and in the example projects [nana-demo](https://github.com/qPCR4vir/nana-demo) which you can quickly copy and adapt to your own project needs.
