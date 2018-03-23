@@ -13,7 +13,7 @@
 
 * Open "Project->Build options...->Serch Directories->Compiler", and add $(#nana) and $(#boost).  These are called global variables - the first time they are needed you will be prompted to enter the installation folders for nana and boost.
 
- * Buid.  The library will be "NanaPath/build/codeblocks/libnana.a"
+ * Build.  The library will be "NanaPath/build/codeblocks/libnana.a"
 
 ### 3. Programming with Nana C++ Library
 
