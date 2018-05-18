@@ -1,4 +1,4 @@
-( Tested with v1.5.4 using codeblocks v16.01 on Windows )
+( Tested with v1.5.6 using codeblocks v16.01 on Windows )
 
 ### 1. Set directories
    - Click menu Settings->Compiler... to open Global compiler settings dialog. Then, select Search directories->Compiler tab.
