@@ -31,6 +31,6 @@ Switch the tab to "Linker settings" in "Project build options", and link these s
 ##### Windows:
 	- lnana -lgdi32 -lcomdlg32
 ##### Linux:
-	-nana -lX11 -lpthread -lrt -lXft
+	-lnana -lX11 -lpthread -lrt -lXft
 	-lpng (if the support of PNG is enabled)
 	-lasound (if nana::audio::player is called)
