@@ -83,10 +83,10 @@ This `button_drawer` makes the constructor and the `bind_window()` member functi
 
 Nana.GUI creates a widget and tells the drawer trigger the widget through `bind_window()`.
 
-The private member functions with don't start with `_m_` are virtual functions that are defined by `nana::drawer_trigger`. 
+The private member functions not starting with `_m_` are virtual functions that are defined by `nana::drawer_trigger`. 
 These virtual functions are invoked inside the Nana.GUI. The name of some of these virtual functions starts with `mouse_` because they are used for answering to mouse operations. You need to override these functions if you want some special capacities.
 
-The private member functions with start with `_m_` are defined by the button drawer trigger. They implements the drawing of the button. As will be readily seen, when a mouse event is raised, the drawer trigger calls these member functions for drawing the widget.
+The private member functions starting with `_m_` are defined by the button drawer trigger. They implements the drawing of the button. As will be readily seen, when a mouse event is raised, the drawer trigger calls these member functions for drawing the widget.
 
 	nana::widget * widget_;
 
