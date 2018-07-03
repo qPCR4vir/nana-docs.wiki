@@ -52,10 +52,10 @@ A drawer trigger is more complicate than a window manipulator; it reacts to mous
 In this implementation of the button, the code for drawing the button is written inside the drawer trigger 
 directly. Now, let's dip into the definition of the drawer trigger.
 
-A drawer trigger must be inherited from `std::drawer_trigger`.
+A drawer trigger must be inherited from `nana::drawer_trigger`.
 
 	using namespace nana;
-	class button_drawer: public nana::drawer_trigger<cagetory::widget_tag>
+	class button_drawer: public nana::drawer_trigger
 	{public:
 		button_drawer ();
 		void bind_window(nana::widget & widget);
