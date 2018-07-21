@@ -32,7 +32,7 @@ Line 9 passes the control of the application to Nana. At this point, the program
 ![Figure 1.1 Hello Nana](https://github.com/qPCR4vir/nana-docs/blob/master/source/HelloNana.jpg)
 
 Now, you could want to build the program on your own machine. But firstly you should have Nana C++ Library 
-configured in your system. A method to install nana is explained in [Installation] (https://github.com/qPCR4vir/nana-docs/wiki/Installation) [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm ). 
+configured in your system. A method to install nana is explained in [Installation](https://github.com/qPCR4vir/nana-docs/wiki/Installation) [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm ). 
 
 #### Responding An Event  
 The second example shows how to respond a user action. To receive a user action, an event 
