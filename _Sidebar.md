@@ -6,7 +6,7 @@
 [MinGW / cmake - step by step](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)
 
 ## [Getting Started](https://github.com/qPCR4vir/nana-docs/wiki/Getting-Started)  
-[Hello Word & Quit](https://github.com/qPCR4vir/nana-docs/wiki/Hello-World)  
+[Hello World & Quit](https://github.com/qPCR4vir/nana-docs/wiki/Hello-World)  
 [Creating forms](https://github.com/qPCR4vir/nana-docs/wiki/Creating-forms)  
 [Widgets](https://github.com/qPCR4vir/nana-docs/wiki/Widgets) [:books:](http://nanapro.org/en-us/help/widgets/overview.htm)   
 [Colors & schemes :construction:](https://github.com/qPCR4vir/nana-docs/wiki/Colors-and-schemes) [:books:](http://sourceforge.net/p/nanapro/blog/2015/01/tour-of-nana-10/)  
