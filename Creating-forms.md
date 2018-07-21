@@ -15,15 +15,15 @@ Our first example is a [Monty Hall Problem](https://github.com/qPCR4vir/nana-dem
 Let's start creating this application. First we are going to design the architecture of the application. 
 As we saw in figure 3.1, the application needs a `form`, a `label` and three `button`s. 
 ```cpp
-1 #include <nana/gui/wvl.hpp> 
-2 #include <nana/gui/widgets/label.hpp> 
-3 #include <nana/gui/widgets/button.hpp> 
-4 #include <nana/system/platform.hpp> 
-5 class monty_hall 
-6       : public nana::form 
-7 { 
-8     enum state_t{state_begin, state_picked, state_over}; 
-9   public: 
+ 1 #include <nana/gui/wvl.hpp> 
+ 2 #include <nana/gui/widgets/label.hpp> 
+ 3 #include <nana/gui/widgets/button.hpp> 
+ 4 #include <nana/system/platform.hpp> 
+ 5 class monty_hall 
+ 6       : public nana::form 
+ 7 { 
+ 8     enum state_t{state_begin, state_picked, state_over}; 
+ 9   public: 
 10    monty_hall(); 
 11  private: 
 12    void _m_pick_door  (const nana::arg_click& ei); 
