@@ -13,7 +13,7 @@ Sometimes, the application should ask user for a decision, for example, ask user
 	void when_exit(const nana::arg_unload& ei)
 	{
 		nana::msgbox m(ei.window, "msgbox example", nana::msgbox::yes_no);
-		m.icon(m.icon_question;
+		m.icon(m.icon_question);
 		m << "Are you sure you want to exit the game?");
 		ei.unload.cancel = (m() != m.pick_yes);
 	}
