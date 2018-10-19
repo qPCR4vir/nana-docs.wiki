@@ -121,7 +121,7 @@ Consider the following solution:
 
 ![](https://github.com/qPCR4vir/nana-docs/blob/master/source/long-running2.jpg)
 
-The Nana C++ Library provides a threadpool class. To solute this problem, threadpool can help developer to get rid of thread managment, such as, how to create thread? how to wait for a thread finish? and so on. Compare these tow pieces of code, they are very close, but the most important difference between these tow pieces of code is `_m_start()` is dispatched to the threadpool and execute in a background thread, the UI thread is not blocking and free to accept new events.
+The Nana C++ Library provides a threadpool class. To solve this problem, threadpool can be used to help the developer get rid of thread management, such as: thread creation, waiting for a thread to finish, and so on. Compare these two pieces of code, they are very similar, but the most important difference between these two pieces of code is `_m_start()` is dispatched to the threadpool and executed in a background thread. The UI thread is not blocking, so it is free to accept new events.
 
 There is a function named pool_push, it creates a pool_pusher function object to push the `_m_start()` into threadpool. Registering the pool_pusher function object as a button event, the pool_pusher function object will be called to push the `_m_start()` as a task into threadpool while clicking on the button.
 
