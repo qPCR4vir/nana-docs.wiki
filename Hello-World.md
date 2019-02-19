@@ -77,7 +77,7 @@ Additionally, Nana would make code flexible with `std::bind` in C++11.
 ## Quit  
 This lesson is indented to get you started programming with Nana.GUI. Let's read the simple [HelloWorld code](https://github.com/qPCR4vir/nana-demo/blob/master/Examples/HelloWord-Quit.cpp). 
 ```cpp
-#include<nana/gui/wvl.hpp>
+#include <nana/gui/wvl.hpp>
 #include <nana/gui/widgets/button.hpp>
 
 int main()
@@ -145,26 +145,23 @@ function on `click` event.
 
 	form.show();
 
-A form widget is never visible when you create it. You must call show() to make it visible. 
+A form widget is never visible when you create it. You must call `show()` to make it visible. 
 
 	::nana::exec();
 
-This is where the main() passes the control to Nana.GUI, and exec() will return when the 
-application exists. In exec(), Nana.GUI processes the message loop and passes every event 
+This is where the `main()` passes the control to Nana.GUI, and `exec()` will return when the 
+application exists. In `exec()`, Nana.GUI processes the message loop and passes every event 
 on to the appropriate widgets. 
 
 	}
 
 	btn.events().click(nana::API::exit);
 
-What is nana::API::exit? This is an API provided by Nana.GUI. Its prototype is
-void exit(). If exit() is called, Nana.GUI destroy all the windows you've created and 
-the exec() will return. Member event().click() has a template argument. The argument can be a
-function or a functor with a  `const nana::arg_mouse&` parameter or not. 
+What is `nana::API::exit`? This is an API provided by Nana.GUI. Its prototype is
+`void exit()`. If `exit()` is called, Nana.GUI destroy all the windows you've created and 
+the `exec()` will return. Member `event().click()` has a template argument. The argument can be a
+function or a functor with a `const nana::arg_mouse&` parameter or not. 
 
-Is it right to invoke exit() in an event callback? 
+Is it right to invoke `exit()` in an event callback?
 
 It is right because Nana.GUI guarantees a program correctness even when an invalid GUI objects handle is accesses .
-
-
-
