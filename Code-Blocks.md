@@ -23,4 +23,5 @@
 	nana
         gdi32
         comdlg32
+        stdc++fs
 </pre>
