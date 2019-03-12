@@ -1,11 +1,15 @@
 ( Tested with v1.7.0 using codeblocks v17.12 on Windows )
 
-### 1. Set directories
+### 1. Upgrade the compiler used by Code::Blocks.  
+
+The bundled compiler with C::B v17.12 is badly out of date and nana will not build successfully.  I use MSYS2 ( http://www.msys2.org/ ) but reportedly nuwen MinGW ( https://nuwen.net/mingw.html ) also works and it looks to be an easier installation.
+
+### 2. Set directories
    - Click menu Settings->Compiler... to open Global compiler settings dialog. Then, select Search directories->Compiler tab.
    - Add "NanaPath/include".
    - And then, switch to the "Linker" and add "NanaPath/build/codeblocks".
 
-### 2. Compile Nana C++ Library
+### 3. Compile Nana C++ Library
     
 * Open the "NanaPath/build/codeblocks/nana.cbp" 
 
@@ -15,7 +19,7 @@
 
  * Build.  The library will be "NanaPath/build/codeblocks/libnana.a"
 
-### 3. Programming with Nana C++ Library
+### 4. Programming with Nana C++ Library
 
  - Create a project, then open "Project->Build options...->Compiler settings->Compiler flags", and enable "-std=c++11".
  - Switch the tab to "Linker settings" in "Project build options", and add these libraries 
