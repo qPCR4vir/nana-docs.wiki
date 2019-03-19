@@ -1,3 +1,5 @@
+
+# --> Please read: [Troubleshooting-MinGW](https://github.com/cnjinhao/nana/wiki/Troubleshooting-MinGW)
 * With [tdm-gcc.tdragon (GCC 5.1.0)](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step#with-tdm-gcctdragon)
 * With [mingw-w64 (gcc 7.2)](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step#with-mingw-w64)
 
