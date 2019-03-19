@@ -4,7 +4,7 @@
 
 
 ### Alternativelly:   
-[This page can be outdated. Please visit the original :books:](http://nanapro.org/en-us/help/instl_lib_doc.htm).
+This page can be outdated. Please help keep it updated.
 
 1. Set directories   
     Set the Include Path *NanaPath*/include and the Library Path *NanaPath*/build/bin/IDEName and *NanaPath*/extrlib.   
