@@ -59,7 +59,7 @@ Make sure to enable the compiler supports for RTTI, MultiThreading and exception
     * [Linux on Travis: (including all demos compilation) ![TravisCI build status](https://travis-ci.org/qPCR4vir/nana.svg)](https://travis-ci.org/qPCR4vir/nana) 
     * [Windows on AppVeyor![AppVeyor uild status](https://ci.appveyor.com/api/projects/status/5j79p9fi887usv7h?svg=true)](https://ci.appveyor.com/project/qPCR4vir/nana) 
 
-        - What is [Conan?](https://conan.io/index.html) {Conan [is a Python program :octocat:  ](https://github.com/conan-io/conan)}
+        - What is [Conan?](https://conan.io/index.html) {Conan [is a Python program :octocat:  ](https://github.com/conan-io/conan)} [Nana-Conan](https://github.com/jacmoe/conan-nana)
         - What is [Travis?](https://docs.travis-ci.com/user/languages/cpp), First [time?](https://travis-ci.org/getting_started)
         - What is [AppVeyor?](http://www.appveyor.com/docs)
         - What is [Make?](https://www.gnu.org/software/make/){GNU Make [is a c program ](http://git.savannah.gnu.org/cgit/make.git/tree/), here the [Makefile Conventions](https://www.gnu.org/prep/standards/html_node/Makefile-Conventions.html#Makefile-Conventions)}
