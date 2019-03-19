@@ -1,22 +1,22 @@
-Basically, you copy the source code of nana (which is a tiny - 0.6 MB - .zip file) and tell your build system where it is. 
+Basically, you copy the source code of nana (which is a tiny - 0.7 MB - .zip file) and tell your build system where it is. 
 # General instructions:  [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm )
 ## Get Nana
-+ [GitHub: download  and unzip, clone or fork :octocat:](https://github.com/cnjinhao/nana)  
++ [GitHub: fork :octocat:, clone or download and unzip](https://github.com/cnjinhao/nana) (but recommended: from the latest hotfix branch)  
 + [Sourceforge:  download ](https://sourceforge.net/projects/nanapro/) and unzip:
 
-You have to compile the library (configure and build to generate the binary libs) before you can link it to your projects. This can be made with tool for build automation or from an IDE.
+You have to compile the library (configure and build to generate the binary libs) before you can link it to your projects. This can be made with tools for build-automation or from an IDE. Cmake may help to create the files for those build systems.
 These are the general steps to install the library:
 ## Installing
 
 #### Some terms for this instruction:
 + *NanaPath*: The path where Nana's files are located.
-+ *IDEName*: The name of a certain Integrated Development Environments. Such as vc2015.
-+ *NanaStatic*: The generated Nana static linkage file. Ex: a `*.lib` or a `*.a` file.
++ *IDEName*: The name of a certain Integrated Development Environments. Such as vc2017.
++ *NanaStatic*: The generated Nana static linkage file. Example: a `*.lib` or a `*.a` file.
 
 #### Step One:
 Start the IDE you use, set C++ include path and library path.
 + Include Path: *NanaPath*/include
-+ Library Path: [*NanaPath*/extrlib (Configuration of Third Party Libraries for Nana)](https://github.com/cnjinhao/nana/wiki/Configuration-of-Third-Party-Libraries-for-Nana) , *NanaPath*/build/bin/IDEName (to save the nana lib).
++ Library Path: [*NanaPath*/extrlib (Configuration of optional Third Party Libraries for Nana)](https://github.com/cnjinhao/nana/wiki/Configuration-of-Third-Party-Libraries-for-Nana) , *NanaPath*/build/bin/IDEName (to save the nana lib).
 
 #### Step Two:
 Create a static linkage library solution within a IDE/build system you use, and add all the files 
@@ -33,11 +33,10 @@ Make sure to enable the compiler supports for RTTI, MultiThreading and exception
 ## by OS:
 
 ### - Windows
-+ [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VS2015, VS2013, XP
++ [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VS2019, VS2017, XP
 + [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 + [MinGW](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)  
 + [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code-Blocks)
-+ [bakefile](https://github.com/cnjinhao/nana/tree/master/build/bakefile)
 + [CLion](https://www.jetbrains.com/clion/) [QuickStart](https://www.jetbrains.com/clion/quickstart/)(with CMake and MinGW or Cygwin)
 
 ### - Linux
@@ -50,7 +49,7 @@ Make sure to enable the compiler supports for RTTI, MultiThreading and exception
 + [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 
 ## by build tools:
-+ [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt) - possible project file for CLion.
++ [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt) - possible project file for CLion and MS Visual Studio.
 + [make :construction:](https://github.com/cnjinhao/nana/tree/master/build/makefile)
 + [bakefile :construction:](https://github.com/cnjinhao/nana/tree/master/build/bakefile)
         
@@ -60,7 +59,7 @@ Make sure to enable the compiler supports for RTTI, MultiThreading and exception
     * [Linux on Travis: (including all demos compilation) ![TravisCI build status](https://travis-ci.org/qPCR4vir/nana.svg)](https://travis-ci.org/qPCR4vir/nana) 
     * [Windows on AppVeyor![AppVeyor uild status](https://ci.appveyor.com/api/projects/status/5j79p9fi887usv7h?svg=true)](https://ci.appveyor.com/project/qPCR4vir/nana) 
 
-        - What is [biicode?](http://docs.biicode.com/c++.html) {biicode [is a Python program :octocat:  ](https://github.com/biicode/biicode)}
+        - What is [Conan?](https://conan.io/index.html) {Conan [is a Python program :octocat:  ](https://github.com/conan-io/conan)}
         - What is [Travis?](https://docs.travis-ci.com/user/languages/cpp), First [time?](https://travis-ci.org/getting_started)
         - What is [AppVeyor?](http://www.appveyor.com/docs)
         - What is [Make?](https://www.gnu.org/software/make/){GNU Make [is a c program ](http://git.savannah.gnu.org/cgit/make.git/tree/), here the [Makefile Conventions](https://www.gnu.org/prep/standards/html_node/Makefile-Conventions.html#Makefile-Conventions)}
@@ -71,13 +70,13 @@ Make sure to enable the compiler supports for RTTI, MultiThreading and exception
         - [More about continuous integration services.](https://github.com/integrations/feature/code)
 
 ## by compilers:
-+ CLang:  [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
-+ [MinGW](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step), [bakefile](https://github.com/cnjinhao/nana/tree/master/build/bakefile)
-+ [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VC2015, VC2013, [bakefile](https://github.com/cnjinhao/nana/tree/master/build/bakefile)
-+ [gcc](https://github.com/cnjinhao/nana/blob/master/build/makefile/makefile)
++ [gcc](https://github.com/cnjinhao/nana/blob/master/build/makefile/makefile), [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
++ [MinGW-gcc](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step), [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
++ [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VC2019, VC2017, [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
++ CLang: [Compiling Nana with Clang 8.0](https://github.com/cnjinhao/nana/wiki/Compiling-Nana-with-Clang-8.0), using [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
 
 ## by IDE:
-+ [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VS2015, VS2013, XP, [CLang](http://blogs.msdn.com/b/vcblog/archive/2015/12/04/introducing-clang-with-microsoft-codegen-in-vs-2015-update-1.aspx) [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
-+ [CLion](https://www.jetbrains.com/clion/), [QuickStart](https://www.jetbrains.com/clion/quickstart/), [FAQ](http://blog.jetbrains.com/clion/2014/09/clion-answers-frequently-asked-questions/), (with CMake and GCC/G++ or Clang on OS X and Linux, MinGW 3.*, [MinGW-w64 3.* - 4.*](https://dev.my-gate.net/2014/09/15/how-to-use-mingw-w64-with-clion/) or Cygwin 1.7.32 - 2.* on Windows)
++ [MS Visual Studio](https://github.com/qPCR4vir/nana-docs/wiki/MS-Visual-Studio): VS2019, VS2017, XP, [CLang](http://blogs.msdn.com/b/vcblog/archive/2015/12/04/introducing-clang-with-microsoft-codegen-in-vs-2015-update-1.aspx), [CMake](https://github.com/cnjinhao/nana/blob/master/CMakeLists.txt)
++ [CLion](https://www.jetbrains.com/clion/), [QuickStart](https://www.jetbrains.com/clion/quickstart/), (with CMake and GCC/G++ or Clang on OS X and Linux, MinGW, Cygwin or VC on Windows)
 + [Code::Blocks](https://github.com/qPCR4vir/nana-docs/wiki/Code-Blocks)
 + [Eclipse](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)
