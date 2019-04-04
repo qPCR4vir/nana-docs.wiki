@@ -1,8 +1,10 @@
 # Nana C++ GUI library.                
-#### [nanapro.org:books:](http://nanapro.org/) | [GitHub](https://github.com/cnjinhao/nana):octocat: | [Sourceforge](https://sourceforge.net/projects/nanapro/), [Blog](http://sourceforge.net/p/nanapro/blog/) | [Manual:books: ](http://nanapro.org/en-us/help/index.htm)
+#### [Manual  :books: ](http://nanapro.org/en-us/documentation/) | [nanapro.org:books:](http://nanapro.org/) | [GitHub](https://github.com/cnjinhao/nana):octocat: | [Sourceforge](https://sourceforge.net/projects/nanapro/), [Blog](http://sourceforge.net/p/nanapro/blog/)
 
-:books: Link to documentation provided by [Jin Hao:octocat:](https://github.com/cnjinhao)  
+[:books: ](http://nanapro.org/en-us/documentation/) Link to documentation provided by [Jin Hao:octocat:](https://github.com/cnjinhao)  
 :octocat: alternative link that point to some other GitHub page.  
+[![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10) Doxygen generated documentation](http://qpcr4vir.github.io/nana-doxy/html/index.html)
+
 :construction: Under construction
 
 ## What is Nana C++ Library [:octocat:](https://github.com/cnjinhao/nana) ? 
