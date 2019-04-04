@@ -1,4 +1,22 @@
 # Button
 
-[Button:octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d7/dc0/classnana_1_1button.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/button.htm)  
-:construction: 
+[Doxygen description of button](http://qpcr4vir.github.io/nana-doxy/html/d7/dc0/classnana_1_1button.html)
+
+### Usage:
+
+```C++
+// Construct button to be displayed on panel
+nana::button btn( panel );
+
+// Locate button in panel
+btn.move( { topleftX, topleftY, width, height } );
+
+// show text on button
+btn.caption( "Press here" );
+
+// click event handler
+btn.events().click([&status]
+{
+     status.caption("You pressed");
+});
+```
