@@ -1,11 +1,12 @@
 ### Widget abstract base
 # Widgets  
-* [button](https://github.com/qPCR4vir/nana-docs/wiki/Widget-button)  Responds to user clicks
-* [label](https://github.com/qPCR4vir/nana-docs/wiki/Widget-label) Displays some text
-* [textbox](https://github.com/qPCR4vir/nana-docs/wiki/textbox) User enters some text
-* [checkbox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-checkbox) User toggles a boolean
+* [button](https://github.com/qPCR4vir/nana-docs/wiki/Widget-button)  Responds to user clicks.
+* [label](https://github.com/qPCR4vir/nana-docs/wiki/Widget-label) Displays some text.
+* [textbox](https://github.com/qPCR4vir/nana-docs/wiki/textbox) User enters some text.
+* [checkbox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-checkbox) User toggles a boolean.
+* [combox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-combox) User selects from drop-down list.
 
- [combox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-combox), [listbox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-listbox), [treebox](http://nanapro.org/en-us/help/widgets/treebox.htm), [categorize](http://www.nanapro.org/en-us/documentation/widgets/categorize.htm), date_chooser, group, form, nested_form, frame, menu, menubar, panel, picture, progress, radio_group, scroll, slider, [spinbox](https://github.com/qPCR4vir/nana-docs/wiki/Spinbox), tabbar,  [toolbar](https://github.com/qPCR4vir/nana-docs/wiki/Widget-toolbar)
+[listbox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-listbox), [treebox](http://nanapro.org/en-us/help/widgets/treebox.htm), [categorize](http://www.nanapro.org/en-us/documentation/widgets/categorize.htm), date_chooser, group, form, nested_form, frame, menu, menubar, panel, picture, progress, radio_group, scroll, slider, [spinbox](https://github.com/qPCR4vir/nana-docs/wiki/Spinbox), tabbar,  [toolbar](https://github.com/qPCR4vir/nana-docs/wiki/Widget-toolbar)
 
 Name | ..........................Picture............................
 -----|----------------------
