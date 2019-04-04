@@ -1,4 +1,29 @@
-:construction: [:books:](http://nanapro.org/en-us/help/widgets/textbox.htm)
+# Textbox
+
+[Doxygen description of textbox](http://qpcr4vir.github.io/nana-doxy/html/de/d10/classnana_1_1textbox.html)
+
+### Usage:
+
+```C++
+// Construct textbox to be displayed on panel
+nana::textbox txt( panel );
+
+// Locate in panel
+txt.move( { topleftX, topleftY, width, height } );
+
+// show starting text
+std::string textvalue = "Type here";
+txt.caption( textvalue );
+
+// Using the lost focus event so as to do an update only when user is actually done editing
+txt->events().mouse_leave([this]
+{
+     if( txt.caption() != textvalue ) {
+            textvalue = txt.caption();
+            status.caption("You entered "+textvalue);
+     }
+});
+```
 
 
 ## Highlight in Textbox
