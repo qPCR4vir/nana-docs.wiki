@@ -19,7 +19,7 @@ Aimed solely at GUI, Nana not pollute your executable with anything innecesary: 
 Nana is a free/open-source library distributed under Boost Software License, which is a lax, permissive non-copyleft free software license.   
 Now, Nana is trying to build an active developer community to give help in using this library.
 
-## [Installation](https://github.com/qPCR4vir/nana-docs/wiki/Installation) [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm)
+## [Installation](https://github.com/qPCR4vir/nana-docs/wiki/Installation) [:books:](http://nanapro.org/en-us/documentation/instl_lib_doc.htm)
 
 Is very simple. Basically you copy the source code of nana (which is tiny: 0.5 MB in zip) and tell your build system where it is. Follow the [link](https://github.com/qPCR4vir/nana-docs/wiki/Installation) for detailed information. 
 
