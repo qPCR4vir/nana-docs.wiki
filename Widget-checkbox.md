@@ -1,6 +1,6 @@
 # checkbox
 
-[Doxygen description of label](http://qpcr4vir.github.io/nana-doxy/html/db/dff/classnana_1_1checkbox.html)
+[Doxygen description of checkbox](http://qpcr4vir.github.io/nana-doxy/html/db/dff/classnana_1_1checkbox.html)
 
 ### Usage:
 
