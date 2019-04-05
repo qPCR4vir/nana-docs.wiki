@@ -10,7 +10,7 @@
 [Creating forms](https://github.com/qPCR4vir/nana-docs/wiki/Creating-forms)  
 [Widgets](https://github.com/qPCR4vir/nana-docs/wiki/Widgets) [:books:](http://nanapro.org/en-us/documentation/widgets/overview.htm)   
 [Colors & schemes :construction:](https://github.com/qPCR4vir/nana-docs/wiki/Colors-and-schemes) [:books:](http://sourceforge.net/p/nanapro/blog/2015/01/tour-of-nana-10/)  
-[Using place for layouts](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts) [:books:](http://nanapro.org/en-us/documentation/utilities/place.htm)[ ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-docs/nana-doxy/html/d1/d87/classnana_1_1panel.html)    
+[Using place for layouts](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts) [:books:](http://nanapro.org/en-us/documentation/utilities/place.htm)[ ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-doxy/html/dc/de3/classnana_1_1place.html)    
 [Events](https://github.com/qPCR4vir/nana-docs/wiki/Event-Handling) [:books:](http://nanapro.org/en-us/documentation/core/events.htm)  
 [`msgbox`:construction:](https://github.com/qPCR4vir/nana-docs/wiki/Message-box) [:books:](http://nanapro.org/en-us/documentation/utilities/msgbox.htm), [`filebox`]() [:books:](http://nanapro.org/en-us/documentation/utilities/filebox.htm)  
 [`charset` :construction: ]() [:books:](http://nanapro.org/en-us/documentation/utilities/charset.htm)
