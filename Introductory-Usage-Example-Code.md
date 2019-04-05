@@ -1,0 +1,3 @@
+The code in the introductory widget pages is intended to show how to do something useful with each widget.  They do not use the advanced features many of the widgets support, since they are intended to get the coder started without distraction.  However, they are coded in a scaleable style which the coder should be able to continue using to develop large and complex GUIs.  That is they do not always do what they do in the simplest possible way, but in a way that a coder will not need to unlearn to accomplish complex tasks.
+
+The event handlers use lambda functions.  Familiarity with lambda functions is essential to the use of the nana library.  Here is a [good introduction](http://www.drdobbs.com/cpp/lambdas-in-c11/240168241) to lambda functions.
