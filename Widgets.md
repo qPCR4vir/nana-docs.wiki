@@ -1,6 +1,6 @@
 # Widgets  
 
-An introduction to the widgets, with simple examples of how to code them.
+An introduction to the widgets, with code examples showing basic usage of the widgets. ( [A note about the code examples.](https://github.com/qPCR4vir/nana-docs/wiki/Introductory-Usage-Example-Code) )
 
 * [button](https://github.com/qPCR4vir/nana-docs/wiki/Widget-button)  Responds to user clicks.
 * [label](https://github.com/qPCR4vir/nana-docs/wiki/Widget-label) Displays some text.
@@ -11,7 +11,6 @@ An introduction to the widgets, with simple examples of how to code them.
 * [group](https://github.com/qPCR4vir/nana-docs/wiki/Widget-group) Display frame and title around other widgets.
 * [slider](https://github.com/qPCR4vir/nana-docs/wiki/Widget-slider) User selects value from number range.
 
-A [note](https://github.com/qPCR4vir/nana-docs/wiki/Introductory-Usage-Example-Code) about the example code.
 
 # Widgets in detail
 
