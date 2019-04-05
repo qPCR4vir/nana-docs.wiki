@@ -1,4 +1,4 @@
-The code in the introductory widget pages is intended to show how to do something useful with each widget.  The hope is that the code will be useful to someone who has never before used the particular widget **and** an experienced nana coder who has not used the widget for some time and needs to quickly insert a simple widget usage into a complex GUI.
+The code in these introductory widget pages shows how to do something minimally useful with each widget. The code is intended for someone who has never before used the particular widget **and **an experienced nana coder who has not used the widget for some time and needs to quickly insert a simple widget usage into a complex GUI.
 
 The example codes do not use the advanced features many of the widgets support, since they are intended to get the coder started without distraction.  However, they are coded in a scaleable style which the coder should be able to continue using to develop large and complex GUIs.  That is they do not always do what they do in the simplest possible way, but in a way that a coder will not need to unlearn to accomplish complex tasks.
 
