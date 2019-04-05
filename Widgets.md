@@ -9,6 +9,7 @@ An introduction to the widgets, with simple examples of how to code them.
 * [combox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-combox) User selects from drop-down list.
 * [radiobutton](https://github.com/qPCR4vir/nana-docs/wiki/Widget-radiobutton) User selects from options.
 * [group](https://github.com/qPCR4vir/nana-docs/wiki/Widget-group) Display frame and title around other widgets.
+* [slider](https://github.com/qPCR4vir/nana-docs/wiki/Widget-slider) User selects value from number range.
 
 A [note](https://github.com/qPCR4vir/nana-docs/wiki/Introductory-Usage-Example-Code) about the example code.
 
