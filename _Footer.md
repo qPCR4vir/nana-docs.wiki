@@ -1,1 +1,1 @@
-This documentation is maintained by a community of volunteers.  So be kind, clarify confusions, correct mistakes and update.
+This documentation is maintained by a volunteer community.  So be kind, clarify confusions, correct mistakes and update.
