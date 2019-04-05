@@ -12,7 +12,7 @@ class   pixel_buffer
 class   image_accessor 
 class   text_renderer 
 ```
-See also:  [`drawing`](https://github.com/qPCR4vir/nana-docs/wiki/Drawing) [:books:](http://nanapro.org/en-us/help/utilities/drawing.htm), [Display & screen :construction: ]() [:books:](http://nanapro.org/en-us/help/utilities/screen.htm)
+See also:  [`drawing`](https://github.com/qPCR4vir/nana-docs/wiki/Drawing) [:books:](http://nanapro.org/en-us/documentation/utilities/drawing.htm), [Display & screen :construction: ]() [:books:](http://nanapro.org/en-us/documentation/utilities/screen.htm)
 # Functions:
 ```cpp
 pixel_color_t *  pixel_at (pixel_color_t *p, std::size_t bytes) 

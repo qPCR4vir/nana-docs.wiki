@@ -1,5 +1,5 @@
 Basically, you copy the source code of nana (which is a tiny - 0.7 MB - .zip file) and tell your build system where it is. 
-# General instructions:  [:books:](http://nanapro.org/en-us/help/instl_lib_doc.htm )
+# General instructions:  [:books:](http://nanapro.org/en-us/documentation/instl_lib_doc.htm )
 ## Get Nana
 + [GitHub: fork :octocat:, clone or download and unzip](https://github.com/cnjinhao/nana) (but recommended: from the latest hotfix branch)  
 + [Sourceforge:  download ](https://sourceforge.net/projects/nanapro/) and unzip:

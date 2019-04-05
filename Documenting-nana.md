@@ -6,4 +6,4 @@ fork [nana-docs](https://github.com/cnjinhao/nana-docs) or [nana-docs-fork](http
 fork [nana-demo](https://github.com/qPCR4vir/nana-demo) and pull your own examples.
 3. [Nana Wiki](https://github.com/qPCR4vir/nana-docs/wiki). Simple contribute at any time !!!
 
-Please collaborate!  :[:books:](http://nanapro.org/en-us/help/index.htm)
+Please collaborate!  :[:books:](http://nanapro.org/en-us/documentation/index.htm)

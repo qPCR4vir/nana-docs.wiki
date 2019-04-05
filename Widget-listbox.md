@@ -1,4 +1,4 @@
-# [listbox :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d1/dda/classnana_1_1listbox.html),  [ :books:  ](http://nanapro.org/en-us/help/widgets/listbox.htm)  :construction:  
+# [listbox :octocat: ](http://qpcr4vir.github.io/nana-doxy/html/d1/dda/classnana_1_1listbox.html),  [ :books:  ](http://nanapro.org/en-us/documentation/widgets/listbox.htm)  :construction:  
 
 ### **listbox**: 
 A rectangle with **headers** at he top and containing a list of strings from which the user can select. This widget can contain a list of **categories**, with in turn contain a list of **items**. 
