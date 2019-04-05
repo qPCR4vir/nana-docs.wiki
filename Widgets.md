@@ -2,6 +2,7 @@
 
 An introduction to the widgets, with code examples showing basic usage of the widgets. ( [A note about the code examples.](https://github.com/qPCR4vir/nana-docs/wiki/Introductory-Usage-Example-Code) )
 
+* [base widget](http://nanapro.org/en-us/documentation/page.php?u=/widgets/widget) Stuff every widget can do.
 * [button](https://github.com/qPCR4vir/nana-docs/wiki/Widget-button)  Responds to user clicks.
 * [label](https://github.com/qPCR4vir/nana-docs/wiki/Widget-label) Displays some text.
 * [textbox](https://github.com/qPCR4vir/nana-docs/wiki/textbox) User enters some text.
