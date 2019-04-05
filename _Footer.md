@@ -1,1 +1,1 @@
-good work
+This documentation is maintained by a community of volunteers.  So be kind, clarify confusions, correct mistakes and update.
