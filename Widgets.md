@@ -7,7 +7,7 @@ An introduction to the widgets, with simple examples of how to code them.
 * [textbox](https://github.com/qPCR4vir/nana-docs/wiki/textbox) User enters some text.
 * [checkbox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-checkbox) User toggles a boolean.
 * [combox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-combox) User selects from drop-down list.
-* [radiobutton](https://github.com/qPCR4vir/nana-docs/wiki/Widget-radiobutton) User selects from aoptions
+* [radiobutton](https://github.com/qPCR4vir/nana-docs/wiki/Widget-radiobutton) User selects from options
 
 # Widgets in detail
 
