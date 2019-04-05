@@ -1,4 +1,4 @@
-# [nana::audio::player :octocat: ](http://qpcr4vir.github.io/nana-docs/nana-doxy/d3/da1/classnana_1_1audio_1_1player.html)  
+# [nana::audio::player  ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10) ](http://qpcr4vir.github.io/nana-docs/nana-doxy/d3/da1/classnana_1_1audio_1_1player.html)  
 A class for playing an audio file in WAV PCM format.  
 `player(const nana::string& audio_file)` or `bool open(const nana::string& audio_file)` set the file, wich can then be `play()` or `close()`.  
   

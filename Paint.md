@@ -3,10 +3,10 @@ How do we paint in Nana? Paint is a namespace and this are related namespaces an
 
 # Namespaces 
 
-#### [`detail`:construction: ](https://github.com/qPCR4vir/nana-docs/wiki/Paint#detail) [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d3/d2a/namespacenana_1_1paint_1_1detail.html) | [`gadget`:construction: ](https://github.com/qPCR4vir/nana-docs/wiki/Paint#gadget) [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/d0c/namespacenana_1_1paint_1_1gadget.html) | [`helper`:construction: ](https://github.com/qPCR4vir/nana-docs/wiki/Paint#helper) [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/dc/dd7/namespacenana_1_1paint_1_1helper.html)  | [`image_process`]()
+#### [`detail`:construction: ](https://github.com/qPCR4vir/nana-docs/wiki/Paint#detail) [ ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-docs/nana-doxy/d3/d2a/namespacenana_1_1paint_1_1detail.html) | [`gadget`:construction: ](https://github.com/qPCR4vir/nana-docs/wiki/Paint#gadget) [ ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/d0c/namespacenana_1_1paint_1_1gadget.html) | [`helper`:construction: ](https://github.com/qPCR4vir/nana-docs/wiki/Paint#helper) [ ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-docs/nana-doxy/dc/dd7/namespacenana_1_1paint_1_1helper.html)  | [`image_process`]()
 
 # Classes
-#### [graphics:construction:](https://github.com/qPCR4vir/nana-docs/wiki/graphics) [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d6/d47/classnana_1_1paint_1_1graphics.html)| [fonts :construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d4/d3c/classnana_1_1paint_1_1font.html) |[Image :construction: ]() [:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/de1/classnana_1_1paint_1_1image.html)
+#### [graphics:construction:](https://github.com/qPCR4vir/nana-docs/wiki/graphics) [ ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-docs/nana-doxy/d6/d47/classnana_1_1paint_1_1graphics.html)| [fonts :construction: ]() [ ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-docs/nana-doxy/d4/d3c/classnana_1_1paint_1_1font.html) |[Image :construction: ]() [ ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/de1/classnana_1_1paint_1_1image.html)
 ```cpp 
 class   pixel_buffer 
 class   image_accessor 
@@ -29,7 +29,7 @@ nana::rectangle  valid_rectangle (const nana::size &s, const nana::rectangle &r)
 
 ### `gadget`
  
-:construction:[:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/d0c/namespacenana_1_1paint_1_1gadget.html) 
+:construction:[ ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-docs/nana-doxy/d9/d0c/namespacenana_1_1paint_1_1gadget.html) 
 
 ```cpp
 void  close_16_pixels (::nana::paint::graphics &, int x, int y, unsigned style, const color &) 
@@ -39,7 +39,7 @@ void  cross (::nana::paint::graphics &, int x, int y, unsigned size, unsigned th
 ```
 
 ### `helper` 
-:construction:[:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/dc/dd7/namespacenana_1_1paint_1_1helper.html) 
+:construction:[ ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-docs/nana-doxy/dc/dd7/namespacenana_1_1paint_1_1helper.html) 
 
 ```cpp
 struct   draw_string 
@@ -50,11 +50,11 @@ template<typename F >
 void  for_each_line (const nana::char_t *str, std::size_t len, int top, F &f) 
 ```
 ### `detail`
-:construction:[:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d3/d2a/namespacenana_1_1paint_1_1detail.html) 
+:construction:[ ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-docs/nana-doxy/d3/d2a/namespacenana_1_1paint_1_1detail.html) 
 
 
 ##### Namespace `algorithms`
-:construction:[:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/de/dea/namespacenana_1_1paint_1_1detail_1_1algorithms.html) 
+:construction:[ ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-docs/nana-doxy/de/dea/namespacenana_1_1paint_1_1detail_1_1algorithms.html) 
 ##### Classes 
 ```cpp
 class   image_process_provider 

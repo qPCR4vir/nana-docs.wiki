@@ -1,4 +1,4 @@
-# [nana::screen:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d4/d02/classnana_1_1screen.html)
+# [nana::screen ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-docs/nana-doxy/d4/d02/classnana_1_1screen.html)
 <nana/gui/screen.hpp>
 The class `screen` provides some functions to get the metrics of installed monitors. 
 
@@ -11,7 +11,7 @@ A reference to a monitor can be returned `from_point(const point &in_virtual_des
 
 To apply some action or function to all disply monitors use: `for_each(std::function< void(display &)>)` 
 
-# [nana::display:octocat:](http://qpcr4vir.github.io/nana-docs/nana-doxy/d5/d8f/classnana_1_1display.html)   
+# [nana::display ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-docs/nana-doxy/d5/d8f/classnana_1_1display.html)   
 <nana/gui/screen.hpp>
 
 The class `display` is an interface to manipulate a display monitor. It can't be instantiated manually, please use class `screen` to get a display monitor.  
