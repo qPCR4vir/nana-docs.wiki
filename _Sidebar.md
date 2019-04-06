@@ -14,7 +14,6 @@
  + [Events](https://github.com/qPCR4vir/nana-docs/wiki/Event-Handling) 
 
 ## [Advanced topics](https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics)  
-[`Inputbox`:construction:](https://github.com/qPCR4vir/nana-docs/wiki/inputbox) [:books:](http://nanapro.org/en-us/documentation/utilities/inputbox.htm)  
 [Implement a widget](https://github.com/qPCR4vir/nana-docs/wiki/Implement-a-widget)  
 [`dragger` :construction: ]()  [:books:](http://nanapro.org/en-us/documentation/utilities/dragger.htm)  
 [Prevent GUI blocking](https://github.com/qPCR4vir/nana-docs/wiki/Prevent-GUI-blocking)  
