@@ -6,14 +6,12 @@
 [MinGW / cmake - step by step](https://github.com/qPCR4vir/nana-docs/wiki/Install-and-use-nana-with-mingw---step-by-step)
 
 ## [Getting Started](https://github.com/qPCR4vir/nana-docs/wiki/Getting-Started)  
-[Hello World & Quit](https://github.com/qPCR4vir/nana-docs/wiki/Hello-World)  
-[Creating forms](https://github.com/qPCR4vir/nana-docs/wiki/Creating-forms)  
-[Widgets](https://github.com/qPCR4vir/nana-docs/wiki/Widgets) [:books:](http://nanapro.org/en-us/documentation/widgets/overview.htm)   
-[Colors & schemes :construction:](https://github.com/qPCR4vir/nana-docs/wiki/Colors-and-schemes) [:books:](http://sourceforge.net/p/nanapro/blog/2015/01/tour-of-nana-10/)  
-[Using place for layouts](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts) [:books:](http://nanapro.org/en-us/documentation/utilities/place.htm)[ ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-doxy/html/dc/de3/classnana_1_1place.html)    
-[Events](https://github.com/qPCR4vir/nana-docs/wiki/Event-Handling) [:books:](http://nanapro.org/en-us/documentation/core/events.htm) [![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-doxy/html/da/db9/md__c_1__prog__ext_lib_nana-docs_source_02-_getting__started.html#event) 
-
-[`charset` :construction: ]() [:books:](http://nanapro.org/en-us/documentation/utilities/charset.htm)
+ + [Hello World & Quit](https://github.com/qPCR4vir/nana-docs/wiki/Hello-World)  
+ + [Creating forms](https://github.com/qPCR4vir/nana-docs/wiki/Creating-forms)  
+ + [Widgets](https://github.com/qPCR4vir/nana-docs/wiki/Widgets)
+ + [Colors & schemes](https://github.com/qPCR4vir/nana-docs/wiki/Colors-and-schemes)
+ + [Using place for layouts](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts) 
+ + [Events](https://github.com/qPCR4vir/nana-docs/wiki/Event-Handling) 
 
 ## [Advanced topics](https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics)  
 [`Inputbox`:construction:](https://github.com/qPCR4vir/nana-docs/wiki/inputbox) [:books:](http://nanapro.org/en-us/documentation/utilities/inputbox.htm)  
