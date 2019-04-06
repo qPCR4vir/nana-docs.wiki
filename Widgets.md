@@ -14,8 +14,7 @@ An introduction to the widgets, with code examples showing basic usage of the wi
 * [spinbox](https://github.com/qPCR4vir/nana-docs/wiki/Spinbox) User selects value from text range.
 * [filebox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-filebox) User selects file.
 * [messagebox](https://github.com/qPCR4vir/nana-docs/wiki/Message-box) Display pop-up window with message.
-
-
+* [inputbox](https://github.com/qPCR4vir/nana-docs/wiki/inputbox) User selects multiple values
 
 # Widgets in detail
 
