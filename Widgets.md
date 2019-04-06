@@ -7,15 +7,15 @@ An introduction to the widgets, with code examples showing basic usage of the wi
 * [label](https://github.com/qPCR4vir/nana-docs/wiki/Widget-label) Displays some text.
 * [textbox](https://github.com/qPCR4vir/nana-docs/wiki/textbox) User enters some text.
 * [checkbox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-checkbox) User toggles a boolean.
-* [radiobutton](https://github.com/qPCR4vir/nana-docs/wiki/Widget-radiobutton) User selects from options.
 * [group](https://github.com/qPCR4vir/nana-docs/wiki/Widget-group) Display frame and title around other widgets.
+* [radiobutton](https://github.com/qPCR4vir/nana-docs/wiki/Widget-radiobutton) User selects from displayed options.
 * [combox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-combox) User selects from drop-down list.
+* [menu](https://github.com/qPCR4vir/nana-docs/wiki/Widget-menu) User select from pop-up list.
 * [slider](https://github.com/qPCR4vir/nana-docs/wiki/Widget-slider) User selects value from graphical number range.
 * [spinbox](https://github.com/qPCR4vir/nana-docs/wiki/Spinbox) User selects value from text range.
 * [filebox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-filebox) User selects file.
 * [messagebox](https://github.com/qPCR4vir/nana-docs/wiki/Message-box) Display pop-up window with message.
 * [inputbox](https://github.com/qPCR4vir/nana-docs/wiki/inputbox) User selects multiple values
-* [menu](https://github.com/qPCR4vir/nana-docs/wiki/Widget-menu) Everyone knows what a menu is, right?
 
 # Widgets in detail
 
