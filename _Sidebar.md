@@ -13,7 +13,6 @@
 [Using place for layouts](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts) [:books:](http://nanapro.org/en-us/documentation/utilities/place.htm)[ ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-doxy/html/dc/de3/classnana_1_1place.html)    
 [Events](https://github.com/qPCR4vir/nana-docs/wiki/Event-Handling) [:books:](http://nanapro.org/en-us/documentation/core/events.htm) [![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-doxy/html/da/db9/md__c_1__prog__ext_lib_nana-docs_source_02-_getting__started.html#event) 
 
-[`msgbox`:construction:](https://github.com/qPCR4vir/nana-docs/wiki/Message-box) [:books:](http://nanapro.org/en-us/documentation/utilities/msgbox.htm)<br>  
 [`charset` :construction: ]() [:books:](http://nanapro.org/en-us/documentation/utilities/charset.htm)
 
 ## [Advanced topics](https://github.com/qPCR4vir/nana-docs/wiki/Advanced-topics)  
