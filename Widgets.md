@@ -11,8 +11,7 @@ An introduction to the widgets, with code examples showing basic usage of the wi
 * [radiobutton](https://github.com/qPCR4vir/nana-docs/wiki/Widget-radiobutton) User selects from options.
 * [group](https://github.com/qPCR4vir/nana-docs/wiki/Widget-group) Display frame and title around other widgets.
 * [slider](https://github.com/qPCR4vir/nana-docs/wiki/Widget-slider) User selects value from number range.
-
-
+* [filebox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-filebox) User selects file.
 # Widgets in detail
 
 Some more complex things that widgets can do.
