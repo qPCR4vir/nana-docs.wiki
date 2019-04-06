@@ -19,6 +19,16 @@ An introduction to the widgets, with code examples showing basic usage of the wi
 * [inputbox](https://github.com/qPCR4vir/nana-docs/wiki/inputbox) User selects multiple values
 * [scroll](https://github.com/qPCR4vir/nana-docs/wiki/Widget-scroll) Displays large panel in small window.
 
+### todo
+ * categorize
+ * datechooser
+ * form
+ * listbox
+ * progress
+ * toolbar
+ * tabbar
+ * treebox
+
 # Widgets in detail
 
 An older list of widgets.  The pictures are good for selecting the widget you need, if you are unfamiliar with their names.  Some widgets in this list have not yet been added to the introductory list. The odd little icons sprinkled about are intended to link to alternative documentation sources - I find it best to ignore them. Many of the links are broken, lead to documentation that is far too detailed for anyone but an expert, or is seriously outdated.
