@@ -16,6 +16,7 @@ An introduction to the widgets, with code examples showing basic usage of the wi
 * [filebox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-filebox) User selects file.
 * [messagebox](https://github.com/qPCR4vir/nana-docs/wiki/Message-box) Display pop-up window with message.
 * [inputbox](https://github.com/qPCR4vir/nana-docs/wiki/inputbox) User selects multiple values
+* [scroll](https://github.com/qPCR4vir/nana-docs/wiki/Widget-scroll) Displays large panel in small window.
 
 # Widgets in detail
 
