@@ -2,6 +2,7 @@
 
 An introduction to the widgets, with code examples showing basic usage of the widgets. ( [A note about the code examples.](https://github.com/qPCR4vir/nana-docs/wiki/Introductory-Usage-Example-Code) )
 
+* [form](https://github.com/qPCR4vir/nana-docs/wiki/Widget-form) The application window.
 * [base widget](http://nanapro.org/en-us/documentation/page.php?u=/widgets/widget) Stuff every widget can do.
 * [panel](https://github.com/qPCR4vir/nana-docs/wiki/Widget-panel)  Displays other widgets.
 * [button](https://github.com/qPCR4vir/nana-docs/wiki/Widget-button)  Responds to user clicks.
@@ -22,7 +23,6 @@ An introduction to the widgets, with code examples showing basic usage of the wi
 ### todo
  * categorize
  * datechooser
- * form
  * listbox
  * progress
  * toolbar
