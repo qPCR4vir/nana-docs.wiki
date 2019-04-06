@@ -30,7 +30,8 @@
 + [fonts :construction: ]() [ ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-docs/nana-doxy/html/d4/d3c/classnana_1_1paint_1_1font.html)
 + [Image: PNG & JPG](https://github.com/cnjinhao/nana/wiki/Configuration-of-Third-Party-Libraries-for-Nana) [ ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-docs/nana-doxy/html/d9/de1/classnana_1_1paint_1_1image.html) 
  
-[`API`](https://github.com/qPCR4vir/nana-docs/wiki/API) :construction:  [:books:](http://nanapro.org/en-us/documentation/utilities/drawing.htm)  
+[`API`](https://github.com/qPCR4vir/nana-docs/wiki/API) 
+
 [Internationalization](https://github.com/qPCR4vir/nana-docs/wiki/Internationalization)  
 [timer :construction: ]()  [:books:](http://nanapro.org/en-us/documentation/utilities/timer.htm)  
 [Audio player](https://github.com/qPCR4vir/nana-docs/wiki/Audio-player)  
