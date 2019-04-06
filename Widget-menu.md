@@ -32,4 +32,10 @@ int main()
     exec();
 }
 ```
+<hr>
 
+# menubar
+
+[Doxygen description of menubar](http://qpcr4vir.github.io/nana-doxy/html/d3/dc0/classnana_1_1menubar.html)
+
+Use to display a menu toolbar across top of application window.
