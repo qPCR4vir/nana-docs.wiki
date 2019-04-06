@@ -12,6 +12,8 @@ An introduction to the widgets, with code examples showing basic usage of the wi
 * [group](https://github.com/qPCR4vir/nana-docs/wiki/Widget-group) Display frame and title around other widgets.
 * [slider](https://github.com/qPCR4vir/nana-docs/wiki/Widget-slider) User selects value from number range.
 * [filebox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-filebox) User selects file.
+* [messagebox](https://github.com/qPCR4vir/nana-docs/wiki/Message-box) Display pop-up window with message.
+
 # Widgets in detail
 
 Some more complex things that widgets can do.
