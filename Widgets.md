@@ -10,7 +10,7 @@ An introduction to the widgets, with code examples showing basic usage of the wi
 * [group](https://github.com/qPCR4vir/nana-docs/wiki/Widget-group) Display frame and title around other widgets.
 * [radiobutton](https://github.com/qPCR4vir/nana-docs/wiki/Widget-radiobutton) User selects from displayed options.
 * [combox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-combox) User selects from drop-down list.
-* [menu](https://github.com/qPCR4vir/nana-docs/wiki/Widget-menu) User select from pop-up list.
+* [menu](https://github.com/qPCR4vir/nana-docs/wiki/Widget-menu) User selects from pop-up list.
 * [slider](https://github.com/qPCR4vir/nana-docs/wiki/Widget-slider) User selects value from graphical number range.
 * [spinbox](https://github.com/qPCR4vir/nana-docs/wiki/Spinbox) User selects value from text range.
 * [filebox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-filebox) User selects file.
