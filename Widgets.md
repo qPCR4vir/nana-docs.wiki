@@ -18,9 +18,7 @@ An introduction to the widgets, with code examples showing basic usage of the wi
 
 # Widgets in detail
 
-Some more complex things that widgets can do.
-
-[listbox](https://github.com/qPCR4vir/nana-docs/wiki/Widget-listbox), [treebox](http://nanapro.org/en-us/documentation/widgets/treebox.htm), [categorize](http://www.nanapro.org/en-us/documentation/widgets/categorize.htm), date_chooser, form, nested_form, frame, menu, menubar, panel, picture, progress, radio_group, scroll, slider, [spinbox](https://github.com/qPCR4vir/nana-docs/wiki/Spinbox), tabbar,  [toolbar](https://github.com/qPCR4vir/nana-docs/wiki/Widget-toolbar)
+An older list of widgets.  The pictures are good for selecting the widget you need, if you are unfamiliar with their names.  Some widgets in this list have not yet been added to the introductory list. The odd little icons sprinkled about are intended to link to alternative documentation sources - I find it best to ignore them. Many of the links are broken, lead to documentation that is far too detailed for anyone but an expert, or is seriously outdated.
 
 Name | ..........................Picture............................
 -----|----------------------
