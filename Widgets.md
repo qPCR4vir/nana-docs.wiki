@@ -29,9 +29,9 @@ An introduction to the widgets, with code examples showing basic usage of the wi
  * tabbar
  * treebox
 
-# Widgets in detail
+# Widgets list
 
-An older list of widgets.  The pictures are good for selecting the widget you need, if you are unfamiliar with their names.  Some widgets in this list have not yet been added to the introductory list. The odd little icons sprinkled about are intended to link to alternative documentation sources - I find it best to ignore them. Many of the links are broken, lead to documentation that is far too detailed for anyone but an expert, or is seriously outdated.
+The pictures are good for selecting the widget you need, if you are unfamiliar with their names.  The icons links to documentation sources. Some of the links are broken and need actualization.
 
 Name | ..........................Picture............................
 -----|----------------------
