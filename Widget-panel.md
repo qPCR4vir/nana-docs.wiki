@@ -2,7 +2,7 @@
 
 [`template<bool HasBackground> class panel;` ![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)Doxygen description of panel](http://qpcr4vir.github.io/nana-doxy/html/d1/d87/classnana_1_1panel.html)
 
-This widget is an area where you can put others widgets which become children of the panel. There are actually two kind of panel depending on the selected template parameter:
+This widget is an area where you can put others widgets which become children of the panel. There are actually two kinds of panel depending on the selected template parameter:
 - `panel<true>` will transfer all the pixels from its rectangle to the screen, thus having effectively a background.
 - `panel<false>` will transfer only the pixels from the children to the screen, thus lacking effectively a background.
 
