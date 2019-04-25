@@ -38,7 +38,7 @@ after this, build again (maybe change the build dir aswell so the old debug buil
 Surpisingly, this was very easy done.
 just download nana like in the gui version step 1 - 5.
 - create a new dir, where you want the library (as we are makeing an "out of source build") placed.
-- type "cmake <your nana location> -G "MinGW Makefiles" (on my pc its `cmake m:\nana -G "MinGW Makefiles"`) from that directory
+- type "cmake <your nana location> -G "MinGW Makefiles"" (on my pc its `cmake m:\nana -G "MinGW Makefiles"`) from that directory
 - cmake will now create your makefiles for you
 - type "make", to start the compilation
 - type "make install" to make a clean copy of the compiled nana.
