@@ -1,5 +1,3 @@
-# Widgets  
-
 An introduction to the widgets, with code examples showing basic usage of the widgets. ( [A note about the code examples.](https://github.com/qPCR4vir/nana-docs/wiki/Introductory-Usage-Example-Code) )
 
 * [form](https://github.com/qPCR4vir/nana-docs/wiki/Widget-form) The application window.
