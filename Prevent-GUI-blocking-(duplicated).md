@@ -64,6 +64,7 @@ The "Cancel" button does not work until the work is finish, only thing you can d
 Usually, the answer to handle the long-running operation in a separate thread, leaving the UI thread free to respond to user interface. When the long-running operation is complete, it can report its result back to the UI thread for display.
 
 Consider the following solution:
+
         // need nana 1.7.2
 	#include <nana/system/platform.hpp>
         #include <nana/gui.hpp>
