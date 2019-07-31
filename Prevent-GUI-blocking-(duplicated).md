@@ -5,6 +5,7 @@ Most respondence to user interactions in events are finished immediately, and do
 
 Consider the following example:
 
+	// need nana 1.7.2
 	#include <nana/gui.hpp>
 	#include <nana/gui/widgets/button.hpp>
 	#include <nana/system/platform.hpp>
