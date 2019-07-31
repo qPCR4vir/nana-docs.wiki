@@ -1,4 +1,4 @@
-#An old example
+An old example. 
 This example come from: 
 https://nanaproject.wordpress.com/2011/06/11/a-method-to-prevent-ui-from-blocking-while-busy/
 and originally used a very old version of nana: 0.1.12. Now it need nana 1.7.2.
@@ -11,6 +11,8 @@ Most respondence to user interactions in events are finished immediately, and do
 
 Consider the following example:
 
+    
+    // need nana 1.7.2
     #include <iostream>
     
     #include <nana/gui.hpp>
@@ -74,6 +76,7 @@ Usually, the answer to handle the long-running operation in a separate thread, l
 
 Consider the following solution:
 
+    // need nana 1.7.2
     #include <iostream>
     
     #include <nana/gui.hpp>
@@ -142,6 +145,7 @@ Handling a blocking operation with a background thread.
 
 A long time blocking operation is usually uncancellable and not able to get the progress of process. In this situation, application usually updates UI to indicate it is working.
 
+    // need nana 1.7.2
     #include <iostream>
     
     #include <nana/gui.hpp>
