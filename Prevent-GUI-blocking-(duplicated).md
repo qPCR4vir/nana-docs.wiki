@@ -5,7 +5,7 @@ Most respondence to user interactions in events are finished immediately, and do
 
 Consider the following example:
 
-	#include <nana/gui/wvl.hpp>
+	#include <nana/gui.hpp>
 	#include <nana/gui/widgets/button.hpp>
 	#include <nana/system/platform.hpp>
 	#include <nana/gui/widgets/progress.hpp>
@@ -63,9 +63,9 @@ The "Cancel" button does not work until the work is finish, only thing you can d
 Usually, the answer to handle the long-running operation in a separate thread, leaving the UI thread free to respond to user interface. When the long-running operation is complete, it can report its result back to the UI thread for display.
 
 Consider the following solution:
-
+        // need nana 1.7.2
 	#include <nana/system/platform.hpp>
-        #include <nana/gui/wvl.hpp>
+        #include <nana/gui.hpp>
 	#include <nana/gui/widgets/button.hpp>
 	#include <nana/gui/widgets/progressbar.hpp>
 	#include <nana/threads/pool.hpp>
@@ -128,8 +128,9 @@ Handling a blocking operation with a background thread.
 
 A long time blocking operation is usually uncancellable and not able to get the progress of process. In this situation, application usually updates UI to indicate it is working.
 
+	// need nana 1.7.2
 	#include <nana/system/platform.hpp>
-        #include <nana/gui/wvl.hpp>
+        #include <nana/gui.hpp>
 	#include <nana/gui/widgets/button.hpp>
 	#include <nana/gui/widgets/progressbar.hpp>
 	#include <nana/threads/pool.hpp>
