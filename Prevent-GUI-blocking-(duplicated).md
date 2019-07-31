@@ -65,6 +65,7 @@ Usually, the answer to handle the long-running operation in a separate thread, l
 
 Consider the following solution:
 
+
         // need nana 1.7.2
 	#include <nana/system/platform.hpp>
         #include <nana/gui.hpp>
@@ -80,7 +81,7 @@ Consider the following solution:
 			btn_start_.caption("Start");
 			btn_start_.events().click(nana::threads::pool_push(pool_, *this, &example::_m_start));
 			btn_cancel_.create(this->handle(), nana::rectangle(120, 10, 100, 20));
-			btn_cancel_.caption(STR("Cancel"));
+			btn_cancel_.caption("Cancel");
 			btn_cancel_.events().click([this]() { _m_cancel(); });
 			prog_.create(this->handle(), nana::rectangle(10, 40, 280, 20));
 			this->events().unload([this]() { _m_cancel(); });
