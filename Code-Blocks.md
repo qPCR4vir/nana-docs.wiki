@@ -1,4 +1,10 @@
-( Tested with v1.7.0 using codeblocks v17.12 on Windows )
+The nana codeblocks library build is released untested.
+
+v1.7.0 does work using codeblocks v17.12 upgraded with g++ v8.2 on Windows.  Detailed procedure below.
+
+v1.7.1 is untested,
+
+v1.7.2 is broken.  See https://github.com/cnjinhao/nana/issues/471
 
 ### 1. Upgrade the compiler used by Code::Blocks.  
 
