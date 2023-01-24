@@ -104,7 +104,7 @@ The events are:
 
 Event | Argument	|	Description
 ------|----------|---------------------------------------
-`click`	| 	`arg_mouse`	| A mouse click event that occurs after `mouse_down` and before `mouse_up`
+`click`	| 	`arg_click`	| A mouse click event that occurs after `mouse_down` and before `mouse_up`
 `dbl_click`	| 	`arg_mouse`	| A mouse double click event.
 `mouse_enter`	| 	`arg_mouse`	| A mouse enters a widget.
 `mouse_move`	| 	`arg_mouse`	| A mouse moves over a widget.
