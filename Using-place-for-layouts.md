@@ -132,7 +132,7 @@ we will get:
 
 ![Place Vertical](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_vertical.png)
 
-#### `width` or `height` (or `weight`)
+#### Attribute `width` or `height` (or alternatively: `weight`)
 Weight is used to specify the width or height of a field. It depends on its owner field's layout type.
 If no match vertical-height/horizontal-width occurred between a division and a child division an exception of type 
 `place::error` will be throw. 
@@ -149,7 +149,8 @@ but
 ```
         <extern <abc><height=200 def>>
 ```
-Will trow a place::error showing _unmatch vertical-height/horizontal-width between division extern and children division def_
+Will trow a place::error showing _unmatch vertical-height/horizontal-width between division 'extern' and children division 'def'_
+
 or in percentages:
 ```
         <abc><width=60% def><ghi>
@@ -161,7 +162,7 @@ Here, if the width of form is 1000px, the field `abc` is 200px wide, `def` is 60
 
 #### Arrangement
 `arrange` specifies weights for a group of widgets:
-```
+```cpp
     place.div("<abc arrange=[50,100]>");
     place.field("abc") << btn0 << btn1;
 ```
@@ -172,13 +173,14 @@ If the number of widgets in the field is larger than the number of elements in a
     place.div("<abc arrange=[50,100]>");
     place.field("abc") << btn0 << btn1 << btn2 << btn3;
 ```
-the extra widgets will be auto-sized by place.
+the extra widgets (`btn2` and `btn3`) will be auto-sized by place.
 
-Specify `variable` in the array to indicate that a corresponding widget's weight is unspecified and the widget will be resized by place instead.
-```
+Specify `variable` in the array to indicate that a corresponding widget's weight is unspecified and the widgets (btn1 and btn4 here) will be resized by place instead.
+```cpp
     place.div("<abc arrange=[30,variable,60,repeated]>");
-    place.field("abc") << btn0 << btn1 << btn2 << btn3 << btn4 << btn5 << btn3;
+    place.field("abc") << btn0 << btn1 << btn2 << btn3 << btn4 << btn5 << btn6;
 ```
+After enlarging, the width of widget 1 and 4 is changed by the place, because their corresponding `weight` in arrange is `variable`.
 
 #### **grid [X, Y]**  
 `grid` specifies a field that lays its child widgets out as a grid. For example, to create a 3x2 grid, use:
@@ -189,15 +191,16 @@ The field is divided into 3 X 2 grid. For 3x3:
 ```cpp
     place plc(fm);
     plc.div("< abc grid=[3,3]> ");
-    std::vector<std::shared_ptr<button>> btns;
+    std::vector<std::unique_ptr<button>> btns;
 
     for(auto i = 0; i < 9; ++i) {
-       btns.emplace_back(new button(fm));
-       btns.back()->caption("Button");
-       plc["abc"] << btns.back()->handle();
+       btns.emplace_back(std::make_unique<button>(fm.handle(), "Button"));)
+       plc["abc"] << *btns.back();
     }
 ```
 ![Place Grid](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_grid.png)  
+
+The `grid` lays the buttons out from left to right, top to bottom.
 
 #### **Collapses**
 `collape` merges blocks (like in Excel with the "merge" feature):
@@ -216,7 +219,7 @@ More than one collapse can be utilized, but overlapping collapses will be ignore
 The second collapse here is ignored, because it overlaps with the first.  
 
 #### **Gaps**  
-`gap` creates a gap in pixels between widgets in any field (similar to HTML's "margin" attribute, but only for fields):
+`gap` creates a gap in pixels between widgets in any field (similar to HTML's "margin" attribute, but only for fields). The value of `gap` is an array:
 ```
         <grid [3, 2] gap=5>
 ```  
@@ -242,6 +245,25 @@ Gap can also work in conjunction with arrange:
 
 Gaps will only appear between widgets. gap interprets an array differently than any other attributes. Refer to *margin* and *arrange* for more details.
 
+```C++
+place.div("<fld gap=[5,10,20]>");
+for (int i = 0; i < 5; ++i)
+{
+	buttons.emplace_back(std::make_unique<button>(fm.handle(), std::to_string(i)));
+	place["fld"] << *buttons.back();
+}
+place.collocate();
+```
+![Gap](http://nanapro.org/images/git-wiki/place/gap.png)
+
+As you see, there are 3 gaps.
+
+The `gap` can be assigned with an integral number, the `gap` interprets the integral number as an repeated array.
+> <gap=5> is interpreted as <gap=[5,repeated]>
+
+If the element of `gap`'s array is `variable`, the `variable` here will be interpreted as zero.
+
+
 #### **Margin**  
 `margin` specifies the empty space around the sides of the place field, like with HTML's "margin" attribute. It can have anywhere from 1 to 4 values:
 ```cpp
@@ -265,7 +287,7 @@ bottom margin = 30
 top and bottom margin = 10  
 left and right margin = 20    
 
-```
+```cpp
     <margin=[10]>
 ```
 top margin = 10 (notice the square brackets [])
@@ -283,6 +305,134 @@ top margin = 0
     <margin=[variable,repeated]>
 ```  
 top, right, bottom, and left margin = 0
+
+
+# Fit-Content Layout
+### fit
+The `fit` defines a `field` that layouts a measurable widget to fit its content.
+```C++
+btna.caption("This is very long long long title");
+btnb.caption("Short title");
+place.div("<><fit x gap=5><>");
+place["x"]<<btna<<btnb;
+place.collocate();
+```
+![fit](http://nanapro.org/en-us/blog/wp-content/uploads/2017/05/1.5-place-fit.png)
+
+### vfit
+The `vfit` layouts a measurable widget to fit its content, and the height of the content is measured with a specified fixed width. At present (Nana 1.7) only `label` supports `vfit`.
+```C++
+std::string content = "Nana C++ Library takes aim at easy-to-use and portable library, it provides a GUI framework and threads for easy programming with modern C++ methods.";
+
+label.caption(content);
+place.div("<><vfit=200 x><>");
+place["x"]<<label;
+place.collocate();
+``` 
+![vfit](http://nanapro.org/en-us/blog/wp-content/uploads/2017/05/1.5-place-vfit.png)
+
+
+### Splitter bar
+> \<a>|\<b>
+
+Sets a splitter bar between field a and b. When a number is specified behand `|`, it stands for an initial `weight` of right `field`.
+> \<a>|30\<b>
+
+Field b's `weight` is 30px.
+
+> \<a>|30%\<b>
+
+If the number is a percentage, it indicates the percentage of sum of left and right `field`. The weight of `field` b is (weight of a + weight of b) * 30%. _**Note: the initial `weight` attribute will be ignored if the `weight` is specified for right field**_, for example.
+> \<a>|30%\<b weight=20>
+
+The `30%` is ignored because of b's `weight=20`.
+
+### switchable
+When a field is specified with `switchable`, it only shows one child field. If display another child field using `field_display` method, the shown child field will be hidden. It performs like a tab control.
+
+```C++
+int main()
+{
+    using namespace nana;
+
+    form fm;
+
+    button switch_btn{ fm };
+
+    listbox list{ fm };
+    textbox text{ fm };
+    label labl{ fm };
+    labl.caption("label");
+    fm.div("<btn><switchable <list><text><label>>");
+    fm["btn"] << switch_btn;
+    fm["list"] << list;
+    fm["text"] << text;
+    fm["label"] << labl;
+    fm.collocate();
+
+
+    //one of the panel list, text and label is shown when every time the switch_btn get clicked.
+    switch_btn.events().click([&] {
+        static std::vector<std::string> panels{"list", "text", "label"};
+        static int i = 0;
+        ++i;
+        if (i >= panels.size())
+            i = 0;
+
+        //Displays one of the field, other 2 fields will be hidden automatically.
+        fm.get_place().field_display(panels[i].c_str(), true);
+        fm.collocate();
+    });
+
+    fm.show();
+    exec();
+}
+```
+
+
+# Advanced Fields
+### dock
+When a `field` is specified with `dock`, its child `fields` are dockable. These child `fields` called `dockable field`. A widget that attaches to a `dockable field` can be docked inside the `dock field` or floated on the desktop. The `dockable field` can't have a child field.
+
+Dockpane is a library maintained internal window which attaches to the `dockable field`, it has a title bar and a close button, it is the parent of user widgets which attaches to `dockable field`.
+
+```C++
+//Create a dock field that has one dockable field.
+place.div("<dock<dockableA>>");
+
+//Create a dockpane factory that creates a button.
+place.dock<button>("dockableA", "f", std::string{"Button"});
+
+//Create a dockpane
+place.dock_create("f");
+```
+![Dock](http://nanapro.org/images/git-wiki/place/dock.png)
+
+The line
+> place.dock\<button>("dockableA", "f", std::string("Button"));
+
+Adds a factory that creates a `button` for the `dockable field` "dockableA", The name of the factory is "f", the 3rd parameter and after the 3rd parameters, are passed to the constructor of class `button`. The `button` is constructed by following function call
+> button{DockPaneHandle, std::forward\<Args>(third_args)...};
+
+If a factory doesn't have a name, the factory will be called immediately. Because of no name, the factory also can't be called by using `place::dock_create()`. 
+
+The line
+> place.dock_create("f");
+
+calls the specified factory "f" which creates a button. See above screenshot. If the "f" factory get called many times, a tabbar will be created for switching the multiple buttons that attaches to the same `dockable field`.
+
+![Dock tabswitch](http://nanapro.org/images/help/dock_tab.png) 
+
+##### top, right, bottom and left
+These 4 attributes specify the position of a `dockable field` to the next silbing `dockable field`. Therefore the position attribute of last `dockable field` is always ignored.
+
+##### weight
+Specifies width or height of a `dockable field`. But the `weight` behaves differently with other type `fields` if the `weight` is assigned with a percentage. The percentage `weight` for `dockable field` is a percentage of sum of current `dockable field` and its right field(s).
+
+![dock-weight](http://nanapro.org/images/help/dock_weight.png)
+
+Above screenshot illustrates the weight of dockable field when the dock field is defined as
+> \<dock>\<A weight=25%>\<B weight=25%>\<C weight=50%> 
 
 ### An illustration
 
