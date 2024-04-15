@@ -12,10 +12,10 @@ The field is a basic concept for place. It represents an area in the window. The
  
 Field type | Description
 -----------|----------------------------------------------------------------------
-Horizontal | Widgets are positioned horizontally, like the iconss in the Windows taskbar. This is the default. 
+Horizontal | Widgets are positioned horizontally, like the icons in the Windows taskbar. This is the default. 
 Vertical   | Widgets are positioned vertically, like items in a drop-down menu.
-Grid       | Widgets are positioned in a tabular grid, like the cells in Microsoft Excel.
-Splitter   | A splitter bar is used for adjusting the size of fields on both sides. 
+Grid       | Widgets are positioned in a tabular grid, like the cells in Microsoft Excel (but nana::listbox is a better approximation to an Excel sheet).
+Splitter   | A splitter bar is used for let the user to adjust the size of fields on both sides. 
 Dock       | Children fields are dockable
 Switchable | Only shows one of the children fields
 
@@ -47,14 +47,24 @@ undisplayed,
 
 
 The div-text is used to divide a widget into various fields in order to position and resize its child widgets.
+_**Root field**_. There is an implicit root field, all the fields defined by `Div-Text` are children of root field.
 #### Define a field
 ```
         <>
 ```
+It represents the whole area of the window.
+```
+        <><>
+```
+The two fields represent the left area and right area of the window.
 #### Nest fields within each other
 ```
         <<>>
 ```
+```
+        <<><><>>
+```
+One outter `field` and three nested `fields`. The three nested fields represent left area, center area and right area of the window.
 #### Root field  
 There is also an implicit root field. All the fields defined by div are children of this root field (similar to HTML's <body> tag).
 
