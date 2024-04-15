@@ -47,7 +47,8 @@ undisplayed,
 
 
 The div-text is used to divide a widget into various fields in order to position and resize its child widgets.
-_**Root field**_. There is an implicit root field, all the fields defined by `Div-Text` are children of root field.
+
+_**Root field**_. There is an implicit root field. All the fields defined by `Div-Text` are children of that root field.
 #### Define a field
 ```
         <>
@@ -61,6 +62,7 @@ The two fields represent the left area and right area of the window.
 ```
         <<>>
 ```
+for example:
 ```
         <<><><>>
 ```
@@ -86,7 +88,7 @@ An array with three elements: 1, 2, and 3
 [1,2,3,repeated]
 ```
 The keyword repeated indicates the array is countless (looping indefinitely), e.g.: 1,2,3,1,2,3,1,2,3,...
-#### Variables
+#### Variable element in an array
 ```
 [1,2,variable,3]
 ```
@@ -97,14 +99,14 @@ The keyword variable is an unspecified value. It's interpreted differently by di
 #### Name
 Specify an identifier for the name of a field   
 ```
-    < __id_you_specified__ >  
+    < id_you_specified >  
 ```
 The field is named `id_you_specified`, and we can refer to it by using:   
-```
+```C++
     place_obj.field("id_you_specified")
 ```
 *or:*  
-```
+```C++
     place_obj["id_you_specified"]
 ```
 #### Vertical layout
@@ -130,18 +132,27 @@ we will get:
 
 ![Place Vertical](https://github.com/qPCR4vir/nana-docs/blob/master/source/place_vertical.png)
 
-#### Weight
+#### `width` or `height` (or `weight`)
 Weight is used to specify the width or height of a field. It depends on its owner field's layout type.
+If no match vertical-height/horizontal-width occurred between a division and a child division an exception of type 
+`place::error` will be throw. 
 
 Specify the weight in pixels:
+```
+        <abc><width=200 def>
+```
 ```
         <abc><weight=200 def>
 ```
 (Here, if the width of the form is 1000px, the field `abc` is 800px wide and `def` is 200px wide.)
-
+but 
+```
+        <extern <abc><height=200 def>>
+```
+Will trow a place::error showing _unmatch vertical-height/horizontal-width between division extern and children division def_
 or in percentages:
 ```
-        <abc><weight=60% def><ghi>
+        <abc><width=60% def><ghi>
 ```
 Here, if the width of form is 1000px, the field `abc` is 200px wide, `def` is 600px wide, and `ghi` is 200px wide.
 
