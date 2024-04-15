@@ -1,18 +1,18 @@
 [:books:](http://nanapro.org/en-us/documentation/utilities/place.htm)  [![](https://avatars2.githubusercontent.com/u/1300762?s=25&v=10)](http://qpcr4vir.github.io/nana-docs/nana-doxy/html/d1/d87/classnana_1_1panel.html)   
-Nana's widgets `form` and `panel` can contain other widgets. The relative positions and size (the layouts) of the child widgets can be explicitly specified. A more convenient way to define the layout is by using `place`. Generally, an object of class place binds to that parent widget and automatically positions and resizes the widgets which are the children of that widget.
+Nana's widgets `form` and `panel` can contain other widgets. The relative positions and size (the layouts) of the child widgets can be explicitly specified using coordinates. A more convenient way to define the layout is by using `place`. Generally, an object of class place binds to that parent widget and automatically positions and resizes the widgets which are the children of that widget.
 The desired format or layout is set with `div(const char* div_text);` which causes the default or root field (the surface of the attached widget) to be divided into other fields in the specified manner using the position rules described below. Then, the child widgets are inserted into the desired field for layout adjustments using a map-like notation. If the field name specified is not (or will not be) present in the `div-text`, an invisible field is created and all of the widgets corresponding to that field will be hidden. An entire field can be temporarily retired from the view using `field_display(const char* name, bool display);`. A widget can be permanently retired from a field using `erase(window handle);`. A field can also be made invisible with `field_visible(const char* name, bool visibility);`; the difference here is that an invisible field will still occupy the space, while a hidden field will not. Finally, `collocate();` collocates (arranges) the fields and widgets through the custom rules set in the `div()` call. In most cases, place collocates automatically, when the bound window resizes; but, when you modify the div's rules, `collocate()` should be invoked manually. Otherwise, the widgets will not be readjusted until the place-bound window is resized.
 
-Note that the div-text can eventually become complex with many nested angle brackets. It is easy to make a mistake.  Some malformed div-texts will be accepted without complaint, producing not what you espected to be displayed. Some errors may cause exceptions to be thrown, so you should always surround code that uses place with a `try{...div(); collocate();}catch(std::exception){}` block, otherwise the application will abruptly crash.
+Note that the div-text can eventually become complex with many nested angle brackets. It is easy to make a mistake.  Some malformed div-texts will be accepted without complaint, producing not what you espected to be displayed. Some errors may cause exceptions to be thrown, so you should surround code that uses place with a `try{...div(); collocate();}catch(std::exception){}` block (specially during debugging), otherwise the application will abruptly crash.
 
 *In development:*   :construction:  
 - `void modify (const char *field_name, const char *div_text)` method to modify a specified field. 
 - `template<typename Panel , typename... Args> void dock (const char *dockname, Args &&...args)`  - Add a panel factory  
 
-The field is a basic concept for place. There are four different types of fields. Each type describes how widgets are positioned. These types of fields are: 
+The field is a basic concept for place. It represents an area in the window. There are four different types of fields. Each type describes how widgets are positioned: 
  
 Field type | Description
 -----------|----------------------------------------------------------------------
-Horizontal | Widgets are positioned horizontally, like the tabs in the Windows taskbar. This is the default. 
+Horizontal | Widgets are positioned horizontally, like the iconss in the Windows taskbar. This is the default. 
 Vertical   | Widgets are positioned vertically, like items in a drop-down menu.
 Grid       | Widgets are positioned in a tabular grid, like the cells in Microsoft Excel.
 Splitter   | A splitter bar is used for adjusting the size of fields on both sides. 
@@ -26,15 +26,25 @@ Switchable | Only shows one of the children fields
 [`%`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#splitter-bar),
 [`[` and `]`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#arrays), 
 [`arrange`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#arrangement), 
+bottom,
 [`collapse`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#collapses), 
+dock,
+fit,
 [`gap`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#gaps), 
 [`grid`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#grid-x-y), 
+invisible,
 [`margin`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#margin) 
-[`min` or `max`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#minimum-or-maximum), 
+[`min=` or `max=`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#minimum-or-maximum), 
+left,
 [`repeated`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#repeated-elements), 
+right,
+switchable,
+top,
+undisplayed,
 [`variable`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#variables), 
 [`vertical` or `vert`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#vertical-layout), 
-[`weight`](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#weight), 
+[`width` or `height` (or `weight`)](https://github.com/qPCR4vir/nana-docs/wiki/Using-place-for-layouts#weight), 
+
 
 The div-text is used to divide a widget into various fields in order to position and resize its child widgets.
 #### Define a field
